@@ -1,0 +1,52 @@
+Her SCM (notebook 15, Method 1), fit on P01 to P09, predict P10, notebook 10 monthly band features
+
+Notebook 10 summaries
+sentinel1: processed 12, skipped 0 []; mean standardized P10 squared error 0.176310; mean joint over cells 0.176310
+sentinel2: processed 15, skipped 0 []; mean standardized P10 squared error 0.184111; mean joint over cells 0.184111
+
+Notebook 15 Block 10 (cell 20) output
+Total P21–P24 validation records: 156
+
+Records by method:
+  method  n_records
+0    SCM        156
+
+WARNING: Some site × method × band results do not contain all four validation months.
+   method     sensor band    treatment_id           mse  n_validation_months
+0     SCM  sentinel1   VH  treatment_0015  6.890338e-06                    1
+1     SCM  sentinel1   VH  treatment_0016  1.170268e+00                    1
+2     SCM  sentinel1   VH  treatment_0017  1.356809e-02                    1
+3     SCM  sentinel1   VH  treatment_0018  8.697044e-02                    1
+4     SCM  sentinel1   VH  treatment_0019  3.329032e-03                    1
+5     SCM  sentinel1   VH  treatment_0020  6.240315e-02                    1
+6     SCM  sentinel1   VH  treatment_0021  2.726446e-03                    1
+7     SCM  sentinel1   VH  treatment_0022  3.366162e-04                    1
+8     SCM  sentinel1   VH  treatment_0023  3.053425e-02                    1
+9     SCM  sentinel1   VH  treatment_0024  1.285837e-07                    1
+10    SCM  sentinel1   VH  treatment_0025  4.411210e-04                    1
+11    SCM  sentinel1   VH  treatment_0027  2.700563e-04                    1
+12    SCM  sentinel1   VV  treatment_0015  6.385344e-04                    1
+13    SCM  sentinel1   VV  treatment_0016  5.366969e-01                    1
+14    SCM  sentinel1   VV  treatment_0017  5.684071e-02                    1
+15    SCM  sentinel1   VV  treatment_0018  2.886471e-03                    1
+16    SCM  sentinel1   VV  treatment_0019  3.483087e-02                    1
+17    SCM  sentinel1   VV  treatment_0020  4.167966e-02                    1
+18    SCM  sentinel1   VV  treatment_0021  4.519278e-02                    1
+19    SCM  sentinel1   VV  treatment_0022  9.153206e-02                    1
+
+Common held-out P21–P24 MSE summary:
+   method     sensor         band  mean_mse  median_mse   std_mse  n_sites
+0     SCM  sentinel1           VH  0.114238    0.003028  0.333782       12
+1     SCM  sentinel1           VV  0.071104    0.031306  0.149205       12
+2     SCM  sentinel1  VV_minus_VH  0.050526    0.045854  0.048305       12
+3     SCM  sentinel2          B11  0.000268    0.000178  0.000313       15
+4     SCM  sentinel2          B12  0.000120    0.000113  0.000144       15
+5     SCM  sentinel2           B2  0.000074    0.000022  0.000135       15
+6     SCM  sentinel2           B3  0.000065    0.000021  0.000104       15
+7     SCM  sentinel2           B4  0.000080    0.000074  0.000068       15
+8     SCM  sentinel2           B8  0.001103    0.000598  0.001136       15
+9     SCM  sentinel2         NDVI  0.001919    0.001442  0.001705       15
+10    SCM  sentinel2         NDWI  0.000694    0.000383  0.000604       15
+
+All four methods use P21–P24 as held-out validation periods.
+

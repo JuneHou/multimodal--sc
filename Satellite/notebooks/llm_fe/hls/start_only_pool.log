@@ -1,0 +1,4 @@
+S7 ok: search a starting program score -0.224729 through LLM-FE's sandbox, direct -0.224729
+S7 ok: search b starting program score -0.436733 through LLM-FE's sandbox, direct -0.436733
+S8 ok: search a: one case at a time, only months before 2024-06 (15 calls)
+S8 ok: search b: one case at a time, only months before 2024-03 (15 calls)

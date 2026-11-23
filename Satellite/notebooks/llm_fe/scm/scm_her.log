@@ -1,0 +1,14 @@
+sentinel1: processed 12, skipped 0 []; mean standardized P10 squared error 0.176310; mean joint over cells 0.176310
+sentinel2: processed 15, skipped 0 []; mean standardized P10 squared error 0.184111; mean joint over cells 0.184111
+method    sensor        band  mean_mse  median_mse  std_mse  n_sites
+   SCM sentinel1          VH  0.114238    0.003028 0.333782       12
+   SCM sentinel1          VV  0.071104    0.031306 0.149205       12
+   SCM sentinel1 VV_minus_VH  0.050526    0.045854 0.048305       12
+   SCM sentinel2         B11  0.000268    0.000178 0.000313       15
+   SCM sentinel2         B12  0.000120    0.000113 0.000144       15
+   SCM sentinel2          B2  0.000074    0.000022 0.000135       15
+   SCM sentinel2          B3  0.000065    0.000021 0.000104       15
+   SCM sentinel2          B4  0.000080    0.000074 0.000068       15
+   SCM sentinel2          B8  0.001103    0.000598 0.001136       15
+   SCM sentinel2        NDVI  0.001919    0.001442 0.001705       15
+   SCM sentinel2        NDWI  0.000694    0.000383 0.000604       15

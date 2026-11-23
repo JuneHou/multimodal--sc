@@ -1,0 +1,181 @@
+run,method,model,site,status,effort,n_donors,value
+disaster,without_donors,gpt-oss-120b,T0001,answered,default,0.0,0.0016295867676141274
+disaster,without_donors,gpt-oss-120b,T0029,answered,default,0.0,-0.015396782463461803
+disaster,without_donors,gpt-oss-120b,T0035,answered,default,0.0,-0.013929065927536477
+disaster,without_donors,gpt-oss-120b,T0044,answered,default,0.0,0.011525337525852377
+disaster,without_donors,gpt-oss-120b,T0047,answered,default,0.0,-0.007457124254778828
+disaster,without_donors,gpt-oss-120b,T0048,answered,default,0.0,0.003736034725327228
+disaster,without_donors,gpt-oss-120b,T0053,answered,default,0.0,-0.008801688808383898
+disaster,without_donors,gpt-oss-120b,T0056,answered,default,0.0,-0.0007206161227510619
+disaster,without_donors,gpt-oss-120b,T0057,answered,default,0.0,-0.003227589906268096
+disaster,without_donors,gpt-oss-120b,T0058,answered,default,0.0,-0.017910255298603173
+disaster,without_donors,gpt-oss-120b,T0061,answered,default,0.0,-0.020416941724604076
+disaster,without_donors,gpt-oss-120b,T0072,answered,default,0.0,0.03801149342618055
+disaster,without_donors,gpt-oss-120b,T0074,answered,default,0.0,-0.014397599816982734
+disaster,without_donors,gpt-oss-120b,T0075,answered,default,0.0,-0.00923805596300424
+disaster,without_donors,gpt-oss-120b,T0080,answered,default,0.0,0.00022827346328984735
+disaster,without_donors,GLM-5.3,T0001,answered,default,0.0,-0.0059537465657192035
+disaster,without_donors,GLM-5.3,T0029,answered,default,0.0,-0.015396782463461803
+disaster,without_donors,GLM-5.3,T0035,answered,default,0.0,-0.014845732594203145
+disaster,without_donors,GLM-5.3,T0044,answered,default,0.0,0.013483670859185707
+disaster,without_donors,GLM-5.3,T0047,answered,default,0.0,-0.008457124254778828
+disaster,without_donors,GLM-5.3,T0048,answered,default,0.0,-0.0004306319413394331
+disaster,without_donors,GLM-5.3,T0053,answered,default,0.0,-0.008801688808383898
+disaster,without_donors,GLM-5.3,T0056,answered,default,0.0,-0.0007206161227510619
+disaster,without_donors,GLM-5.3,T0057,answered,default,0.0,-0.003227589906268096
+disaster,without_donors,GLM-5.3,T0058,answered,default,0.0,-0.017910255298603173
+disaster,without_donors,GLM-5.3,T0061,answered,default,0.0,-0.01783360839127074
+disaster,without_donors,GLM-5.3,T0072,answered,default,0.0,-0.01465517324048612
+disaster,without_donors,GLM-5.3,T0074,answered,default,0.0,-0.0003975998169827392
+disaster,without_donors,GLM-5.3,T0075,answered,default,0.0,-0.0044047226296709124
+disaster,without_donors,GLM-5.3,T0080,answered,default,0.0,0.00022827346328984735
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0001,answered,default,0.0,-0.0059537465657192035
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0029,answered,default,0.0,-0.015396782463461803
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0035,answered,default,0.0,-0.013929065927536477
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0044,answered,default,0.0,0.013483670859185707
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0047,answered,default,0.0,-0.007457124254778828
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0048,answered,default,0.0,-0.00026396527467276626
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0053,answered,default,0.0,-0.008801688808383898
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0056,answered,default,0.0,-0.0007206161227510619
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0057,answered,default,0.0,-0.003227589906268096
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0058,answered,default,0.0,-0.017910255298603173
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0061,answered,default,0.0,-0.018166941724604074
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0072,answered,default,0.0,-0.01273850657381946
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0074,answered,default,0.0,-0.0003975998169827392
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0075,answered,default,0.0,-0.0044047226296709124
+disaster,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0080,answered,default,0.0,0.00022827346328984735
+disaster,with_donors,gpt-oss-120b,T0001,answered,default,6.0,0.01879625343428079
+disaster,with_donors,gpt-oss-120b,T0029,answered,default,2.0,0.009519884203204895
+disaster,with_donors,gpt-oss-120b,T0035,answered,default,6.0,-0.013929065927536477
+disaster,with_donors,gpt-oss-120b,T0044,answered,default,5.0,-0.014932995807480967
+disaster,with_donors,gpt-oss-120b,T0047,answered,default,3.0,0.03762620907855452
+disaster,with_donors,gpt-oss-120b,T0048,answered,default,6.0,-0.005180631941339414
+disaster,with_donors,gpt-oss-120b,T0053,answered,default,6.0,0.009031644524949459
+disaster,with_donors,gpt-oss-120b,T0056,answered,default,3.0,0.022279383877248937
+disaster,with_donors,gpt-oss-120b,T0057,answered,low,4.0,-0.09322758990626807
+disaster,with_donors,gpt-oss-120b,T0058,answered,default,4.0,-0.2352435886319365
+disaster,with_donors,gpt-oss-120b,T0061,answered,default,6.0,-0.043583608391270706
+disaster,with_donors,gpt-oss-120b,T0072,answered,default,5.0,0.024928160092847217
+disaster,with_donors,gpt-oss-120b,T0074,answered,default,8.0,-0.030814266483649395
+disaster,with_donors,gpt-oss-120b,T0075,answered,default,4.0,0.25726194403699576
+disaster,with_donors,gpt-oss-120b,T0080,answered,default,4.0,0.0024782734632898588
+disaster,with_donors,GLM-5.3,T0001,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0029,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0035,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0044,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0047,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0048,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0053,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0056,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0057,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0058,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0061,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0072,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0074,cut at 30 min,,,
+disaster,with_donors,GLM-5.3,T0075,answered,low,4.0,-0.0069047226296709285
+disaster,with_donors,GLM-5.3,T0080,cut at 30 min,,,
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0001,answered,default,6.0,0.0590462534342808
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0029,answered,default,2.0,-0.0116467824634618
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0035,answered,default,6.0,-0.043845732594203136
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0044,answered,default,5.0,-0.0033496624741476224
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0047,answered,default,3.0,0.02804287574522119
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0048,answered,default,6.0,-0.00509729860800609
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0053,answered,default,6.0,-0.0019016888083838817
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0056,answered,default,3.0,0.030779383877248937
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0057,answered,default,4.0,-0.0039775899062681015
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0058,cut at 30 min,,,
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0061,answered,default,6.0,0.052666391608729275
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0072,answered,default,5.0,0.13109482675951387
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0074,answered,default,8.0,0.0154357335163506
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0075,answered,default,4.0,0.08284527737032908
+disaster,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0080,answered,default,4.0,0.02556160679662318
+held_out,without_donors,gpt-oss-120b,T0001,answered,default,0.0,0.039531052525100994
+held_out,without_donors,gpt-oss-120b,T0029,answered,default,0.0,0.006552390880433172
+held_out,without_donors,gpt-oss-120b,T0035,answered,low,0.0,-0.0137449966354809
+held_out,without_donors,gpt-oss-120b,T0044,answered,default,0.0,-0.04713659807910423
+held_out,without_donors,gpt-oss-120b,T0047,answered,default,0.0,0.021507630852955446
+held_out,without_donors,gpt-oss-120b,T0048,answered,default,0.0,0.03643533605635866
+held_out,without_donors,gpt-oss-120b,T0053,answered,default,0.0,-0.007207795440185831
+held_out,without_donors,gpt-oss-120b,T0056,answered,default,0.0,0.10496038252501853
+held_out,without_donors,gpt-oss-120b,T0057,answered,default,0.0,0.05977551338960715
+held_out,without_donors,gpt-oss-120b,T0058,answered,default,0.0,0.004186119218736277
+held_out,without_donors,gpt-oss-120b,T0061,answered,default,0.0,0.028904419314948065
+held_out,without_donors,gpt-oss-120b,T0072,answered,low,0.0,-0.044905053339509414
+held_out,without_donors,gpt-oss-120b,T0074,answered,low,0.0,-0.13120393555438883
+held_out,without_donors,gpt-oss-120b,T0075,answered,default,0.0,-0.014593037979164262
+held_out,without_donors,gpt-oss-120b,T0080,answered,default,0.0,0.16343024750153476
+held_out,without_donors,GLM-5.3,T0001,answered,default,0.0,-0.008468947474899013
+held_out,without_donors,GLM-5.3,T0029,answered,default,0.0,-0.003780942452900171
+held_out,without_donors,GLM-5.3,T0035,answered,default,0.0,-0.007078329968814227
+held_out,without_donors,GLM-5.3,T0044,cut at 30 min,,,
+held_out,without_donors,GLM-5.3,T0047,answered,default,0.0,-0.0051590358137112435
+held_out,without_donors,GLM-5.3,T0048,answered,default,0.0,0.009102002723025304
+held_out,without_donors,GLM-5.3,T0053,answered,default,0.0,0.0011255378931475102
+held_out,without_donors,GLM-5.3,T0056,answered,default,0.0,0.0019603825250185856
+held_out,without_donors,GLM-5.3,T0057,answered,default,0.0,0.0031088467229405023
+held_out,without_donors,GLM-5.3,T0058,answered,default,0.0,-0.000813880781263728
+held_out,without_donors,GLM-5.3,T0061,answered,default,0.0,0.0005710859816147421
+held_out,without_donors,GLM-5.3,T0072,answered,default,0.0,-0.014905053339509422
+held_out,without_donors,GLM-5.3,T0074,answered,default,0.0,-0.004537268887722175
+held_out,without_donors,GLM-5.3,T0075,answered,default,0.0,-0.04292637131249755
+held_out,without_donors,GLM-5.3,T0080,answered,default,0.0,0.0014302475015347538
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0001,answered,default,0.0,-0.008468947474899013
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0029,answered,default,0.0,-0.002114275786233503
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0035,answered,default,0.0,-0.011744996635480898
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0044,answered,default,0.0,-0.0498032647457709
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0047,answered,default,0.0,-0.0058257024803779105
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0048,answered,default,0.0,0.0067686693896919685
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0053,answered,default,0.0,0.0024588712264808446
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0056,answered,default,0.0,-0.037372950808314785
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0057,answered,default,0.0,0.004775513389607171
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0058,answered,default,0.0,-0.000813880781263728
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0061,answered,default,0.0,-0.001095580685051926
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0072,answered,default,0.0,-0.04157172000617607
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0074,answered,default,0.0,-0.011203935554388847
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0075,answered,default,0.0,-0.04959303797916422
+held_out,without_donors,DeepSeek-V4.1-Flash-thinking-low,T0080,answered,default,0.0,0.0007635808348680865
+held_out,with_donors,gpt-oss-120b,T0001,answered,default,7.0,0.18086438585843434
+held_out,with_donors,gpt-oss-120b,T0029,answered,default,3.0,0.2725523908804332
+held_out,with_donors,gpt-oss-120b,T0035,answered,default,7.0,0.13258833669785244
+held_out,with_donors,gpt-oss-120b,T0044,answered,default,6.0,-0.0038032647457709365
+held_out,with_donors,gpt-oss-120b,T0047,answered,low,4.0,0.008174297519622101
+held_out,with_donors,gpt-oss-120b,T0048,answered,default,7.0,-0.1275646639436413
+held_out,with_donors,gpt-oss-120b,T0053,answered,default,6.0,0.05079220455981418
+held_out,with_donors,gpt-oss-120b,T0056,answered,default,3.0,0.4082937158583519
+held_out,with_donors,gpt-oss-120b,T0057,answered,default,5.0,-0.004224486610392837
+held_out,with_donors,gpt-oss-120b,T0058,answered,default,6.0,0.10418611921873626
+held_out,with_donors,gpt-oss-120b,T0061,answered,default,6.0,0.16490441931494812
+held_out,with_donors,gpt-oss-120b,T0072,answered,default,6.0,-0.005238386672842747
+held_out,with_donors,gpt-oss-120b,T0074,answered,default,8.0,0.1484627311122778
+held_out,with_donors,gpt-oss-120b,T0075,answered,default,5.0,0.016073628687502433
+held_out,with_donors,gpt-oss-120b,T0080,answered,default,4.0,0.03676358083486808
+held_out,with_donors,GLM-5.3,T0001,answered,default,7.0,0.007531052525101001
+held_out,with_donors,GLM-5.3,T0029,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0035,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0044,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0047,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0048,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0053,answered,default,6.0,0.0037922045598141794
+held_out,with_donors,GLM-5.3,T0056,answered,default,3.0,-0.021039617474981436
+held_out,with_donors,GLM-5.3,T0057,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0058,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0061,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0072,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0074,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0075,cut at 30 min,,,
+held_out,with_donors,GLM-5.3,T0080,answered,default,4.0,0.03509691416820141
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0001,answered,default,7.0,0.007531052525101001
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0029,answered,default,3.0,0.07055239088043319
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0035,answered,default,7.0,0.0272550033645191
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0044,answered,default,6.0,-0.01213659807910424
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0047,answered,default,4.0,0.047174297519622134
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0048,answered,default,7.0,0.002102002723025372
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0053,answered,default,6.0,0.01212553789314752
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0056,answered,default,3.0,-0.021039617474981436
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0057,answered,default,5.0,0.01844218005627381
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0058,answered,default,6.0,-0.004147214114597064
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0061,answered,default,6.0,0.01690441931494809
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0072,answered,default,6.0,0.11976161332715722
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0074,answered,default,8.0,0.12846273111227782
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0075,answered,default,5.0,0.03240696202083574
+held_out,with_donors,DeepSeek-V4.1-Flash-thinking-low,T0080,answered,default,4.0,0.03576358083486808

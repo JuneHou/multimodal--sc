@@ -38,3 +38,10 @@ __pycache__/
 # Serialized intermediates
 *.parquet
 *.pkl
+
+# (2026-11-23) Our own large or foreign files under Satellite/notebooks. No collaborator file is under these paths.
+# NASS raw downloads (eight files, 14 GB, up to 8.4 GB each, over GitHub's 100 MB limit); nass_fetch.py fetches them.
+Satellite/notebooks/nass/downloads/
+# The git history of the LLM-FE authors' clone (github.com/nikhilsab/LLMFE, commit e9a58ca), kept beside the files so
+# the folder is committed as ordinary files. Its data/ folder is already left out by the data/ rule above.
+Satellite/notebooks/llm_fe/LLMFE/.git-upstream/

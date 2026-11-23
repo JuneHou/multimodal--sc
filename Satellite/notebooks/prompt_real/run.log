@@ -1,0 +1,795 @@
+=== 2026-11-09T23:14:50-05:00 run=disaster method=without_donors effort=default --limit 1
+gpt-oss-120b disaster_without_donors_T0001 default: ok=True finish=stop streamed=True 51.2s error=None
+GLM-5.3 disaster_without_donors_T0001 default: ok=True finish=stop streamed=True 204.8s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0001 default: ok=True finish=stop streamed=True 60.5s error=None
+--- exit 0 run=disaster method=without_donors effort=default
+=== 2026-11-09T23:20:08-05:00 run=disaster method=with_donors effort=default --limit 1
+gpt-oss-120b disaster_with_donors_T0001 default: ok=True finish=stop streamed=True 99.9s error=None
+GLM-5.3 disaster_with_donors_T0001 default: ok=False finish=None streamed=True 1800.1s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0001 default: ok=True finish=stop streamed=True 302.5s error=None
+--- exit 0 run=disaster method=with_donors effort=default
+=== 2026-11-09T23:56:52-05:00 run=held_out method=without_donors effort=default --limit 1
+gpt-oss-120b held_out_without_donors_T0001 default: ok=True finish=stop streamed=True 10.7s error=None
+GLM-5.3 held_out_without_donors_T0001 default: ok=True finish=stop streamed=True 183.5s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0001 default: ok=True finish=stop streamed=True 253.1s error=None
+--- exit 0 run=held_out method=without_donors effort=default
+=== 2026-11-10T00:04:20-05:00 run=held_out method=with_donors effort=default --limit 1
+gpt-oss-120b held_out_with_donors_T0001 default: ok=True finish=stop streamed=True 39.7s error=None
+GLM-5.3 held_out_with_donors_T0001 default: ok=True finish=stop streamed=True 1326.6s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0001 default: ok=True finish=stop streamed=True 537.9s error=None
+--- exit 0 run=held_out method=with_donors effort=default
+=== 2026-11-10T00:36:05-05:00 run=disaster method=without_donors effort=low --limit 1
+gpt-oss-120b disaster_without_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0001 low: default record answered or call error, skipped
+--- exit 0 run=disaster method=without_donors effort=low
+=== 2026-11-10T00:36:05-05:00 run=disaster method=with_donors effort=low --limit 1
+gpt-oss-120b disaster_with_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 disaster_with_donors_T0001 low: ok=True finish=stop streamed=True 63.4s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0001 low: default record answered or call error, skipped
+--- exit 0 run=disaster method=with_donors effort=low
+=== 2026-11-10T00:37:09-05:00 run=held_out method=without_donors effort=low --limit 1
+gpt-oss-120b held_out_without_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0001 low: default record answered or call error, skipped
+--- exit 0 run=held_out method=without_donors effort=low
+=== 2026-11-10T00:37:10-05:00 run=held_out method=with_donors effort=low --limit 1
+gpt-oss-120b held_out_with_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0001 low: default record answered or call error, skipped
+--- exit 0 run=held_out method=with_donors effort=low
+all runs finished 2026-11-10T00:37:11-05:00
+=== 2026-11-10T08:46:10-05:00 run=disaster method=without_donors effort=default 
+gpt-oss-120b disaster_without_donors_T0001 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0029 default: ok=True finish=stop streamed=True 10.1s error=None
+gpt-oss-120b disaster_without_donors_T0035 default: ok=True finish=stop streamed=True 21.0s error=None
+gpt-oss-120b disaster_without_donors_T0044 default: ok=True finish=stop streamed=True 11.8s error=None
+gpt-oss-120b disaster_without_donors_T0047 default: ok=True finish=stop streamed=True 10.5s error=None
+gpt-oss-120b disaster_without_donors_T0048 default: ok=True finish=stop streamed=True 26.4s error=None
+gpt-oss-120b disaster_without_donors_T0053 default: ok=True finish=stop streamed=True 9.9s error=None
+gpt-oss-120b disaster_without_donors_T0056 default: ok=True finish=stop streamed=True 7.9s error=None
+gpt-oss-120b disaster_without_donors_T0057 default: ok=True finish=stop streamed=True 9.4s error=None
+gpt-oss-120b disaster_without_donors_T0058 default: ok=True finish=stop streamed=True 10.2s error=None
+gpt-oss-120b disaster_without_donors_T0061 default: ok=True finish=stop streamed=True 11.7s error=None
+gpt-oss-120b disaster_without_donors_T0072 default: ok=True finish=stop streamed=True 18.8s error=None
+gpt-oss-120b disaster_without_donors_T0074 default: ok=True finish=stop streamed=True 31.0s error=None
+gpt-oss-120b disaster_without_donors_T0075 default: ok=True finish=stop streamed=True 13.9s error=None
+gpt-oss-120b disaster_without_donors_T0080 default: ok=True finish=stop streamed=True 7.9s error=None
+GLM-5.3 disaster_without_donors_T0001 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0029 default: ok=True finish=stop streamed=True 206.0s error=None
+GLM-5.3 disaster_without_donors_T0035 default: ok=True finish=stop streamed=True 191.8s error=None
+GLM-5.3 disaster_without_donors_T0044 default: ok=True finish=stop streamed=True 402.0s error=None
+GLM-5.3 disaster_without_donors_T0047 default: ok=True finish=stop streamed=True 333.7s error=None
+GLM-5.3 disaster_without_donors_T0048 default: ok=True finish=stop streamed=True 199.2s error=None
+GLM-5.3 disaster_without_donors_T0053 default: ok=True finish=stop streamed=True 328.7s error=None
+GLM-5.3 disaster_without_donors_T0056 default: ok=True finish=stop streamed=True 230.1s error=None
+GLM-5.3 disaster_without_donors_T0057 default: ok=True finish=stop streamed=True 112.1s error=None
+GLM-5.3 disaster_without_donors_T0058 default: ok=True finish=stop streamed=True 406.9s error=None
+GLM-5.3 disaster_without_donors_T0061 default: ok=True finish=stop streamed=True 142.4s error=None
+GLM-5.3 disaster_without_donors_T0072 default: ok=True finish=stop streamed=True 599.8s error=None
+GLM-5.3 disaster_without_donors_T0074 default: ok=True finish=stop streamed=True 230.2s error=None
+GLM-5.3 disaster_without_donors_T0075 default: ok=True finish=stop streamed=True 600.9s error=None
+GLM-5.3 disaster_without_donors_T0080 default: ok=True finish=stop streamed=True 166.2s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0001 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0029 default: ok=True finish=stop streamed=True 37.9s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0035 default: ok=True finish=stop streamed=True 24.8s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0044 default: ok=True finish=stop streamed=True 51.9s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0047 default: ok=True finish=stop streamed=True 14.0s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0048 default: ok=True finish=stop streamed=True 18.8s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0053 default: ok=True finish=stop streamed=True 49.5s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0056 default: ok=True finish=stop streamed=True 18.4s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0057 default: ok=True finish=stop streamed=True 24.7s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0058 default: ok=True finish=stop streamed=True 56.6s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0061 default: ok=True finish=stop streamed=True 18.6s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0072 default: ok=True finish=stop streamed=True 19.0s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0074 default: ok=True finish=stop streamed=True 13.1s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0075 default: ok=True finish=stop streamed=True 12.0s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0080 default: ok=True finish=stop streamed=True 28.9s error=None
+--- exit 0 run=disaster method=without_donors effort=default
+=== 2026-11-10T10:05:10-05:00 run=disaster method=with_donors effort=default 
+gpt-oss-120b disaster_with_donors_T0001 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0029 default: ok=True finish=stop streamed=True 93.6s error=None
+gpt-oss-120b disaster_with_donors_T0035 default: ok=True finish=stop streamed=True 133.6s error=None
+gpt-oss-120b disaster_with_donors_T0044 default: ok=True finish=stop streamed=True 85.2s error=None
+gpt-oss-120b disaster_with_donors_T0047 default: ok=True finish=stop streamed=True 248.6s error=None
+gpt-oss-120b disaster_with_donors_T0048 default: ok=True finish=stop streamed=True 108.3s error=None
+gpt-oss-120b disaster_with_donors_T0053 default: ok=True finish=stop streamed=True 55.3s error=None
+gpt-oss-120b disaster_with_donors_T0056 default: ok=True finish=stop streamed=True 151.9s error=None
+gpt-oss-120b disaster_with_donors_T0057 default: ok=False finish=stop streamed=True 129.9s error=None
+gpt-oss-120b disaster_with_donors_T0058 default: ok=True finish=stop streamed=True 58.7s error=None
+gpt-oss-120b disaster_with_donors_T0061 default: ok=True finish=stop streamed=True 90.7s error=None
+gpt-oss-120b disaster_with_donors_T0072 default: ok=True finish=stop streamed=True 142.5s error=None
+gpt-oss-120b disaster_with_donors_T0074 default: ok=True finish=stop streamed=True 54.8s error=None
+gpt-oss-120b disaster_with_donors_T0075 default: ok=True finish=stop streamed=True 19.9s error=None
+gpt-oss-120b disaster_with_donors_T0080 default: ok=True finish=stop streamed=True 38.5s error=None
+GLM-5.3 disaster_with_donors_T0001 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0029 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0035 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0044 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0047 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0048 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0053 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0056 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0057 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0058 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0061 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0072 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0074 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 disaster_with_donors_T0075 default: ok=False finish=None streamed=True 84.4s error=None
+GLM-5.3 disaster_with_donors_T0080 default: ok=False finish=None streamed=None 0.5s error=HTTPError('500 Server Error: Internal Server Error for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"failed to submit chat request: engine-core error: engine core reported fatal failure","type":"server_error","param":null,"code":"server_error"}}')
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0001 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0029 default: ok=True finish=stop streamed=True 388.1s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0035 default: ok=True finish=stop streamed=True 754.3s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0044 default: ok=True finish=stop streamed=True 781.7s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0047 default: ok=True finish=stop streamed=True 376.4s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0048 default: ok=True finish=stop streamed=True 643.3s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0053 default: ok=True finish=stop streamed=True 351.5s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0056 default: ok=True finish=stop streamed=True 398.7s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0057 default: ok=True finish=stop streamed=True 251.0s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0058 default: ok=False finish=None streamed=True 1800.1s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0061 default: ok=True finish=stop streamed=True 347.8s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0072 default: ok=True finish=stop streamed=True 241.5s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0074 default: ok=True finish=stop streamed=True 475.0s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0075 default: ok=True finish=stop streamed=True 291.4s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0080 default: ok=True finish=stop streamed=True 139.2s error=None
+--- exit 0 run=disaster method=with_donors effort=default
+=== 2026-11-10T18:30:48-05:00 run=held_out method=without_donors effort=default 
+gpt-oss-120b held_out_without_donors_T0001 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0029 default: ok=True finish=stop streamed=True 14.6s error=None
+gpt-oss-120b held_out_without_donors_T0035 default: ok=False finish=stop streamed=True 55.9s error=None
+gpt-oss-120b held_out_without_donors_T0044 default: ok=True finish=stop streamed=True 15.6s error=None
+gpt-oss-120b held_out_without_donors_T0047 default: ok=True finish=stop streamed=True 14.0s error=None
+gpt-oss-120b held_out_without_donors_T0048 default: ok=True finish=stop streamed=True 15.9s error=None
+gpt-oss-120b held_out_without_donors_T0053 default: ok=True finish=stop streamed=True 19.4s error=None
+gpt-oss-120b held_out_without_donors_T0056 default: ok=True finish=stop streamed=True 48.9s error=None
+gpt-oss-120b held_out_without_donors_T0057 default: ok=True finish=stop streamed=True 20.5s error=None
+gpt-oss-120b held_out_without_donors_T0058 default: ok=True finish=stop streamed=True 52.3s error=None
+gpt-oss-120b held_out_without_donors_T0061 default: ok=True finish=stop streamed=True 12.8s error=None
+gpt-oss-120b held_out_without_donors_T0072 default: ok=False finish=stop streamed=True 13.1s error=None
+gpt-oss-120b held_out_without_donors_T0074 default: ok=False finish=stop streamed=True 13.5s error=None
+gpt-oss-120b held_out_without_donors_T0075 default: ok=True finish=stop streamed=True 34.2s error=None
+gpt-oss-120b held_out_without_donors_T0080 default: ok=True finish=stop streamed=True 59.5s error=None
+GLM-5.3 held_out_without_donors_T0001 default: has a reply, skipped
+GLM-5.3 held_out_without_donors_T0029 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0035 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0044 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0047 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0048 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0053 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0056 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0057 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0058 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0061 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0072 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0074 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0075 default: ok=False finish=None streamed=None 0.1s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+GLM-5.3 held_out_without_donors_T0080 default: ok=False finish=None streamed=None 0.3s error=HTTPError('502 Server Error: Bad Gateway for url: https://llm-api.arc.vt.edu/api/v1/chat/completions :: {"error":{"message":"backend \'GLM-5.3\' unavailable: upstream connection failed","type":"backend_error","code":"backend_unavailable"}}')
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0001 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0029 default: ok=True finish=stop streamed=True 90.7s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0035 default: ok=True finish=stop streamed=True 118.4s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0044 default: ok=True finish=stop streamed=True 165.2s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0047 default: ok=True finish=stop streamed=True 135.6s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0048 default: ok=True finish=stop streamed=True 173.3s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0053 default: ok=True finish=stop streamed=True 134.1s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0056 default: ok=True finish=stop streamed=True 228.7s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0057 default: ok=True finish=stop streamed=True 51.2s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0058 default: ok=True finish=stop streamed=True 47.1s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0061 default: ok=True finish=stop streamed=True 87.7s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0072 default: ok=True finish=stop streamed=True 286.4s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0074 default: ok=True finish=stop streamed=True 139.9s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0075 default: ok=True finish=stop streamed=True 66.1s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0080 default: ok=True finish=stop streamed=True 136.0s error=None
+--- exit 0 run=held_out method=without_donors effort=default
+=== 2026-11-10T19:08:21-05:00 run=held_out method=with_donors effort=default 
+gpt-oss-120b held_out_with_donors_T0001 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0029 default: ok=True finish=stop streamed=True 194.9s error=None
+gpt-oss-120b held_out_with_donors_T0035 default: ok=True finish=stop streamed=True 64.0s error=None
+gpt-oss-120b held_out_with_donors_T0044 default: ok=True finish=stop streamed=True 87.3s error=None
+gpt-oss-120b held_out_with_donors_T0047 default: ok=False finish=stop streamed=True 195.3s error=None
+gpt-oss-120b held_out_with_donors_T0048 default: ok=True finish=stop streamed=True 150.7s error=None
+gpt-oss-120b held_out_with_donors_T0053 default: ok=True finish=stop streamed=True 93.5s error=None
+gpt-oss-120b held_out_with_donors_T0056 default: ok=True finish=stop streamed=True 127.9s error=None
+gpt-oss-120b held_out_with_donors_T0057 default: ok=True finish=stop streamed=True 61.4s error=None
+gpt-oss-120b held_out_with_donors_T0058 default: ok=True finish=stop streamed=True 95.3s error=None
+gpt-oss-120b held_out_with_donors_T0061 default: ok=True finish=stop streamed=True 66.4s error=None
+gpt-oss-120b held_out_with_donors_T0072 default: ok=True finish=stop streamed=True 415.0s error=None
+gpt-oss-120b held_out_with_donors_T0074 default: ok=True finish=stop streamed=True 59.8s error=None
+gpt-oss-120b held_out_with_donors_T0075 default: ok=True finish=stop streamed=True 28.8s error=None
+gpt-oss-120b held_out_with_donors_T0080 default: ok=True finish=stop streamed=True 315.4s error=None
+GLM-5.3 held_out_with_donors_T0001 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0029 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0035 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0044 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0047 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0048 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0053 default: ok=True finish=stop streamed=True 1661.6s error=None
+GLM-5.3 held_out_with_donors_T0056 default: ok=True finish=stop streamed=True 1096.9s error=None
+GLM-5.3 held_out_with_donors_T0057 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0058 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0061 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0072 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0074 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0075 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_with_donors_T0080 default: ok=True finish=stop streamed=True 1554.2s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0001 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0029 default: ok=True finish=stop streamed=True 76.6s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0035 default: ok=True finish=stop streamed=True 200.1s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0044 default: ok=True finish=stop streamed=True 173.6s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0047 default: ok=True finish=stop streamed=True 70.3s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0048 default: ok=True finish=stop streamed=True 163.6s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0053 default: ok=True finish=stop streamed=True 94.8s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0056 default: ok=True finish=stop streamed=True 111.0s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0057 default: ok=True finish=stop streamed=True 165.9s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0058 default: ok=True finish=stop streamed=True 379.4s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0061 default: ok=True finish=stop streamed=True 403.8s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0072 default: ok=True finish=stop streamed=True 166.1s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0074 default: ok=True finish=stop streamed=True 205.2s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0075 default: ok=True finish=stop streamed=True 182.0s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0080 default: ok=True finish=stop streamed=True 110.0s error=None
+--- exit 0 run=held_out method=with_donors effort=default
+=== 2026-11-11T03:04:34-05:00 run=disaster method=without_donors effort=low 
+gpt-oss-120b disaster_without_donors_T0001 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0029 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0035 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0044 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0047 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0048 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0053 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0056 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0057 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0058 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0061 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0072 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0074 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0075 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0080 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0029 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0035 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0044 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0047 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0048 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0053 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0056 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0057 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0058 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0061 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0072 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0074 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0075 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0080 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0029 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0035 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0044 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0047 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0048 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0053 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0056 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0057 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0058 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0061 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0072 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0074 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0075 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0080 low: default record answered or call error, skipped
+--- exit 0 run=disaster method=without_donors effort=low
+=== 2026-11-11T03:04:35-05:00 run=disaster method=with_donors effort=low 
+gpt-oss-120b disaster_with_donors_T0001 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0029 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0035 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0044 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0047 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0048 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0053 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0056 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0057 low: ok=True finish=stop streamed=True 15.2s error=None
+gpt-oss-120b disaster_with_donors_T0058 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0061 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0072 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0074 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0075 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0080 low: default record answered or call error, skipped
+GLM-5.3 disaster_with_donors_T0001 low: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0029 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0035 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0044 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0047 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0048 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0053 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0056 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0057 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0058 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0061 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0072 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0074 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0075 low: ok=True finish=stop streamed=True 688.8s error=None
+GLM-5.3 disaster_with_donors_T0080 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0029 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0035 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0044 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0047 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0048 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0053 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0056 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0057 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0058 low: default record cut at 30 minutes, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0061 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0072 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0074 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0075 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0080 low: default record answered or call error, skipped
+--- exit 0 run=disaster method=with_donors effort=low
+=== 2026-11-11T03:16:20-05:00 run=held_out method=without_donors effort=low 
+gpt-oss-120b held_out_without_donors_T0001 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0029 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0035 low: ok=True finish=stop streamed=True 5.6s error=None
+gpt-oss-120b held_out_without_donors_T0044 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0047 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0048 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0053 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0056 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0057 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0058 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0061 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0072 low: ok=True finish=stop streamed=True 6.1s error=None
+gpt-oss-120b held_out_without_donors_T0074 low: ok=True finish=stop streamed=True 5.2s error=None
+gpt-oss-120b held_out_without_donors_T0075 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0080 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0029 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0035 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0044 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0047 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0048 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0053 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0056 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0057 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0058 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0061 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0072 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0074 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0075 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0080 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0029 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0035 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0044 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0047 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0048 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0053 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0056 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0057 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0058 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0061 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0072 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0074 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0075 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0080 low: default record answered or call error, skipped
+--- exit 0 run=held_out method=without_donors effort=low
+=== 2026-11-11T03:16:37-05:00 run=held_out method=with_donors effort=low 
+gpt-oss-120b held_out_with_donors_T0001 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0029 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0035 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0044 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0047 low: ok=True finish=stop streamed=True 24.4s error=None
+gpt-oss-120b held_out_with_donors_T0048 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0053 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0056 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0057 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0058 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0061 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0072 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0074 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0075 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0080 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0029 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0035 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0044 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0047 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0048 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0053 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0056 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0057 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0058 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0061 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0072 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0074 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0075 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0080 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0029 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0035 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0044 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0047 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0048 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0053 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0056 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0057 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0058 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0061 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0072 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0074 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0075 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0080 low: default record answered or call error, skipped
+--- exit 0 run=held_out method=with_donors effort=low
+all runs finished 2026-11-11T03:17:03-05:00
+=== 2026-11-11T08:32:46-05:00 run=disaster method=without_donors effort=default 
+gpt-oss-120b disaster_without_donors_T0001 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0029 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0035 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0044 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0047 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0048 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0053 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0056 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0057 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0058 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0061 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0072 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0074 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0075 default: has a reply, skipped
+gpt-oss-120b disaster_without_donors_T0080 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0001 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0029 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0035 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0044 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0047 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0048 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0053 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0056 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0057 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0058 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0061 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0072 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0074 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0075 default: has a reply, skipped
+GLM-5.3 disaster_without_donors_T0080 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0001 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0029 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0035 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0044 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0047 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0048 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0053 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0056 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0057 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0058 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0061 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0072 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0074 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0075 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0080 default: has a reply, skipped
+--- exit 0 run=disaster method=without_donors effort=default
+=== 2026-11-11T08:32:48-05:00 run=disaster method=with_donors effort=default 
+gpt-oss-120b disaster_with_donors_T0001 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0029 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0035 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0044 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0047 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0048 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0053 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0056 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0057 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0058 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0061 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0072 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0074 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0075 default: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0080 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0001 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0029 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0035 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0044 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0047 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0048 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0053 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0056 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0057 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0058 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0061 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0072 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0074 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0075 default: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0080 default: ok=False finish=None streamed=True 1800.1s error=None
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0001 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0029 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0035 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0044 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0047 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0048 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0053 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0056 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0057 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0058 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0061 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0072 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0074 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0075 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0080 default: has a reply, skipped
+--- exit 0 run=disaster method=with_donors effort=default
+=== 2026-11-11T09:02:48-05:00 run=held_out method=without_donors effort=default 
+gpt-oss-120b held_out_without_donors_T0001 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0029 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0035 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0044 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0047 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0048 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0053 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0056 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0057 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0058 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0061 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0072 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0074 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0075 default: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0080 default: has a reply, skipped
+GLM-5.3 held_out_without_donors_T0001 default: has a reply, skipped
+GLM-5.3 held_out_without_donors_T0029 default: ok=True finish=stop streamed=True 469.3s error=None
+GLM-5.3 held_out_without_donors_T0035 default: ok=True finish=stop streamed=True 290.7s error=None
+GLM-5.3 held_out_without_donors_T0044 default: ok=False finish=None streamed=True 1800.1s error=None
+GLM-5.3 held_out_without_donors_T0047 default: ok=True finish=stop streamed=True 295.1s error=None
+GLM-5.3 held_out_without_donors_T0048 default: ok=True finish=stop streamed=True 611.7s error=None
+GLM-5.3 held_out_without_donors_T0053 default: ok=True finish=stop streamed=True 349.2s error=None
+GLM-5.3 held_out_without_donors_T0056 default: ok=True finish=stop streamed=True 809.2s error=None
+GLM-5.3 held_out_without_donors_T0057 default: ok=True finish=stop streamed=True 456.6s error=None
+GLM-5.3 held_out_without_donors_T0058 default: ok=True finish=stop streamed=True 383.8s error=None
+GLM-5.3 held_out_without_donors_T0061 default: ok=True finish=stop streamed=True 102.5s error=None
+GLM-5.3 held_out_without_donors_T0072 default: ok=True finish=stop streamed=True 305.6s error=None
+GLM-5.3 held_out_without_donors_T0074 default: ok=True finish=stop streamed=True 280.8s error=None
+GLM-5.3 held_out_without_donors_T0075 default: ok=True finish=stop streamed=True 1027.9s error=None
+GLM-5.3 held_out_without_donors_T0080 default: ok=True finish=stop streamed=True 336.6s error=None
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0001 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0029 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0035 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0044 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0047 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0048 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0053 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0056 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0057 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0058 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0061 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0072 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0074 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0075 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0080 default: has a reply, skipped
+--- exit 0 run=held_out method=without_donors effort=default
+=== 2026-11-11T11:08:09-05:00 run=held_out method=with_donors effort=default 
+gpt-oss-120b held_out_with_donors_T0001 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0029 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0035 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0044 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0047 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0048 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0053 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0056 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0057 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0058 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0061 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0072 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0074 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0075 default: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0080 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0001 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0029 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0035 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0044 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0047 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0048 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0053 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0056 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0057 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0058 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0061 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0072 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0074 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0075 default: has a reply, skipped
+GLM-5.3 held_out_with_donors_T0080 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0001 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0029 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0035 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0044 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0047 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0048 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0053 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0056 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0057 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0058 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0061 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0072 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0074 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0075 default: has a reply, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0080 default: has a reply, skipped
+--- exit 0 run=held_out method=with_donors effort=default
+=== 2026-11-11T11:08:10-05:00 run=disaster method=without_donors effort=low 
+gpt-oss-120b disaster_without_donors_T0001 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0029 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0035 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0044 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0047 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0048 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0053 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0056 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0057 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0058 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0061 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0072 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0074 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0075 low: default record answered or call error, skipped
+gpt-oss-120b disaster_without_donors_T0080 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0029 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0035 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0044 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0047 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0048 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0053 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0056 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0057 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0058 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0061 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0072 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0074 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0075 low: default record answered or call error, skipped
+GLM-5.3 disaster_without_donors_T0080 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0029 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0035 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0044 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0047 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0048 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0053 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0056 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0057 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0058 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0061 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0072 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0074 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0075 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_without_donors_T0080 low: default record answered or call error, skipped
+--- exit 0 run=disaster method=without_donors effort=low
+=== 2026-11-11T11:08:10-05:00 run=disaster method=with_donors effort=low 
+gpt-oss-120b disaster_with_donors_T0001 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0029 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0035 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0044 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0047 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0048 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0053 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0056 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0057 low: has a reply, skipped
+gpt-oss-120b disaster_with_donors_T0058 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0061 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0072 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0074 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0075 low: default record answered or call error, skipped
+gpt-oss-120b disaster_with_donors_T0080 low: default record answered or call error, skipped
+GLM-5.3 disaster_with_donors_T0001 low: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0029 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0035 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0044 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0047 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0048 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0053 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0056 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0057 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0058 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0061 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0072 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0074 low: default record cut at 30 minutes, skipped
+GLM-5.3 disaster_with_donors_T0075 low: has a reply, skipped
+GLM-5.3 disaster_with_donors_T0080 low: default record cut at 30 minutes, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0029 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0035 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0044 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0047 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0048 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0053 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0056 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0057 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0058 low: default record cut at 30 minutes, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0061 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0072 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0074 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0075 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low disaster_with_donors_T0080 low: default record answered or call error, skipped
+--- exit 0 run=disaster method=with_donors effort=low
+=== 2026-11-11T11:08:11-05:00 run=held_out method=without_donors effort=low 
+gpt-oss-120b held_out_without_donors_T0001 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0029 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0035 low: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0044 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0047 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0048 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0053 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0056 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0057 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0058 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0061 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0072 low: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0074 low: has a reply, skipped
+gpt-oss-120b held_out_without_donors_T0075 low: default record answered or call error, skipped
+gpt-oss-120b held_out_without_donors_T0080 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0029 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0035 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0044 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_without_donors_T0047 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0048 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0053 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0056 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0057 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0058 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0061 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0072 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0074 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0075 low: default record answered or call error, skipped
+GLM-5.3 held_out_without_donors_T0080 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0029 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0035 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0044 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0047 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0048 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0053 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0056 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0057 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0058 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0061 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0072 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0074 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0075 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_without_donors_T0080 low: default record answered or call error, skipped
+--- exit 0 run=held_out method=without_donors effort=low
+=== 2026-11-11T11:08:12-05:00 run=held_out method=with_donors effort=low 
+gpt-oss-120b held_out_with_donors_T0001 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0029 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0035 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0044 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0047 low: has a reply, skipped
+gpt-oss-120b held_out_with_donors_T0048 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0053 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0056 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0057 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0058 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0061 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0072 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0074 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0075 low: default record answered or call error, skipped
+gpt-oss-120b held_out_with_donors_T0080 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0001 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0029 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0035 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0044 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0047 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0048 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0053 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0056 low: default record answered or call error, skipped
+GLM-5.3 held_out_with_donors_T0057 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0058 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0061 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0072 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0074 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0075 low: default record cut at 30 minutes, skipped
+GLM-5.3 held_out_with_donors_T0080 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0001 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0029 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0035 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0044 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0047 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0048 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0053 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0056 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0057 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0058 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0061 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0072 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0074 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0075 low: default record answered or call error, skipped
+DeepSeek-V4.1-Flash-thinking-low held_out_with_donors_T0080 low: default record answered or call error, skipped
+--- exit 0 run=held_out method=with_donors effort=low
+all runs finished 2026-11-11T11:08:13-05:00

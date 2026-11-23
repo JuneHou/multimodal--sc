@@ -1,0 +1,263 @@
+state_alpha,table,crop,harvested_2009_1000_acres,plant_begin,plant_most_active,plant_end,harvest_begin,harvest_most_active,harvest_end
+AL,Alabama,Corn for grain,250,Mar 15,Mar 25 - Apr 25,May 18,Aug 2,Aug 11 - Sep 20,Oct 15
+AL,Alabama,"Cotton, all",248.0,Apr 5,Apr 24 - May 24,Jun 6,Sep 5,Sep 20 - Oct 20,Dec 1
+AL,Alabama,"Hay, other",800,(NA),(NA),(NA),May 10,Jun 20 - Sep 1,Oct 15
+AL,Alabama,"Oats, fall",11,Sep 1,Sep 15 - Oct 15,Dec 1,May 1,May 25 - Jun 25,Jul 1
+AL,Alabama,Peanuts,152,Apr 16,Apr 25 - May 25,Jun 15,Sep 15,Sep 22 - Oct 22,Nov 20
+AL,Alabama,Soybeans,430,Apr 15,May 25 - Jun 25,Jul 3,Sep 3,Oct 28 - Nov 28,Dec 15
+AL,Alabama,"Wheat, winter",180,Oct 2,Oct 21 - Nov 21,Dec 12,May 1,May 25 - Jun 25,Jul 1
+AR,Arkansas,Corn for grain,410,Mar 26,Apr 1 - Apr 26,May 9,Aug 16,Aug 23 - Sep 23,Oct 6
+AR,Arkansas,"Cotton, all",500.0,Apr 23,Apr 30 - May 23,May 31,Sep 20,Sep 29 - Nov 6,Nov 20
+AR,Arkansas,"Hay, alfalfa",15,(NA),(NA),(NA),May 1,May 15 - Sep 1,Sep 15
+AR,Arkansas,"Hay, other",1400,(NA),(NA),(NA),May 1,May 15 - Sep 1,Sep 15
+AR,Arkansas,"Oats, fall",8,Sep 15,Oct 1 - Nov 15,Dec 1,May 15,May 25 - Jun 15,Jul 1
+AR,Arkansas,"Rice, all",1470,Apr 6,Apr 14 - May 19,Jun 2,Aug 29,Sep 9 - Oct 10,Oct 24
+AR,Arkansas,Sorghum for grain,37,Apr 5,Apr 13 - May 23,Jun 5,Aug 22,Aug 27 - Oct 3,Oct 16
+AR,Arkansas,Soybeans,3270,Apr 19,May 5 - Jun 22,Jul 5,Sep 10,Sep 29 - Nov 13,Nov 26
+AR,Arkansas,"Wheat, winter",390,Oct 3,Oct 13 - Nov 20,Dec 1,Jun 1,Jun 6 - Jun 25,Jul 2
+AZ,Arizona,"Barley, fall",45,Nov 10,Dec 1 - Dec 30,Feb 10,May 10,May 30 - Jun 20,Jul 10
+AZ,Arizona,Corn for grain,20,Mar 10,Apr 1 - May 15,Jun 1,Sep 1,Oct 1 - Nov 1,Dec 1
+AZ,Arizona,Corn for silage,30,Mar 15,Apr 1 - May 15,Jun 1,Sep 1,Oct 1 - Nov 1,Dec 1
+AZ,Arizona,"Cotton, all",145.6,Mar 15,Apr 1 - Apr 30,May 15,Sep 15,Oct 10 - Nov 10,Dec 25
+AZ,Arizona,"Hay, alfalfa",280,(NA),(NA),(NA),Feb 15,(NA),Dec 1
+AZ,Arizona,"Hay, other",30,(NA),(NA),(NA),Feb 15,(NA),Dec 1
+AZ,Arizona,Sorghum for grain,8,Mar 10,Apr 1 - May 15,Jun 1,Sep 1,Oct 1 - Nov 1,Dec 1
+AZ,Arizona,Sorghum for silage,27,Apr 1,May 1 - May 30,Jul 1,Sep 1,Oct 1 - Oct 30,Dec 15
+AZ,Arizona,"Wheat, Durum",124,Nov 10,Dec 1 - Dec 30,Feb 1,May 15,May 30 - Jun 15,Jul 1
+AZ,Arizona,"Wheat, winter",5,Nov 10,Dec 1 - Dec 30,Feb 1,May 15,May 30 - Jun 15,Jul 1
+CA,California,"Barley, fall",55,Sep 15,Oct 1 - Apr 15,Apr 30,May 15,Jun 1 - Jul 15,Aug 15
+CA,California,"Barley, spring",( 1/ ),Feb 20,Mar 1 - May 1,May 15,Aug 15,Sep 1 - Sep 20,Oct 1
+CA,California,Corn for grain,160,Mar 15,Apr 1 - Jul 1,Jul 15,Sep 1,Oct 1 - Nov 1,Nov 15
+CA,California,Corn for silage,385,Apr 1,Apr 15 - Aug 1,Aug 15,Aug 1,Aug 15 - Nov 1,Dec 1
+CA,California,"Cotton, all",186.0,Apr 1,Apr 10 - May 5,May 15,Oct 5,Oct 10 - Nov 1,Nov 20
+CA,California,"Hay, alfalfa",980,(NA),(NA),(NA),Feb 15,(NA),Nov 20
+CA,California,"Hay, other",540,(NA),(NA),(NA),May 1,(NA),Oct 1
+CA,California,"Oats, fall",30,Sep 15,Oct 1 - Mar 1,Mar 15,Jun 15,Jul 15 - Sep 1,Sep 15
+CA,California,"Oats, spring",( 1/ ),Feb 20,Mar 1 - May 15,May 30,Aug 15,Sep 1 - Sep 20,Oct 1
+CA,California,"Rice, all",556,Apr 20,May 1 - May 25,Jun 10,Sep 5,Sep 15 - Nov 1,Nov 10
+CA,California,"Sunflower, all",41.5,Mar 21,Apr 1 - May 31,Aug 1,Jun 1,Jul 1 - Aug 31,Oct 1
+CA,California,Sugarbeets,25.3,Aug 15,Sep 15 - Oct 15,Oct 30,Apr 1,Apr 15 - Aug 1,Aug 15
+CA,California,"Wheat, Durum",170,Sep 25,Oct 20 - Jan 1,Feb 1,May 20,Jun 10 - Jul 15,Aug 1
+CA,California,"Wheat, winter",315,Sep 25,Oct 20 - Jan 1,Feb 1,May 20,Jun 1 - Jul 5,Jul 15
+CO,Colorado,"Barley, spring",77,Mar 14,Mar 26 - May 5,May 16,Jul 20,Jul 29 - Sep 6,Sep 14
+CO,Colorado,"Beans, dry edible",53.0,May 20,May 28 - Jun 18,Jun 25,Sep 4,Sep 9 - Oct 13,Oct 20
+CO,Colorado,Corn for grain,990,Apr 19,Apr 28 - May 20,May 29,Sep 28,Oct 8 - Nov 13,Nov 22
+CO,Colorado,Corn for silage,85,Apr 19,Apr 28 - May 20,May 29,Aug 28,Sep 5 - Sep 30,Oct 7
+CO,Colorado,"Hay, alfalfa",850,(NA),(NA),(NA),May 23,May 30 - Oct 6,Nov 9
+CO,Colorado,"Hay, other",750,(NA),(NA),(NA),Jun 20,Jul 5 - Aug 10,Sep 15
+CO,Colorado,"Oats, spring",9,Mar 17,Mar 28 - May 14,May 23,Jul 13,Jul 19 - Sep 13,Sep 25
+CO,Colorado,"Potatoes, fall",55.2,May 2,May 6 - May 25,May 31,Sep 6,Sep 15 - Oct 11,Oct 17
+CO,Colorado,"Potatoes, summer",3.9,Apr 8,Apr 14 - May 18,May 27,Aug 6,Aug 17 - Sep 25,Oct 4
+CO,Colorado,Sorghum for grain,150,May 9,May 19 - Jun 23,Jul 1,Sep 29,Oct 11 - Nov 18,Nov 29
+CO,Colorado,Sorghum for silage,7,May 9,May 19 - Jun 23,Jul 1,Sep 1,Sep 5 - Sep 20,Sep 30
+CO,Colorado,Sugarbeets,35.0,Mar 30,Apr 7 - Apr 30,May 10,Sep 30,Oct 10 - Nov 4,Nov 12
+CO,Colorado,"Sunflower, all",87.0,May 19,May 25 - Jun 23,Jul 1,Sep 27,Oct 6 - Nov 15,Nov 26
+CO,Colorado,"Wheat, spring",29,Mar 28,Apr 9 - May 16,May 23,Jul 23,Aug 3 - Sep 17,Sep 29
+CO,Colorado,"Wheat, winter",2450,Sep 1,Sep 11 - Oct 2,Oct 11,Jun 27,Jul 2 - Jul 21,Jul 29
+CT,New England,"Barley, spring 1/",15,May 4,May 9 - May 30,Jun 6,Aug 9,Aug 18 - Sep 18,Sep 30
+CT,New England,Corn for silage,161,May 5,May 12 - Jun 9,Jun 22,Sep 5,Sep 14 - Oct 16,Oct 26
+CT,New England,"Hay, alfalfa",65,(NA),(NA),(NA),May 25,(NA),Oct 31
+CT,New England,"Hay, other",481,(NA),(NA),(NA),May 25,(NA),Oct 31
+CT,New England,"Oats, spring 1/",31,May 5,May 10 - May 31,Jun 7,Aug 11,Aug 21 - Sep 22,Oct 4
+CT,New England,"Potatoes, fall",,,,,,,
+CT,New England,  Maine,55.5,May 9,May 14 - Jun 3,Jun 9,Sep 6,Sep 20 - Oct 10,Oct 17
+CT,New England,  Massachusetts,3.4,Apr 25,Apr 27 - May 23,May 30,Aug 1,Aug 15 - Oct 10,Oct 22
+CT,New England,  Rhode Island,0.4,Apr 27,Apr 30 - May 23,Jun 9,Aug 3,Aug 16 - Oct 1,Oct 16
+CT,New England,"Tobacco, Class 5 2/ 3/",1.4,May 22,May 29 - Jun 23,Jul 1,Jul 28,Aug 3 - Aug 31,Sep 10
+CT,New England,"Tobacco, Class 6 2/ 4/",0.9,May 15,May 18 - Jun 3,Jun 9,Jul 16,Jul 24 - Aug 28,Sep 6
+IA,Iowa,Corn for grain,13400,Apr 19,Apr 25 - May 18,May 26,Sep 21,Oct 5 - Nov 9,Nov 21
+IA,Iowa,Corn for silage,220,Apr 19,Apr 25 - May 18,Jun 23,Aug 15,Aug 25 - Sep 20,Sep 25
+IA,Iowa,"Hay, alfalfa",920,(NA),(NA),(NA),May 24,May 30 - Sep 15,Sep 29
+IA,Iowa,"Hay, other",300,(NA),(NA),(NA),Jun 5,Jun 14 - Aug 17,Sep 3
+IA,Iowa,"Oats, spring",95,Mar 25,Apr 2 - May 2,May 13,Jul 9,Jul 17 - Aug 5,Aug 11
+IA,Iowa,Soybeans,9530,May 2,May 8 - Jun 2,Jun 16,Sep 21,Sep 28 - Oct 20,Oct 31
+IA,Iowa,"Wheat, winter",22,Sep 6,Sep 26 - Oct 15,Oct 30,Jun 24,Jul 6 - Jul 22,Aug 7
+ID,Idaho,"Barley, spring",510,Mar 24,Apr 7 - May 5,May 26,Jul 28,Aug 11 - Sep 8,Sep 29
+ID,Idaho,"Beans, dry edible",99.0,May 12,May 26 - Jun 9,Jun 23,Aug 18,Sep 8 - Oct 6,Oct 20
+ID,Idaho,Corn for grain,80,Apr 21,May 5 - May 26,Jun 9,Sep 29,Oct 20 - Nov 10,Nov 24
+ID,Idaho,Corn for silage,215,Apr 21,May 5 - May 26,Jun 9,Sep 1,Sep 15 - Oct 6,Oct 27
+ID,Idaho,"Hay, alfalfa",1140,(NA),(NA),(NA),May 22,(NA),Oct 20
+ID,Idaho,"Hay, other",370,(NA),(NA),(NA),Jun 1,(NA),Sep 10
+ID,Idaho,"Oats, spring",25,Mar 31,Apr 14 - May 19,Jun 2,Jul 21,Aug 11 - Sep 8,Sep 29
+ID,Idaho,"Potatoes, fall",319.0,Apr 6,Apr 28 - May 19,Jun 9,Aug 15,Sep 22 - Oct 13,Oct 27
+ID,Idaho,Sugarbeets,163.0,Mar 24,Apr 3 - Apr 21,May 5,Sep 15,Oct 8 - Oct 30,Nov 10
+ID,Idaho,"Wheat, Durum",20,Apr 1,Apr 10 - May 14,May 30,Aug 8,Aug 13 - Sep 10,Sep 29
+ID,Idaho,"Wheat, spring",530,Mar 21,Apr 7 - May 3,May 26,Aug 4,Aug 13 - Sep 8,Sep 29
+ID,Idaho,"Wheat, winter",700,Sep 8,Sep 22 - Oct 13,Nov 3,Jul 23,Aug 4 - Aug 25,Sep 14
+KS,Kansas,"Barley, fall",9,Sep 15,Oct 1 - Oct 15,Nov 1,Jun 20,Jun 15 - Jul 1,Jul 5
+KS,Kansas,"Barley, spring",( 1/ ),Mar 1,Mar 5 - Apr 1,May 1,Jun 20,Jun 25 - Jul 1,Jul 10
+KS,Kansas,"Cotton, all",34.0,May 10,May 20 - Jun 15,Jun 25,Oct 15,Oct 25 - Dec 15,Dec 30
+KS,Kansas,Corn for grain,3860,Apr 5,Apr 15 - May 15,May 25,Sep 1,Sep 10 - Oct 25,Nov 10
+KS,Kansas,"Hay, alfalfa",850,(NA),(NA),(NA),May 10,May 20 - Oct 15,Nov 1
+KS,Kansas,"Hay, other",1700,(NA),(NA),(NA),May 25,Jun 1 - Sep 1,Sep 15
+KS,Kansas,"Oats, spring",35,Feb 20,Mar 5 - Apr 1,May 1,Jul 10,Jul 15 - Aug 1,Aug 10
+KS,Kansas,Sorghum for grain,2550,May 5,May 15 - Jun 20,Jul 15,Sep 10,Sep 25 - Nov 10,Nov 25
+KS,Kansas,Soybeans,3650,May 5,May 15 - Jun 20,Jul 1,Sep 20,Oct 1 - Nov 1,Nov 15
+KS,Kansas,"Sunflower, all",155.0,May 15,May 25 - Jun 30,Jul 10,Sep 15,Oct 1 - Nov 15,Nov 30
+KS,Kansas,"Wheat, winter",8800,Sep 10,Sep 15 - Oct 20,Nov 1,Jun 15,Jun 20 - Jul 5,Jul 15
+KY,Kentucky,Corn for grain,1150,Apr 6,Apr 14 - May 24,Jun 8,Sep 1,Sep 9 - Oct 24,Nov 10
+KY,Kentucky,Corn for silage,60,Apr 20,May 1 - Jun 10,Jun 25,Aug 20,Aug 25 - Sep 30,Oct 10
+KY,Kentucky,"Hay, alfalfa",220,(NA),(NA),(NA),May 5,May 15 - Sep 1,Sep 15
+KY,Kentucky,"Hay, other",2300,(NA),(NA),(NA),May 15,Jun 1 - Sep 1,Oct 10
+KY,Kentucky,Soybeans,1420,May 4,May 16 - Jun 27,Jul 7,Sep 25,Oct 10 - Nov 14,Nov 25
+KY,Kentucky,"Tobacco, Class 2 1/",9.1,May 11,May 17 - Jun 15,Jun 28,Aug 11,Aug 17 - Sep 25,Oct 5
+KY,Kentucky,"Tobacco, Class 3A 2/",75.0,May 9,May 17 - Jun 17,Jun 28,Aug 10,Aug 16 - Sep 26,Oct 4
+KY,Kentucky,"Tobacco, Class 3B 3/",4.6,May 11,May 17 - Jun 15,Jun 28,Aug 11,Aug 17 - Sep 25,Oct 5
+KY,Kentucky,"Wheat, winter",390,Sep 27,Oct 6 - Nov 12,Nov 21,Jun 10,Jun 15 - Jul 4,Jul 10
+LA,Louisiana,Corn for grain,610,Mar 13,Mar 19 - Apr 8,Apr 16,Jul 31,Aug 9 - Sep 5,Sep 12
+LA,Louisiana,"Cotton, all",225.0,Apr 17,Apr 24 - May 17,May 26,Sep 14,Sep 23 - Oct 23,Nov 6
+LA,Louisiana,"Hay, other",380,(NA),(NA),(NA),Apr 17,(NA),Sep 14
+LA,Louisiana,"Rice, all",464,Mar 20,Mar 28 - May 1,May 15,Jul 27,Aug 4 - Sep 15,Sep 28
+LA,Louisiana,Sorghum for grain,65,Apr 6,Apr 11 - May 15,May 29,Aug 7,Aug 16 - Sep 10,Sep 24
+LA,Louisiana,Soybeans,940,Apr 18,Apr 23 - Jun 4,Jun 16,Aug 28,Sep 3 - Oct 25,Oct 31
+LA,Louisiana,Sugarcane,425.0,Aug 11,Aug 18 - Sep 21,Oct 1,Oct 5,Oct 18 - Dec 17,Dec 23
+LA,Louisiana,Sweet potatoes,12.0,May 13,May 24 - Jun 25,Jul 6,Aug 24,Sep 10 - Nov 10,Nov 20
+LA,Louisiana,"Wheat, winter",175,Oct 16,Oct 27 - Dec 1,Dec 7,May 14,May 21 - Jun 7,Jun 14
+MO,Missouri,Corn for grain,2920,Apr 3,Apr 11 - May 27,Jun 12,Aug 29,Sep 8 - Nov 3,Dec 22
+MO,Missouri,"Cotton, all",260.0,Apr 22,Apr 29 - May 23,May 29,Sep 17,Sep 27 - Nov 9,Nov 24
+MO,Missouri,"Hay, alfalfa",280,(NA),(NA),(NA),May 16,Jun 28 - Aug 14,Sep 1
+MO,Missouri,"Hay, other",3600,(NA),(NA),(NA),May 17,Jun 24 - Jul 14,Aug 5
+MO,Missouri,"Oats, spring",9,Mar 1,Mar 15 - Apr 20,Apr 30,Jun 20,Jul 1 - Jul 25,Aug 1
+MO,Missouri,"Rice, all",200,Apr 10,Apr 20 - May 19,May 26,Sep 6,Sep 14 - Oct 18,Oct 30
+MO,Missouri,Sorghum for grain,43,Apr 23,May 6 - Jun 18,Jun 28,Sep 6,Sep 16 - Nov 7,Nov 22
+MO,Missouri,Soybeans,5300,May 2,May 13 - Jun 24,Jul 4,Sep 25,Oct 3 - Nov 8,Nov 23
+MO,Missouri,"Wheat, winter",730,Sep 24,Oct 4 - Nov 10,Nov 27,Jun 11,Jun 16 - Jul 10,Jul 18
+MS,Mississippi,Corn for grain,695,Mar 17,Mar 24 - Apr 27,May 4,Aug 11,Aug 23 - Sep 23,Oct 7
+MS,Mississippi,Corn for silage,10,Mar 17,Mar 24 - Apr 27,May 4,Jul 13,Jul 19 - Aug 29,Sep 12
+MS,Mississippi,"Cotton, all",290.0,Apr 20,Apr 27 - May 19,May 29,Sep 15,Sep 27 - Oct 29,Nov 12
+MS,Mississippi,"Hay, other",700,(NA),(NA),(NA),Apr 10,(NA),Sep 26
+MS,Mississippi,Peanuts,18,Apr 25,May 6 - May 31,Jun 15,Sep 20,Sep 29 - Oct 31,Nov 10
+MS,Mississippi,"Rice, all",243,Apr 6,Apr 18 - May 16,May 24,Aug 29,Sep 5 - Oct 6,Oct 20
+MS,Mississippi,Sorghum for grain,11,Apr 8,Apr 14 - May 21,Jun 3,Aug 19,Aug 29 - Sep 27,Oct 8
+MS,Mississippi,Sorhgum for silage,1,Apr 8,Apr 14 - May 21,Jun 3,Aug 4,Aug 12 - Sep 16,Oct 2
+MS,Mississippi,Soybeans,2030,Apr 19,Apr 26 - May 31,Jun 17,Sep 10,Sep 13 - Oct 31,Nov 9
+MS,Mississippi,Sweet potatoes,11.0,May 4,Jun 7 - Jun 23,Jul 7,Aug 20,Sep 2 - Oct 28,Nov 7
+MS,Mississippi,"Wheat, winter",165,Sep 26,Oct 10 - Nov 18,Nov 30,May 28,Jun 2 - Jun 21,Jul 1
+MT,Montana,"Barley, spring",720,Apr 3,Apr 13 - May 11,May 20,Jul 27,Aug 3 - Sep 2,Sep 10
+MT,Montana,"Beans, dry edible",11.5,May 5,May 10 - Jun 3,Jun 9,Aug 27,Sep 3 - Oct 2,Oct 11
+MT,Montana,Corn for grain,26,Apr 26,May 4 - May 28,Jun 4,Oct 4,Oct 25 - Dec 3,Dec 8
+MT,Montana,Corn for silage,45,Apr 26,May 4 - May 28,Jun 4,Aug 26,Sep 6 - Oct 1,Oct 10
+MT,Montana,"Hay, alfalfa",1700,(NA),(NA),(NA),Jun 18,(NA),Sep 23
+MT,Montana,"Hay, other",800,(NA),(NA),(NA),Jun 20,(NA),Oct 7
+MT,Montana,"Oats, spring",32,Apr 18,Apr 26 - May 28,Jun 5,Aug 8,Aug 15 - Sep 9,Sep 22
+MT,Montana,"Potatoes, fall",9.7,May 7,May 17 - Jun 7,Jun 13,Sep 19,Sep 22 - Oct 23,Oct 31
+MT,Montana,Sugarbeets,33.6,Apr 14,Apr 20 - May 12,May 18,Sep 28,Oct 9 - Oct 27,Nov 4
+MT,Montana,"Wheat, Durum",535,Apr 25,May 1 - Jun 1,Jun 15,Aug 11,Aug 19 - Sep 22,Oct 4
+MT,Montana,"Wheat, spring",2350,Apr 6,Apr 14 - May 12,May 18,Jul 30,Aug 7 - Sep 6,Sep 13
+MT,Montana,"Wheat, winter",2420,Sep 6,Sep 12 - Oct 7,Oct 16,Jul 22,Jul 26 - Aug 12,Aug 17
+NE,Nebraska,"Beans, dry edible",115.0,May 21,May 27 - Jun 16,Jun 21,Sep 3,Sep 13 - Oct 9,Oct 19
+NE,Nebraska,Corn for grain,8850,Apr 19,Apr 27 - May 15,May 21,Sep 18,Oct 4 - Nov 10,Nov 20
+NE,Nebraska,"Hay, alfalfa",950,(NA),(NA),(NA),May 19,(NA),Oct 15
+NE,Nebraska,"Hay, other",1750,(NA),(NA),(NA),Jun 5,(NA),Sep 20
+NE,Nebraska,"Oats, spring",30,Mar 26,Apr 1 - Apr 24,May 3,Jul 4,Jul 10 - Jul 30,Aug 7
+NE,Nebraska,Sorghum for grain,140,May 9,May 16 - Jun 9,Jun 16,Sep 26,Oct 8 - Nov 8,Nov 17
+NE,Nebraska,Soybeans,4760,May 5,May 11 - May 31,Jun 8,Sep 23,Sep 29 - Oct 24,Nov 2
+NE,Nebraska,Sugarbeets,52.6,Apr 1,Apr 10 - Apr 30,May 5,Oct 5,Oct 10 - Oct 30,Nov 5
+NE,Nebraska,"Sunflower, all",47.0,Jun 1,Jun 5 - Jun 30,Jul 5,Oct 1,Oct 5 - Oct 25,Nov 5
+NE,Nebraska,"Wheat, winter",1600,Sep 3,Sep 9 - Oct 2,Oct 12,Jun 28,Jul 3 - Jul 21,Jul 27
+NM,New Mexico,"Beans, dry edible",12.4,May 15,May 20 - Jun 1,Jun 15,Aug 15,Sep 1 - Sep 30,Oct 15
+NM,New Mexico,Corn for grain,50,Apr 15,Apr 20 - May 10,May 20,Sep 25,Oct 1 - Oct 30,Nov 20
+NM,New Mexico,Corn for silage,78,Apr 15,Apr 20 - May 10,May 20,Sep 1,Sep 10 - Oct 1,Nov 1
+NM,New Mexico,"Cotton, all",32.3,Apr 10,Apr 20 - May 10,May 20,Oct 10,Oct 25 - Nov 30,Dec 20
+NM,New Mexico,"Hay, alfalfa",240,(NA),(NA),(NA),May 1,(NA),Oct 20
+NM,New Mexico,"Hay, other",80,(NA),(NA),(NA),May 1,(NA),Oct 20
+NM,New Mexico,Peanuts,7,May 10,May 15 - May 25,Jun 1,Oct 1,Oct 10 - Oct 30,Nov 10
+NM,New Mexico,"Potatoes, fall",6.4,Apr 20,Apr 25 - May 5,May 10,Sep 1,Sep 25 - Oct 10,Oct 20
+NM,New Mexico,Sorghum for grain,50,May 15,May 20 - Jun 15,Jul 10,Oct 15,Oct 20 - Nov 15,Dec 15
+NM,New Mexico,Sorghum for silage,18,May 10,May 20 - Jun 10,Jun 20,Sep 5,Sep 15 - Oct 10,Nov 1
+NM,New Mexico,"Wheat, winter",140,Aug 25,Sep 10 - Sep 24,Oct 15,Jun 15,Jun 20 - Jul 10,Jul 15
+NV,Nevada,Alfalfa seed,5,(NA),(NA),(NA),Aug 20,Aug 25 - Sep 15,Sep 20
+NV,Nevada,"Hay, alfalfa",280,(NA),(NA),(NA),May 20,(NA),Oct 15
+NV,Nevada,"Hay, other",210,(NA),(NA),(NA),Jun 15,(NA),Sep 15
+NV,Nevada,"Wheat, spring",2,Apr 5,Apr 15 - May 15,May 20,Jul 20,Aug 1 - Aug 25,Sep 5
+NV,Nevada,"Wheat, winter",11,Sep 5,Sep 15 - Oct 10,Oct 20,Jul 15,Jul 20 - Aug 20,Aug 25
+NY,New York,"Barley, spring",10,Apr 1,Apr 7 - Apr 29,May 29,Aug 1,Aug 7 - Aug 27,Sep 12
+NY,New York,"Beans, dry edible",15.6,Jun 1,Jun 15 - Jun 30,Jul 13,Sep 1,Sep 15 - Sep 30,Oct 15
+NY,New York,Corn for grain,595,Apr 20,May 4 - Jun 13,Jun 20,Oct 7,Oct 14 - Nov 14,Nov 25
+NY,New York,Corn for silage,470,Apr 20,May 4 - Jun 13,Jun 20,Sep 5,Sep 10 - Oct 1,Oct 15
+NY,New York,"Hay, alfalfa",350,(NA),(NA),(NA),May 25,(NA),Oct 10
+NY,New York,"Hay, other",1010,(NA),(NA),(NA),May 25,(NA),Oct 15
+NY,New York,"Oats, spring",60,Mar 25,Apr 1 - Apr 22,May 29,Jul 30,Aug 4 - Aug 24,Sep 9
+NY,New York,"Potatoes, fall",16.5,Mar 25,May 15 - May 25,Jun 15,Jul 27,Aug 1 - Oct 7,Oct 22
+NY,New York,Soybeans,254,May 12,May 19 - Jun 22,Jun 29,Sep 27,Oct 7 - Nov 14,Nov 20
+NY,New York,"Wheat, winter",105,Sep 10,Sep 15 - Oct 5,Nov 1,Jul 10,Jul 17 - Aug 7,Aug 14
+OK,Oklahoma,Canola,37.0,Sep 10,Sep 15 - Sep 30,Oct 10,May 20,Jun 1 - Jun 10,Jun 20
+OK,Oklahoma,Corn for grain,320,Mar 21,Apr 2 - May 8,May 17,Aug 20,Aug 29 - Oct 9,Oct 20
+OK,Oklahoma,"Cotton, all",195.0,May 2,May 11 - Jun 10,Jun 18,Oct 4,Oct 15 - Dec 9,Dec 24
+OK,Oklahoma,"Hay, alfalfa",320,(NA),(NA),(NA),Apr 20,(NA),Oct 13
+OK,Oklahoma,"Hay, other",2900,(NA),(NA),(NA),Apr 20,(NA),Oct 20
+OK,Oklahoma,"Oats, spring",15,Feb 15,Feb 22 - Mar 17,Mar 26,Jun 4,Jun 10 - Jul 4,Jul 13
+OK,Oklahoma,Peanuts,13,Apr 28,May 7 - Jun 6,Jun 11,Oct 2,Oct 9 - Nov 16,Nov 26
+OK,Oklahoma,Rye,40,Sep 3,Sep 10 - Oct 15,Oct 28,Jun 3,Jun 10 - Jul 2,Jul 11
+OK,Oklahoma,Sorghum for grain,220,Apr 24,May 12 - Jun 25,Jul 6,Sep 9,Sep 26 - Nov 21,Dec 2
+OK,Oklahoma,Soybeans,390,Apr 15,Apr 27 - Jun 27,Jul 9,Sep 9,Sep 22 - Nov 20,Dec 1
+OK,Oklahoma,"Sunflower, all",15.0,May 1,May 15 - Jul 15,Jul 30,Aug 1,Aug 30 - Oct 30,Dec 10
+OK,Oklahoma,"Wheat, winter",3500,Sep 3,Sep 15 - Oct 22,Nov 6,Jun 1,Jun 6 - Jun 27,Jul 3
+SD,South Dakota,"Barley, spring",22,Apr 6,Apr 14 - May 17,May 24,Jul 20,Jul 27 - Aug 19,Aug 27
+SD,South Dakota,Corn for grain,4680,Apr 26,May 2 - May 27,Jun 10,Sep 24,Oct 6 - Nov 16,Dec 3
+SD,South Dakota,Corn for silage,250,Apr 26,May 2 - May 27,Jun 10,Aug 24,Sep 3 - Oct 5,Oct 14
+SD,South Dakota,"Hay, alfalfa",2500,(NA),(NA),(NA),May 29,Jun 5 - Sep 12,Sep 20
+SD,South Dakota,"Hay, other",1300,(NA),(NA),(NA),Jun 11,Jun 20 - Aug 14,Aug 24
+SD,South Dakota,"Oats, spring",90,Apr 3,Apr 10 - May 15,May 23,Jul 14,Jul 21 - Aug 15,Aug 23
+SD,South Dakota,Sorghum for grain,120,May 11,May 20 - Jun 20,Jun 30,Sep 21,Oct 1 - Nov 6,Nov 17
+SD,South Dakota,Sorghum for silage,15,May 11,May 20 - Jun 20,Jun 30,Aug 20,Sep 2 - Oct 11,Oct 21
+SD,South Dakota,Soybeans,4190,May 8,May 15 - Jun 11,Jun 21,Sep 22,Sep 28 - Oct 24,Nov 3
+SD,South Dakota,"Sunflower, all",558,May 16,May 24 - Jun 21,Jun 29,Sep 25,Oct 3 - Nov 10,Nov 21
+SD,South Dakota,"Wheat, Durum",9,Mar 31,Apr 8 - May 12,May 21,Jul 20,Jul 27 - Aug 20,Aug 29
+SD,South Dakota,"Wheat, spring",1470,Mar 31,Apr 8 - May 12,May 21,Jul 20,Jul 27 - Aug 20,Aug 29
+SD,South Dakota,"Wheat, winter",1530,Sep 1,Sep 9 - Oct 5,Oct 16,Jul 8,Jul 14 - Aug 5,Aug 13
+TX,Texas,Corn for grain,1960,Mar 1,Mar 8 - May 7,May 17,Jul 18,Aug 1 - Oct 11,Nov 8
+TX,Texas,Corn for silage,140,Feb 28,Mar 20 - Apr 29,May 15,Jul 5,Jul 20 - Sep 5,Oct 1
+TX,Texas,"Cotton, all",3517.8,Mar 22,Apr 8 - Jun 7,Jun 20,Aug 10,Sep 13 - Dec 21,Jan 11
+TX,Texas,"Hay, alfalfa",120,(NA),(NA),(NA),Apr 15,(NA),Sep 20
+TX,Texas,"Hay, other",4500,(NA),(NA),(NA),May 1,(NA),Sep 30
+TX,Texas,"Oats, fall",60,Sep 7,Sep 20 - Nov 5,Nov 25,May 13,May 23 - Jun 22,Jul 4
+TX,Texas,Peanuts,155,May 1,May 6 - Jun 5,Jun 15,Sep 25,Oct 7 - Nov 16,Nov 30
+TX,Texas,"Rice, all",170,Mar 17,Mar 23 - Apr 26,May 10,Jul 29,Aug 7 - Sep 4,Sep 20
+TX,Texas,Sorghum for grain,2050,Mar 1,Mar 11 - Jun 15,Jul 5,Jun 25,Jul 8 - Nov 16,Dec 6
+TX,Texas,Sorghum for silage,100,Mar 3,Mar 22 - May 23,Jun 28,Jul 1,Jul 15 - Oct 1,Nov 1
+TX,Texas,Soybeans,190,Mar 24,Mar 30 - May 30,Jun 12,Aug 18,Aug 22 - Oct 17,Nov 7
+TX,Texas,Sugarcane,39.7,(NA),(NA),(NA),Oct 10,Nov 1 - Mar 1,Apr 15
+TX,Texas,"Sunflower, all",118.0,Apr 5,May 1 - Jul 4,Jul 15,Aug 20,Sep 1 - Nov 21,Dec 3
+TX,Texas,"Wheat, winter",2450,Sep 4,Sep 12 - Nov 3,Nov 23,May 25,Jun 1 - Jul 2,Jul 12
+UT,Utah,"Barley, spring",30,Mar 20,Apr 1 - Apr 20,May 10,Jul 15,Jul 25 - Aug 15,Sep 1
+UT,Utah,Corn for grain,17,Apr 15,Apr 30 - May 20,Jun 5,Sep 25,Oct 10 - Oct 30,Dec 10
+UT,Utah,Corn for silage,47,May 1,May 5 - May 25,Jun 5,Sep 5,Sep 20 - Oct 5,Oct 20
+UT,Utah,"Hay, alfalfa",530,(NA),(NA),(NA),Jun 1,(NA),Oct 25
+UT,Utah,"Hay, other",160,(NA),(NA),(NA),Jul 10,(NA),Aug 25
+UT,Utah,"Oats, spring",5,Mar 20,Apr 10 - May 5,Jun 1,Jul 25,Aug 15 - Sep 10,Sep 30
+UT,Utah,"Wheat, spring",12,Mar 20,Apr 1 - Apr 20,May 1,Jul 15,Aug 5 - Aug 25,Sep 5
+UT,Utah,"Wheat, winter",135,Aug 20,Aug 25 - Oct 5,Nov 10,Jul 10,Jul 25 - Aug 10,Aug 25
+VA,Virginia,"Barley, fall",43,Sep 18,Sep 26 - Oct 29,Nov 8,May 28,Jun 6 - Jun 25,Jul 1
+VA,Virginia,Corn for grain,330,Apr 5,Apr 11 - May 20,May 29,Aug 31,Sep 6 - Oct 28,Nov 9
+VA,Virginia,Corn for silage,135,Apr 5,Apr 11 - May 20,May 29,Aug 12,Aug 20 - Sep 27,Oct 5
+VA,Virginia,"Cotton, all",63.0,Apr 23,Apr 25 - May 11,May 16,Sep 30,Oct 8 - Nov 20,Nov 27
+VA,Virginia,"Hay, alfalfa",90,(NA),(NA),(NA),May 1,(NA),Oct 20
+VA,Virginia,"Hay, other",1090,(NA),(NA),(NA),May 25,(NA),Oct 1
+VA,Virginia,"Oats, fall",4,Sep 15,Sep 27 - Oct 29,Nov 9,May 28,Jun 9 - Jul 3,Jul 20
+VA,Virginia,Peanuts,12,Apr 25,Apr 30 - May 18,May 25,Sep 18,Sep 25 - Oct 17,Oct 24
+VA,Virginia,Soybeans,570,May 5,May 15 - Jul 3,Jul 9,Oct 4,Oct 16 - Nov 28,Dec 4
+VA,Virginia,"Tobacco, Class 1 1/",17.5,Apr 29,May 3 - May 20,May 26,Jul 26,Aug 4 - Sep 29,Oct 8
+VA,Virginia,"Tobacco, Class 2 2/",0.7,May 7,May 11 - May 29,Jun 4,Aug 7,Aug 12 - Sep 10,Sep 20
+VA,Virginia,"Tobacco, Class 3A 3/",2.0,May 12,May 16 - Jun 9,Jun 16,Aug 17,Aug 27 - Sep 24,Sep 30
+VA,Virginia,"Wheat, winter",210,Sep 25,Oct 10 - Nov 21,Dec 1,Jun 9,Jun 16 - Jul 5,Jul 12
+WA,Washington,"Barley, spring",97,Mar 20,Mar 30 - May 5,May 10,Jul 25,Aug 1 - Aug 30,Sep 5
+WA,Washington,"Beans, dry edible",60.0,Apr 10,Apr 20 - May 25,Jun 5,Aug 10,Aug 20 - Oct 1,Oct 10
+WA,Washington,Corn for grain,105,Apr 10,Apr 20 - May 20,Jun 1,Sep 25,Oct 5 - Nov 15,Nov 25
+WA,Washington,Corn for silage,65,Apr 10,Apr 20 - May 20,Jun 1,Aug 15,Aug 30 - Oct 15,Oct 25
+WA,Washington,"Hay, alfalfa",490,(NA),(NA),(NA),May 15,Jun 1 - Sep 5,Oct 1
+WA,Washington,"Hay, other",320,(NA),(NA),(NA),May 15,Jun 1 - Aug 20,Sep 15
+WA,Washington,"Oats, spring",6,Mar 5,Mar 10 - Apr 10,Apr 20,Jul 15,Aug 1 - Aug 30,Sep 10
+WA,Washington,"Peas, dry edible",85.0,Mar 10,Apr 10 - May 15,May 20,Jul 10,Jul 20 - Aug 20,Aug 30
+WA,Washington,"Potatoes, fall",145.0,Mar 30,Apr 5 - May 10,May 15,Jul 10,Jul 25 - Oct 15,Oct 30
+WA,Washington,"Wheat, spring",585,Mar 15,Mar 25 - Apr 30,May 10,Jul 25,Aug 1 - Aug 30,Sep 5
+WA,Washington,"Wheat, winter",1640,Aug 30,Sep 1 - Oct 10,Oct 20,Jul 15,Jul 25 - Aug 20,Aug 30
+WY,Wyoming,"Barley, spring",64,Mar 18,Mar 26 - May 2,Jun 2,Jul 24,Aug 5 - Aug 26,Sep 17
+WY,Wyoming,"Beans, dry edible",34.0,May 15,May 27 - Jun 11,Jun 19,Sep 5,Sep 12 - Oct 15,Oct 25
+WY,Wyoming,Corn for grain,45,Apr 24,May 3 - May 21,Jun 6,Oct 5,Oct 18 - Nov 24,Dec 10
+WY,Wyoming,Corn for silage,32,Apr 24,May 3 - May 21,Jun 6,Sep 4,Sep 12 - Sep 29,Oct 11
+WY,Wyoming,"Hay, alfalfa",690,(NA),(NA),(NA),Jun 6,(NA),Oct 5
+WY,Wyoming,"Hay, other",580,(NA),(NA),(NA),Jun 19,(NA),Sep 9
+WY,Wyoming,"Oats, spring",10,Apr 3,Apr 14 - May 18,Jun 9,Jul 18,Jul 23 - Sep 1,Sep 15
+WY,Wyoming,Sugarbeets,25.6,Apr 5,Apr 13 - May 2,May 14,Sep 26,Oct 10 - Oct 27,Nov 10
+WY,Wyoming,"Wheat, winter",132,Aug 25,Sep 4 - Sep 20,Sep 28,Jul 13,Jul 22 - Aug 15,Aug 22

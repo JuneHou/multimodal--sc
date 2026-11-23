@@ -1,0 +1,1 @@
+{"sample_order": 0, "function": "def modify_features(df_input) -> pd.DataFrame:\n    \"\"\"\n    Thought 1: Start from the band values of the site as they are.\n    \"\"\"\n    df_output = df_input.copy()\n\n    return df_output\n\n", "score": -0.7826712903337255}

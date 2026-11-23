@@ -1,0 +1,31 @@
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: invalid value encountered in log
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: invalid value encountered in log
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: divide by zero encountered in log
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: invalid value encountered in log
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/sklearn/metrics/_regression.py:483: FutureWarning: 'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+  warnings.warn(
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/sklearn/metrics/_regression.py:483: FutureWarning: 'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+  warnings.warn(
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/sklearn/metrics/_regression.py:483: FutureWarning: 'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+  warnings.warn(
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: invalid value encountered in log1p
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/pandas/core/arrays/masked.py:672: RuntimeWarning: invalid value encountered in log1p
+  result = getattr(ufunc, method)(*inputs2, **kwargs)
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/sklearn/metrics/_regression.py:483: FutureWarning: 'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+  warnings.warn(
+/data/wang/junh/envs/llmfe/lib/python3.11/site-packages/sklearn/metrics/_regression.py:483: FutureWarning: 'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+  warnings.warn(
+crab : -2.174 +- 0.115

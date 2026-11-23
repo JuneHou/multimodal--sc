@@ -1,0 +1,8 @@
+S7 ok: sentinel1 p09 starting program score -0.379718 through LLM-FE's sandbox, direct -0.379718; her SCM alone -0.374406
+S7 ok: sentinel1 p06p09 starting program score -0.470706 through LLM-FE's sandbox, direct -0.470706; her SCM alone -0.482094
+S8 ok: sentinel1 p09 the task file's evaluate gives a program one case at a time, only P01 to P08 (12 calls)
+S8 ok: sentinel1 p06p09 the task file's evaluate gives a program one case at a time, only P01 to P05 (12 calls)
+S7 ok: sentinel2 p09 starting program score -0.577820 through LLM-FE's sandbox, direct -0.577820; her SCM alone -0.570466
+S7 ok: sentinel2 p06p09 starting program score -0.696130 through LLM-FE's sandbox, direct -0.696130; her SCM alone -0.697488
+S8 ok: sentinel2 p09 the task file's evaluate gives a program one case at a time, only P01 to P08 (15 calls)
+S8 ok: sentinel2 p06p09 the task file's evaluate gives a program one case at a time, only P01 to P05 (15 calls)

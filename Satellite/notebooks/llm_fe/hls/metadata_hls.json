@@ -1,0 +1,7 @@
+{
+ "case_id": "the target site of the case; every row of a case belongs to that target or to one of its donor sites",
+ "site_id": "site identifier",
+ "role": "target for the target site of the case, donor for one of its donor sites",
+ "month": "calendar month as YYYY-MM",
+ "ndvi": "NDVI of the site in that month, from Harmonized Landsat and Sentinel-2 imagery"
+}

@@ -1,0 +1,6 @@
+E2 ok: her SCM table holds exactly the months of her grid at all 15 targets
+E3: largest |observed - comparison target| over July 2024 to September 2025: her SCM table 1.1e-16, her SHC table 1.1e-16, her monthly panel 1.1e-16
+E1 ok: hls_a_gpt-oss-120b samples [12, 15, 13] reproduce their search scores [-0.313308, -0.316396, -0.326335]
+E1 ok: hls_b_gpt-oss-120b samples [11, 12, 19] reproduce their search scores [-0.581048, -0.590251, -0.592389]
+E1 ok: hls_a_DeepSeek-V4.1-Flash-thinking-low samples [12, 15, 8] reproduce their search scores [-0.318125, -0.322994, -0.340171]
+E1 ok: hls_b_DeepSeek-V4.1-Flash-thinking-low samples [21, 8, 12] reproduce their search scores [-0.589684, -0.594419, -0.597752]

@@ -1,0 +1,23 @@
+Downloading GitHub repo ebenmichael/augsynth@7e70072232fe75057aa8b5d7af08c7e1aef53ae8
+Running `R CMD build`...
+* checking for file ‘/tmp/RtmpbW34qo/remotes1027f2177045ed/ebenmichael-augsynth-7e70072/DESCRIPTION’ ... OK
+* preparing ‘augsynth’:
+* checking DESCRIPTION meta-information ... OK
+* checking for LF line-endings in source and make files and shell scripts
+* checking for empty or unneeded directories
+* building ‘augsynth_0.2.0.tar.gz’
+* installing *source* package ‘augsynth’ ...
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (augsynth)
+augsynth 0.2.0 

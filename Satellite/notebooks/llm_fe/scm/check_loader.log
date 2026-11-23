@@ -1,0 +1,28 @@
+Found 6072 TIFF files under MONTHLY_DIR
+Parsing 1/6072Parsing 200/6072Parsing 400/6072Parsing 600/6072Parsing 800/6072Parsing 1000/6072Parsing 1200/6072Parsing 1400/6072Parsing 1600/6072Parsing 1800/6072Parsing 2000/6072Parsing 2200/6072Parsing 2400/6072Parsing 2600/6072Parsing 2800/6072Parsing 3000/6072Parsing 3200/6072Parsing 3400/6072Parsing 3600/6072Parsing 3800/6072Parsing 4000/6072Parsing 4200/6072Parsing 4400/6072Parsing 4600/6072Parsing 4800/6072Parsing 5000/6072Parsing 5200/6072Parsing 5400/6072Parsing 5600/6072Parsing 5800/6072Parsing 6000/6072Parsing 6072/6072
+Parsed rows: 35021
+Sites      : 286
+Months     : 2023-11-01 00:00:00 to 2025-07-01 00:00:00
+sensor     band       
+sentinel1  VH             2711
+           VV             2711
+           VV_minus_VH    2711
+sentinel2  B11            3361
+           B12            3361
+           B2             3361
+           B3             3361
+           B4             3361
+           B8             3361
+           NDVI           3361
+           NDWI           3361
+dtype: int64
+
+Treatment sites: 26
+Pre-treatment months: 10 (2023-11-01 00:00:00 to 2024-08-01 00:00:00)
+Post-treatment months: 11 (unused)
+
+Example: treatment_0001 -> ['counterfactual_0001_01', 'counterfactual_0001_02', 'counterfactual_0001_03', 'counterfactual_0001_04', 'counterfactual_0001_05', 'counterfactual_0001_06', 'counterfactual_0001_07', 'counterfactual_0001_08', 'counterfactual_0001_09', 'counterfactual_0001_10']
+PRE_MONTHS ['2023-11', '2023-12', '2024-01', '2024-02', '2024-03', '2024-04', '2024-05', '2024-06', '2024-07', '2024-08']
+donors per target [10] targets 26
+values compared 8870; not in her panel 490; largest difference 0.000e+00
+rows her panel lacks 80 ; all unusable in lb_features_monthly.csv: True ; unusable rows in lb_features_monthly.csv 80

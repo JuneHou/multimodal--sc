@@ -1,0 +1,87 @@
+"""
+[PREFIX]
+
+###
+<Task>
+Estimate the band values of each case's target site in a later month from given information.
+
+###
+<Features>
+[FEATURES]
+
+###
+<Examples>
+[EXAMPLES]
+[SUFFIX]
+"""
+
+@evaluate.run
+def evaluate(data: dict):
+    """ Evaluate the feature transformations on data observations."""
+
+    import json
+    import os
+    import subprocess
+    import numpy as np
+    import pandas as pd
+
+    inputs, outputs, sensor, score_kind = data['inputs'], data['outputs'], data['sensor'], data['score']
+
+    # Months the synthetic control is fitted on: P01 to P08 when it predicts P09, P01 to P05 when it predicts P06 to P09
+    train = {'p09': [f'P{i:02d}' for i in range(1, 9)], 'p06p09': [f'P{i:02d}' for i in range(1, 6)]}[score_kind]
+
+    ids = ['case_id', 'site_id', 'role', 'period_id', 'month']
+
+    def by_case(rows):
+        # The program runs on one case at a time: the target and its ten donors. Each row it returns keeps the case,
+        # site and month of the row it came from, by position, as LLM-FE pairs a program's rows with their results by
+        # position; the program must return as many rows as it received
+        parts = []
+        for case_id, case in rows.groupby('case_id', sort=True):
+            case = case.sort_values(['role', 'site_id', 'period_id'], ascending=[False, True, True]).reset_index(drop=True)
+            out = modify_features(case.copy())
+            if len(out) != len(case):
+                raise ValueError('the program returned a different number of rows')
+            out = out.drop(columns=[c for c in ids if c in out.columns]).reset_index(drop=True)
+            parts.append(pd.concat([case[ids], out], axis=1))
+        return pd.concat(parts, ignore_index=True)
+
+    def plain(v):
+        if isinstance(v, (bool, np.bool_)):
+            return bool(v)
+        if isinstance(v, (int, np.integer)):
+            return int(v)
+        if isinstance(v, (float, np.floating)):
+            return float(v)
+        return v
+
+    X = by_case(inputs[inputs['period_id'].isin(train)])
+    d = X.to_dict(orient='split')
+    table = {'columns': [str(c) for c in d['columns']], 'data': [[plain(v) for v in row] for row in d['data']]}
+
+    # The synthetic control of every case, fitted once on those months
+    proc = subprocess.run([os.environ['SCM_PYTHON'], os.environ['SCM_LIB'], '--search-score', sensor, score_kind],
+                          input=json.dumps(table), capture_output=True, text=True, check=True,
+                          env={**os.environ, 'PYTHONDONTWRITEBYTECODE': '1'})
+    result = json.loads(proc.stdout)
+
+    # Root mean squared error of the predicted bands over cases, bands and held-out months, each error scaled by the
+    # target band's spread over P01 to P08 (lower is better)
+    score = -1 * result['rmse']
+
+    return score, inputs, outputs
+
+
+@equation.evolve
+def modify_features(df_input) -> pd.DataFrame:
+    """
+    Thought 1: The radar vegetation index measures how much of the backscatter comes from scattering inside the vegetation, from VV and VH converted from decibels to linear power.
+    New Feature 1: RVI | RVI = 4 * 10 ** (df['VH'] / 10) / (10 ** (df['VV'] / 10) + 10 ** (df['VH'] / 10))
+    """
+    df_output = df_input.copy()
+    # Radar vegetation index from VV and VH in linear power
+    vh = 10 ** (df_input['VH'] / 10)
+    vv = 10 ** (df_input['VV'] / 10)
+    df_output['RVI'] = 4 * vh / (vv + vh)
+
+    return df_output

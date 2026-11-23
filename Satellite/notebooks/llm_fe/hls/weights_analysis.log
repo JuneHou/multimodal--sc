@@ -1,0 +1,5 @@
+W2: her weights times her donors' NDVI against her scm_counterfactual, max |d| 0
+W1: LLM-FE, gpt-oss-120b, search a, mean weights times donors' NDVI against its counterfactuals, max |d| 3.3e-16
+W1: LLM-FE, gpt-oss-120b, search b, mean weights times donors' NDVI against its counterfactuals, max |d| 3.3e-16
+W1: LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a, mean weights times donors' NDVI against its counterfactuals, max |d| 2.2e-16
+W1: LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b, mean weights times donors' NDVI against its counterfactuals, max |d| 2.2e-16

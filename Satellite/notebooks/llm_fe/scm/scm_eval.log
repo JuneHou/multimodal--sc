@@ -1,0 +1,41 @@
+E2 ok: sentinel1 her SCM through scm_eval equals her_scm_P10.csv in all 36 cell bands
+E1 ok: scm_sentinel1_p09_gpt-oss-120b samples [21, 18, 17] reproduce their search scores [-0.359348, -0.361684, -0.363011]
+scm_sentinel1_p06p09_gpt-oss-120b sample 19 raised at P10: Cannot convert non-finite values (NA or inf) to integer.Replace or remove non-finite values or cast to an integer typethat supports these values (e.g. 'Int64')
+scm_sentinel1_p06p09_gpt-oss-120b sample 18 raised at P10: Cannot convert non-finite values (NA or inf) to integer.Replace or remove non-finite values or cast to an integer typethat supports these values (e.g. 'Int64')
+E1 ok: scm_sentinel1_p06p09_gpt-oss-120b samples [0, 19, 18] reproduce their search scores [-0.470706, -0.47313, -0.4878]
+E1 ok: scm_sentinel1_p09_DeepSeek-V4.1-Flash-thinking-low samples [6, 13, 12] reproduce their search scores [-0.360254, -0.365235, -0.367376]
+E1 ok: scm_sentinel1_p06p09_DeepSeek-V4.1-Flash-thinking-low samples [0, 14, 19] reproduce their search scores [-0.470706, -0.490771, -0.497962]
+E2 ok: sentinel2 her SCM through scm_eval equals her_scm_P10.csv in all 120 cell bands
+E1 ok: scm_sentinel2_p09_gpt-oss-120b samples [0, 3, 13] reproduce their search scores [-0.57782, -0.595983, -0.596314]
+E1 ok: scm_sentinel2_p06p09_gpt-oss-120b samples [14, 10, 9] reproduce their search scores [-0.664842, -0.690546, -0.690688]
+E1 ok: scm_sentinel2_p09_DeepSeek-V4.1-Flash-thinking-low samples [0, 16, 9] reproduce their search scores [-0.57782, -0.583223, -0.594249]
+E1 ok: scm_sentinel2_p06p09_DeepSeek-V4.1-Flash-thinking-low samples [8, 15, 14] reproduce their search scores [-0.676594, -0.677799, -0.681198]
+E3 ok: all 6 methods predict the same 156 cell bands, scored against one target
+E4: her SHC scored against the one target vs her 27 printed per-cell values, max |d| = 4.2e-07
+
+programs averaged per arm
+   sensor                            model search  sample  search_score  used
+sentinel1                     gpt-oss-120b      a      21     -0.359348  True
+sentinel1                     gpt-oss-120b      a      18     -0.361684  True
+sentinel1                     gpt-oss-120b      a      17     -0.363011  True
+sentinel1                     gpt-oss-120b      b       0     -0.470706  True
+sentinel1                     gpt-oss-120b      b      19     -0.473130 False
+sentinel1                     gpt-oss-120b      b      18     -0.487800 False
+sentinel1 DeepSeek-V4.1-Flash-thinking-low      a       6     -0.360254  True
+sentinel1 DeepSeek-V4.1-Flash-thinking-low      a      13     -0.365235  True
+sentinel1 DeepSeek-V4.1-Flash-thinking-low      a      12     -0.367376  True
+sentinel1 DeepSeek-V4.1-Flash-thinking-low      b       0     -0.470706  True
+sentinel1 DeepSeek-V4.1-Flash-thinking-low      b      14     -0.490771  True
+sentinel1 DeepSeek-V4.1-Flash-thinking-low      b      19     -0.497962  True
+sentinel2                     gpt-oss-120b      a       0     -0.577820  True
+sentinel2                     gpt-oss-120b      a       3     -0.595983  True
+sentinel2                     gpt-oss-120b      a      13     -0.596314  True
+sentinel2                     gpt-oss-120b      b      14     -0.664842  True
+sentinel2                     gpt-oss-120b      b      10     -0.690546  True
+sentinel2                     gpt-oss-120b      b       9     -0.690688  True
+sentinel2 DeepSeek-V4.1-Flash-thinking-low      a       0     -0.577820  True
+sentinel2 DeepSeek-V4.1-Flash-thinking-low      a      16     -0.583223  True
+sentinel2 DeepSeek-V4.1-Flash-thinking-low      a       9     -0.594249  True
+sentinel2 DeepSeek-V4.1-Flash-thinking-low      b       8     -0.676594  True
+sentinel2 DeepSeek-V4.1-Flash-thinking-low      b      15     -0.677799  True
+sentinel2 DeepSeek-V4.1-Flash-thinking-low      b      14     -0.681198  True

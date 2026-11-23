@@ -1,0 +1,55 @@
+"""
+[PREFIX]
+
+###
+<Task>
+Each row is one month of one site, with the mean Sentinel-1 radar backscatter of the site that month. The rows of a site are in month order. A historical synthetic control predicts each site's next month from the site's own past only. Before matching, the seasonal cycle of every feature column is removed and the column is smoothed over time and scaled. The site's latest 4 months are then matched to its own earlier 4-month stretches on all feature columns jointly, and the next month of every band is predicted from the months that followed the closest stretches. Create new feature columns that help this matching find stretches whose following month looks like the site's real next month. The program receives the months of one site at a time and must return every row it receives, with site_id, period_id and month unchanged. The original band columns are always used as they are, so changing them has no effect. Every new column must be numeric with a finite value in every row. Result gives the site's band values in the following month, or held out for the last month.
+
+###
+<Features>
+[FEATURES]
+
+###
+<Examples>
+[EXAMPLES]
+[SUFFIX]
+"""
+
+@evaluate.run
+def evaluate(data: dict):
+    """ Evaluate the feature transformations on data observations."""
+
+    import json
+    import os
+    import subprocess
+    import pandas as pd
+
+    inputs, outputs, sensor = data['inputs'], data['outputs'], data['sensor']
+
+    # The program runs on the months of one site at a time
+    parts = []
+    for site_id, rows in inputs.groupby('site_id', sort=True):
+        parts.append(modify_features(rows.sort_values('period_id').reset_index(drop=True).copy()))
+    X = pd.concat(parts, ignore_index=True)
+
+    # Held-out check of the historical synthetic control: month P09 predicted from P01 to P08 of every site
+    proc = subprocess.run([os.environ['SHC_PYTHON'], os.environ['SHC_LIB'], '--check', sensor, 'search'],
+                          input=X.to_json(orient='split', double_precision=15),
+                          capture_output=True, text=True, check=True,
+                          env={**os.environ, 'PYTHONDONTWRITEBYTECODE': '1'})
+    result = json.loads(proc.stdout)
+
+    # Standardized squared error of the predicted bands, averaged over bands and sites (lower is better)
+    score = -1 * result['mean_score']
+
+    return score, inputs, outputs
+
+
+@equation.evolve
+def modify_features(df_input) -> pd.DataFrame:
+    """
+    Thought 1: Start from the band values of the site as they are.
+    """
+    df_output = df_input.copy()
+
+    return df_output

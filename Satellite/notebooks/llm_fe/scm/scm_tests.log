@@ -1,0 +1,16 @@
+S2 ok: her cells 2, 4, 6, 8 and 20 match their sha256; her notebook and llm_band_sc unchanged
+S3 ok: sentinel1 12 cells, 0 skipped, mean joint 0.1763; sentinel2 15 cells, 0 skipped, mean joint 0.1841
+S4 ok: programs see P01-P08 (search) and P01-P09 (final), one case at a time; no new value at the held-out month
+S5 ok: sentinel1 one added column changes the weights of 12 of 12 cells; search mean joint 0.1402 -> 0.1388
+S5 ok: sentinel2 one added column changes the weights of 14 of 15 cells; search mean joint 0.3254 -> 0.3339
+P1 ok: the pipe path returns the direct scores exactly, also for a new column with missing values, which stays numeric
+P2 ok: sentinel1 search score p09 0.374406 over 36 errors equals the pooled P09 check; p06p09 0.482094 over 144 errors, one fit on P01-P05 whose P06 predictions equal the check's; left out []; pipe equals direct with a new column
+P2 ok: sentinel2 search score p09 0.570466 over 120 errors equals the pooled P09 check; p06p09 0.697488 over 472 errors, one fit on P01-P05 whose P06 predictions equal the check's; left out [('treatment_0006', 'P08')]; pipe equals direct with a new column
+P3 ok: sentinel1 drop VV: weights change in 12 of 12 cells; all her bands still predicted and scored on their untouched values
+P3 ok: sentinel1 bend VV: weights change in 12 of 12 cells; all her bands still predicted and scored on their untouched values
+P3 ok: sentinel2 drop B2: weights change in 14 of 15 cells; all her bands still predicted and scored on their untouched values
+P3 ok: sentinel2 bend B2: weights change in 14 of 15 cells; all her bands still predicted and scored on their untouched values
+P3 ok: the table unchanged reproduces her_scm_P10.csv exactly; a table of identifiers only gets no score
+S1b ok: her_panel.csv equals her loader (16145 rows) and lb_features_monthly.csv (8870 values, largest difference 0)
+all gates passed
+exit 0

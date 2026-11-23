@@ -1,0 +1,15 @@
+{
+ "case_id": "the target site of the case; every row of a case belongs to that target or to one of its ten donor sites",
+ "site_id": "site identifier",
+ "role": "target for the target site of the case, donor for one of its ten donor sites",
+ "period_id": "month index, P01 is November 2023",
+ "month": "calendar month as YYYY-MM",
+ "B2": "mean blue reflectance of the site (Sentinel-2 band 2)",
+ "B3": "mean green reflectance (Sentinel-2 band 3)",
+ "B4": "mean red reflectance (Sentinel-2 band 4)",
+ "B8": "mean near infrared reflectance (Sentinel-2 band 8)",
+ "B11": "mean shortwave infrared reflectance (Sentinel-2 band 11)",
+ "B12": "mean shortwave infrared reflectance (Sentinel-2 band 12)",
+ "NDVI": "mean over the site's pixels of the vegetation index (B8 - B4) / (B8 + B4)",
+ "NDWI": "mean over the site's pixels of the water index (B8 - B11) / (B8 + B11)"
+}

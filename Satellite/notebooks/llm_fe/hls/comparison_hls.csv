@@ -1,0 +1,289 @@
+table,method,target,value
+1,her SCM,T0001,0.05959918974999623
+1,her SCM,T0029,0.022136516613039482
+1,her SCM,T0035,0.03560354286839088
+1,her SCM,T0044,0.07660433119700696
+1,her SCM,T0047,0.04878830732880652
+1,her SCM,T0048,0.07944157255517358
+1,her SCM,T0053,0.008208425060762754
+1,her SCM,T0056,0.01996826745187051
+1,her SCM,T0057,0.03274198903633253
+1,her SCM,T0058,0.03547918038907806
+1,her SCM,T0061,0.012690005686356282
+1,her SCM,T0072,0.07002446884185724
+1,her SCM,T0074,0.03066325173021519
+1,her SCM,T0075,0.13045528012100702
+1,her SCM,T0080,0.042031443057817364
+1,her SCM,mean,0.0469623847791807
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,0.059599199685001554
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,0.010910119968448507
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,0.05626828412561964
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,0.09252879857228107
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,0.05002598334659376
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,0.07894332262706141
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,0.014066384959698376
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,0.020756875892177104
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,0.040172861122557336
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,0.0368881297944474
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,0.014479305747033872
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,0.07069355761976723
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,0.013530007121659592
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,0.13183378732932285
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,0.042412524572706896
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",mean,0.048873942832291774
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,0.05959920937018251
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,0.0016251753039422834
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,0.04478749502570753
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,0.09148692744759543
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,0.04514563567730929
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,0.07820579840092932
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,0.007647555056973343
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,0.021986641685068177
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,0.034157538600209994
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,0.03680878097107604
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,0.009020246711396679
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,0.06355329264072834
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,-0.009449803214392073
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,0.1274829422309191
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,0.03996559623929673
+1,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",mean,0.04346820214312951
+1,"LLM-FE, gpt-oss-120b, search a",T0001,0.059599204439535786
+1,"LLM-FE, gpt-oss-120b, search a",T0029,0.0025230550756307536
+1,"LLM-FE, gpt-oss-120b, search a",T0035,0.04322356937497156
+1,"LLM-FE, gpt-oss-120b, search a",T0044,0.07416754577303855
+1,"LLM-FE, gpt-oss-120b, search a",T0047,0.04472936593395674
+1,"LLM-FE, gpt-oss-120b, search a",T0048,0.08039406150719083
+1,"LLM-FE, gpt-oss-120b, search a",T0053,0.009950600306785653
+1,"LLM-FE, gpt-oss-120b, search a",T0056,0.021298195083468793
+1,"LLM-FE, gpt-oss-120b, search a",T0057,0.03616344155748398
+1,"LLM-FE, gpt-oss-120b, search a",T0058,0.029498317199638135
+1,"LLM-FE, gpt-oss-120b, search a",T0061,0.00933318478315936
+1,"LLM-FE, gpt-oss-120b, search a",T0072,0.06620955345689028
+1,"LLM-FE, gpt-oss-120b, search a",T0074,0.004783354197406492
+1,"LLM-FE, gpt-oss-120b, search a",T0075,0.12756563256312678
+1,"LLM-FE, gpt-oss-120b, search a",T0080,0.0404081180389716
+1,"LLM-FE, gpt-oss-120b, search a",mean,0.043323146619417024
+1,"LLM-FE, gpt-oss-120b, search b",T0001,0.05959920518139132
+1,"LLM-FE, gpt-oss-120b, search b",T0029,0.002142337343025469
+1,"LLM-FE, gpt-oss-120b, search b",T0035,0.04286915103841127
+1,"LLM-FE, gpt-oss-120b, search b",T0044,0.07638386285123887
+1,"LLM-FE, gpt-oss-120b, search b",T0047,0.045601736615529714
+1,"LLM-FE, gpt-oss-120b, search b",T0048,0.079469385174565
+1,"LLM-FE, gpt-oss-120b, search b",T0053,0.007961327922572006
+1,"LLM-FE, gpt-oss-120b, search b",T0056,0.022112579410501945
+1,"LLM-FE, gpt-oss-120b, search b",T0057,0.03459462075828252
+1,"LLM-FE, gpt-oss-120b, search b",T0058,0.03140382657808347
+1,"LLM-FE, gpt-oss-120b, search b",T0061,0.01187080772083598
+1,"LLM-FE, gpt-oss-120b, search b",T0072,0.06489832420803657
+1,"LLM-FE, gpt-oss-120b, search b",T0074,0.00647864600974287
+1,"LLM-FE, gpt-oss-120b, search b",T0075,0.12750130075081648
+1,"LLM-FE, gpt-oss-120b, search b",T0080,0.03897921042961564
+1,"LLM-FE, gpt-oss-120b, search b",mean,0.04345775479950994
+1,"prompt, with donors, gpt-oss-120b",T0001,0.018374067624710732
+1,"prompt, with donors, gpt-oss-120b",T0029,0.0035629570298218783
+1,"prompt, with donors, gpt-oss-120b",T0035,-0.017243563072849223
+1,"prompt, with donors, gpt-oss-120b",T0044,0.0035001549681117463
+1,"prompt, with donors, gpt-oss-120b",T0047,0.029390729287093804
+1,"prompt, with donors, gpt-oss-120b",T0048,0.02185605026887981
+1,"prompt, with donors, gpt-oss-120b",T0053,0.016460321808844134
+1,"prompt, with donors, gpt-oss-120b",T0056,0.024984745085544293
+1,"prompt, with donors, gpt-oss-120b",T0057,-0.0869709467906849
+1,"prompt, with donors, gpt-oss-120b",T0058,-0.17314863996733104
+1,"prompt, with donors, gpt-oss-120b",T0061,-0.03347163109190335
+1,"prompt, with donors, gpt-oss-120b",T0072,0.03145894379447452
+1,"prompt, with donors, gpt-oss-120b",T0074,-0.019135595035653253
+1,"prompt, with donors, gpt-oss-120b",T0075,0.37544439911507643
+1,"prompt, with donors, gpt-oss-120b",T0080,0.02144702328641111
+1,"prompt, with donors, gpt-oss-120b",mean,0.014433934420703112
+2,her SHC,T0001,-0.0507588344172503
+2,her SHC,T0029,-0.06206419961850659
+2,her SHC,T0035,0.017157487705840985
+2,her SHC,T0044,0.03205416447991997
+2,her SHC,T0047,-0.003760215371056863
+2,her SHC,T0048,-0.011814094302874315
+2,her SHC,T0053,-0.019492020930553283
+2,her SHC,T0056,0.0068966552402041454
+2,her SHC,T0057,0.022466669893870955
+2,her SHC,T0058,-0.06041426050331089
+2,her SHC,T0061,-0.04715048563833857
+2,her SHC,T0072,-0.007333095901210192
+2,her SHC,T0074,0.008109665205087787
+2,her SHC,T0075,0.0031191647498057065
+2,her SHC,T0080,0.004988617145993357
+2,her SHC,mean,-0.011199652150825207
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0001,-0.018843730281681736
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0029,-0.03293938580123464
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0035,0.028495419381139604
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0044,0.044525029712474774
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0047,0.0009140111247530521
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0048,-0.0010930870516075257
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0053,-0.008015213822243386
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0056,0.013616322592465665
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0057,0.022330831634933507
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0058,-0.024269477835428876
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0061,-0.02647824319689392
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0072,-0.0034618440992647548
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0074,0.006220670475768834
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0075,0.007288483399512417
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0080,0.0051379813078322
+2,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",mean,0.0008951845027016808
+2,"prompt, target alone, GLM-5.3",T0001,-0.018843730281681736
+2,"prompt, target alone, GLM-5.3",T0029,-0.03293938580123464
+2,"prompt, target alone, GLM-5.3",T0035,0.028495419381139604
+2,"prompt, target alone, GLM-5.3",T0044,0.044525029712474774
+2,"prompt, target alone, GLM-5.3",T0047,0.0009140111247530521
+2,"prompt, target alone, GLM-5.3",T0048,-0.0010930870516075257
+2,"prompt, target alone, GLM-5.3",T0053,-0.008015213822243386
+2,"prompt, target alone, GLM-5.3",T0056,0.013616322592465665
+2,"prompt, target alone, GLM-5.3",T0057,0.022330831634933507
+2,"prompt, target alone, GLM-5.3",T0058,-0.024269477835428876
+2,"prompt, target alone, GLM-5.3",T0061,-0.02647824319689392
+2,"prompt, target alone, GLM-5.3",T0072,-0.0034618440992647548
+2,"prompt, target alone, GLM-5.3",T0074,0.006220670475768834
+2,"prompt, target alone, GLM-5.3",T0075,0.007288483399512417
+2,"prompt, target alone, GLM-5.3",T0080,0.0051379813078322
+2,"prompt, target alone, GLM-5.3",mean,0.0008951845027016808
+2,"prompt, target alone, gpt-oss-120b",T0001,-0.01184373028168173
+2,"prompt, target alone, gpt-oss-120b",T0029,-0.03293938580123464
+2,"prompt, target alone, gpt-oss-120b",T0035,0.028495419381139604
+2,"prompt, target alone, gpt-oss-120b",T0044,0.044525029712474774
+2,"prompt, target alone, gpt-oss-120b",T0047,0.0009140111247530521
+2,"prompt, target alone, gpt-oss-120b",T0048,0.002906912948392478
+2,"prompt, target alone, gpt-oss-120b",T0053,-0.008015213822243386
+2,"prompt, target alone, gpt-oss-120b",T0056,0.013616322592465665
+2,"prompt, target alone, gpt-oss-120b",T0057,0.022330831634933507
+2,"prompt, target alone, gpt-oss-120b",T0058,-0.024269477835428876
+2,"prompt, target alone, gpt-oss-120b",T0061,-0.02647824319689392
+2,"prompt, target alone, gpt-oss-120b",T0072,0.034871489234068576
+2,"prompt, target alone, gpt-oss-120b",T0074,-0.0077793295242311045
+2,"prompt, target alone, gpt-oss-120b",T0075,0.007288483399512417
+2,"prompt, target alone, gpt-oss-120b",T0080,0.0051379813078322
+2,"prompt, target alone, gpt-oss-120b",mean,0.003250740058257241
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,0.0496179322474587
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,0.06814117966664243
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,0.05458316176144114
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,0.02245956794844929
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,0.03707484312060794
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,0.06895540175563118
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,0.025999353790440185
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,0.06820566988722698
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,0.04034876087361715
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,0.022703794888652234
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,0.03713910342891616
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,0.03144914492526965
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,0.11886581404452116
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,0.06340067078748185
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,0.043560292104293574
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",mean,0.050166979415376636
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,0.04961794651325111
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,0.06570765688788911
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,0.05778663634612848
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,0.021179274699885717
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,0.025616778836268273
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,0.0642709227342997
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,0.022096508197199955
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,0.0834236191612959
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,0.03941681819579707
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,0.021674167976530236
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,0.032230022715172654
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,0.02723985413805691
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,0.10817851615633195
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,0.057656150354611066
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,0.03912907294559682
+3,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",mean,0.04768159639055434
+3,"LLM-FE, gpt-oss-120b, search a",T0001,0.04961794094847451
+3,"LLM-FE, gpt-oss-120b, search a",T0029,0.06469962368345976
+3,"LLM-FE, gpt-oss-120b, search a",T0035,0.055391004892875205
+3,"LLM-FE, gpt-oss-120b, search a",T0044,0.02014492877096918
+3,"LLM-FE, gpt-oss-120b, search a",T0047,0.029154431678443806
+3,"LLM-FE, gpt-oss-120b, search a",T0048,0.06122388703673575
+3,"LLM-FE, gpt-oss-120b, search a",T0053,0.021387494727827663
+3,"LLM-FE, gpt-oss-120b, search a",T0056,0.08445531231758636
+3,"LLM-FE, gpt-oss-120b, search a",T0057,0.0340666136246026
+3,"LLM-FE, gpt-oss-120b, search a",T0058,0.015821976814961156
+3,"LLM-FE, gpt-oss-120b, search a",T0061,0.029450380344991544
+3,"LLM-FE, gpt-oss-120b, search a",T0072,0.02801893274854406
+3,"LLM-FE, gpt-oss-120b, search a",T0074,0.10875153709705003
+3,"LLM-FE, gpt-oss-120b, search a",T0075,0.05765615217665355
+3,"LLM-FE, gpt-oss-120b, search a",T0080,0.04722408424964791
+3,"LLM-FE, gpt-oss-120b, search a",mean,0.0471376200741882
+3,"LLM-FE, gpt-oss-120b, search b",T0001,0.04961794501337077
+3,"LLM-FE, gpt-oss-120b, search b",T0029,0.06702533824663237
+3,"LLM-FE, gpt-oss-120b, search b",T0035,0.05835619003557662
+3,"LLM-FE, gpt-oss-120b, search b",T0044,0.018549757022738804
+3,"LLM-FE, gpt-oss-120b, search b",T0047,0.03014086180158259
+3,"LLM-FE, gpt-oss-120b, search b",T0048,0.06449008845291744
+3,"LLM-FE, gpt-oss-120b, search b",T0053,0.0224127479487875
+3,"LLM-FE, gpt-oss-120b, search b",T0056,0.08337427281495623
+3,"LLM-FE, gpt-oss-120b, search b",T0057,0.03710086836427016
+3,"LLM-FE, gpt-oss-120b, search b",T0058,0.01903400587007979
+3,"LLM-FE, gpt-oss-120b, search b",T0061,0.03378043486349362
+3,"LLM-FE, gpt-oss-120b, search b",T0072,0.02800343087678528
+3,"LLM-FE, gpt-oss-120b, search b",T0074,0.11555070430194854
+3,"LLM-FE, gpt-oss-120b, search b",T0075,0.05765614771504538
+3,"LLM-FE, gpt-oss-120b, search b",T0080,0.041525804002289654
+3,"LLM-FE, gpt-oss-120b, search b",mean,0.048441239822031655
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0001,0.007753115646459034
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0029,0.07171162474027137
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0035,0.03222658309665882
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0044,0.020410944997569826
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0047,0.052866200752730255
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0048,0.060457043113757276
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0053,0.015000709030507249
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0056,0.035411561526526254
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0057,0.03476212776016548
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0058,0.015875988502952396
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0061,0.06538963442143113
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0072,0.11996929322559248
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0074,0.1295928795476094
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0075,0.05762176190286389
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",T0080,0.04541294271474315
+3,"prompt, with donors, DeepSeek-V4.1-Flash-thinking-low",mean,0.05096416073198919
+3,"prompt, with donors, gpt-oss-120b",T0001,0.18125548442457526
+3,"prompt, with donors, gpt-oss-120b",T0029,0.27439988898664763
+3,"prompt, with donors, gpt-oss-120b",T0035,0.13299363307649376
+3,"prompt, with donors, gpt-oss-120b",T0044,0.011561689601843375
+3,"prompt, with donors, gpt-oss-120b",T0047,0.018804330043010502
+3,"prompt, with donors, gpt-oss-120b",T0048,0.15195250755953027
+3,"prompt, with donors, gpt-oss-120b",T0053,0.051470917499485104
+3,"prompt, with donors, gpt-oss-120b",T0056,0.40885789722898186
+3,"prompt, with donors, gpt-oss-120b",T0057,0.0330275249114317
+3,"prompt, with donors, gpt-oss-120b",T0058,0.10545472481528492
+3,"prompt, with donors, gpt-oss-120b",T0061,0.16568401448230538
+3,"prompt, with donors, gpt-oss-120b",T0072,0.043036758792781515
+3,"prompt, with donors, gpt-oss-120b",T0074,0.150976999114061
+3,"prompt, with donors, gpt-oss-120b",T0075,0.04981493060786511
+3,"prompt, with donors, gpt-oss-120b",T0080,0.04649286279330031
+3,"prompt, with donors, gpt-oss-120b",mean,0.12171894426250653
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0001,0.008477794283756418
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0029,0.009154961487155637
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0035,0.013299515333724105
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0044,0.050099454218692656
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0047,0.00916869355939863
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0048,0.013113084569646556
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0053,0.009936561743493558
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0056,0.05318412050311517
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0057,0.010222711593680494
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0058,0.012463631853561155
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0061,0.0050601885327658915
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0072,0.048595874506609286
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0074,0.020990389472924982
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0075,0.05569746450873693
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",T0080,0.011463668360545161
+4,"prompt, target alone, DeepSeek-V4.1-Flash-thinking-low",mean,0.022061874301853777
+4,"prompt, target alone, gpt-oss-120b",T0001,0.0475059891152415
+4,"prompt, target alone, gpt-oss-120b",T0029,0.018515616528511226
+4,"prompt, target alone, gpt-oss-120b",T0035,0.016100378258607332
+4,"prompt, target alone, gpt-oss-120b",T0044,0.04967131316061744
+4,"prompt, target alone, gpt-oss-120b",T0047,0.02158544569859971
+4,"prompt, target alone, gpt-oss-120b",T0048,0.03910173069125232
+4,"prompt, target alone, gpt-oss-120b",T0053,0.017194313776614952
+4,"prompt, target alone, gpt-oss-120b",T0056,0.11599409754261217
+4,"prompt, target alone, gpt-oss-120b",T0057,0.07218012965372186
+4,"prompt, target alone, gpt-oss-120b",T0058,0.00445108394141064
+4,"prompt, target alone, gpt-oss-120b",T0061,0.050889059166980166
+4,"prompt, target alone, gpt-oss-120b",T0072,0.048869035558542044
+4,"prompt, target alone, gpt-oss-120b",T0074,0.13126126212734396
+4,"prompt, target alone, gpt-oss-120b",T0075,0.03146502316039685
+4,"prompt, target alone, gpt-oss-120b",T0080,0.1641943562770092
+4,"prompt, target alone, gpt-oss-120b",mean,0.05526525564383075

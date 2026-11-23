@@ -1,0 +1,12 @@
+P1 ok: a input holds months 2023-10 to 2024-05, all before 2024-06, 58668 rows, candidates per case 495 to 704
+P1 ok: b input holds months 2023-10 to 2024-02, all before 2024-03, 31776 rows, candidates per case 495 to 704
+P1 ok: final input holds months 2023-10 to 2024-06, all before 2024-07, 67867 rows, candidates per case 495 to 704
+P1 ok: effect input holds months 2023-10 to 2024-09, all before 2024-10, 95464 rows, candidates per case 495 to 704
+P2 ok: a with NDVI alone the chosen donors are the ten of lowest NDVI RMSE at all 15 targets
+P2 ok: b with NDVI alone the chosen donors are the ten of lowest NDVI RMSE at all 15 targets
+P2 ok: final with NDVI alone the chosen donors are the ten of lowest NDVI RMSE at all 15 targets
+P2 ok: effect with NDVI alone the chosen donors are the ten of lowest NDVI RMSE at all 15 targets
+P3 ok: NDVI alone, ten distinct complete controls per target in windows a, final and effect
+P3 ok: NDVI and kNDVI, ten distinct complete controls per target in windows a, final and effect
+P5 ok: search a, NDVI and kNDVI, 58668 rows: score -0.224729 in 3.5 s
+all pool gates passed

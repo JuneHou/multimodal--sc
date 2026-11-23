@@ -1,0 +1,11 @@
+T1 ok: a program input holds months 2023-10 to 2024-05, all before 2024-06, 1012 rows, 15 cases
+T1 ok: b program input holds months 2023-10 to 2024-02, all before 2024-03, 555 rows, 15 cases
+T1 ok: final program input holds months 2023-10 to 2024-06, all before 2024-07, 1168 rows, 15 cases
+T1 ok: effect program input holds months 2023-10 to 2024-09, all before 2024-10, 1636 rows, 15 cases
+T2 ok: augsynth's own prediction equals the weighted donor values (max |d| 1.2e-14); held-out rows set to 0 leave the weights unchanged (max |d| 0.0e+00)
+T3 ok: an added column changes the weights at 14 of 15 targets; predictions are the weights times the donors' observed NDVI
+T4 ok: search a score of the table plus one column {'rmse': 0.39038981890956076, 'n': 15}
+T4 ok: search b score of the table plus one column {'rmse': 0.667708642685706, 'n': 59}
+T4 ok: final predictions for 15 targets, months per target 3 to 3
+T4 ok: effect predictions for 15 targets, months per target 7 to 11
+all gates passed
