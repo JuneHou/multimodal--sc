@@ -1,0 +1,2 @@
+LLM-FE was adopted in two ways in front of the collaborator's synthetic control (SCM) on the HLS monthly NDVI of the 15 Hurricane Helene targets. As a feature step it lowers the collaborator's bias before Helene from 0.0415 to between 0.0352 and 0.0396 and leaves the estimated effect after Helene near the collaborator's. As a donor choice it lowers the bias to between 0.0175 and 0.0221, and the estimated effect falls from 0.0470 to between 0.0034 and 0.0060.
+

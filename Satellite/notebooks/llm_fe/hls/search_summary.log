@@ -1,0 +1,59 @@
+donors                            model search  programs  scored  better_than_start  start_score  best_score
+   her                     gpt-oss-120b      a        21      10                  5    -0.390390   -0.313308
+   her                     gpt-oss-120b      b        21      10                  9    -0.667709   -0.581048
+   her DeepSeek-V4.1-Flash-thinking-low      a        21      10                 10    -0.390390   -0.318125
+   her DeepSeek-V4.1-Flash-thinking-low      b        21      10                 10    -0.667709   -0.589684
+  pool                     gpt-oss-120b      a        21      19                 12    -0.224729   -0.182556
+  pool                     gpt-oss-120b      b        21      16                  6    -0.436733   -0.419834
+  pool DeepSeek-V4.1-Flash-thinking-low      a        21      11                 10    -0.224729   -0.156098
+  pool DeepSeek-V4.1-Flash-thinking-low      b        15      10                  3    -0.436733   -0.411202
+
+unscored programs of the four searches with her donors:
+  20  the fit returned no finite prediction
+  14  augsynth stopped with incorrect number of dimensions
+  10  the program's own code failed
+
+hls_a_gpt-oss-120b sample 5: the fit returned no finite prediction
+hls_a_gpt-oss-120b sample 6: the program's own code failed
+hls_a_gpt-oss-120b sample 7: the fit returned no finite prediction
+hls_a_gpt-oss-120b sample 8: the fit returned no finite prediction
+hls_a_gpt-oss-120b sample 9: augsynth stopped with incorrect number of dimensions
+hls_a_gpt-oss-120b sample 10: the fit returned no finite prediction
+hls_a_gpt-oss-120b sample 11: the fit returned no finite prediction
+hls_a_gpt-oss-120b sample 18: the program's own code failed
+hls_a_gpt-oss-120b sample 20: the program's own code failed
+hls_a_gpt-oss-120b sample 21: augsynth stopped with incorrect number of dimensions
+hls_a_gpt-oss-120b sample 22: the fit returned no finite prediction
+hls_b_gpt-oss-120b sample 3: the program's own code failed
+hls_b_gpt-oss-120b sample 5: the program's own code failed
+hls_b_gpt-oss-120b sample 6: the fit returned no finite prediction
+hls_b_gpt-oss-120b sample 7: the program's own code failed
+hls_b_gpt-oss-120b sample 9: the fit returned no finite prediction
+hls_b_gpt-oss-120b sample 14: the fit returned no finite prediction
+hls_b_gpt-oss-120b sample 15: the fit returned no finite prediction
+hls_b_gpt-oss-120b sample 16: augsynth stopped with incorrect number of dimensions
+hls_b_gpt-oss-120b sample 17: the fit returned no finite prediction
+hls_b_gpt-oss-120b sample 21: the program's own code failed
+hls_b_gpt-oss-120b sample 22: the program's own code failed
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 2: the fit returned no finite prediction
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 4: the fit returned no finite prediction
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 6: augsynth stopped with incorrect number of dimensions
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 7: augsynth stopped with incorrect number of dimensions
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 11: the program's own code failed
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 17: the fit returned no finite prediction
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 18: the fit returned no finite prediction
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 19: the fit returned no finite prediction
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 20: augsynth stopped with incorrect number of dimensions
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 21: augsynth stopped with incorrect number of dimensions
+hls_a_DeepSeek-V4.1-Flash-thinking-low sample 22: augsynth stopped with incorrect number of dimensions
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 2: augsynth stopped with incorrect number of dimensions
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 3: augsynth stopped with incorrect number of dimensions
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 4: augsynth stopped with incorrect number of dimensions
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 5: the fit returned no finite prediction
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 6: augsynth stopped with incorrect number of dimensions
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 7: the fit returned no finite prediction
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 9: augsynth stopped with incorrect number of dimensions
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 14: the program's own code failed
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 15: augsynth stopped with incorrect number of dimensions
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 17: the fit returned no finite prediction
+hls_b_DeepSeek-V4.1-Flash-thinking-low sample 19: the fit returned no finite prediction

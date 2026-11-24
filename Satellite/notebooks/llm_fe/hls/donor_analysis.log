@@ -1,0 +1,11 @@
+D1 ok: every set's per-target effect equals its Table 1 value (largest difference below 1e-9)
+D2 ok: her weights times her donors' NDVI equal her scm_counterfactual at every month of her grid
+
+                                                          km  d_temp  d_precip   d_elev  d_forest  d_agri  level  above      r  fit_rmse  gap_jas  effect  n_eff  w_max  own_fit  own_held  overlap
+set                                                                                                                                                                                                
+her                                                1816.8560  4.2877  562.9407 571.7242    0.4387  0.2793 0.2764 0.3410 0.5161    0.0548   0.0300  0.0470 1.8294 0.7089   0.3025    0.3314   0.2667
+NDVI                                                810.4137  3.2856  255.6450 537.4043    0.1586  0.1470 0.0035 0.1189 0.9669    0.0173   0.0051  0.0041 3.3326 0.4133   0.0390    0.0484  10.0000
+LLM-FE, gpt-oss-120b, search a                      815.7333  3.3649  259.3086 546.9557    0.1636  0.1490 0.0033 0.1353 0.9652    0.0194   0.0033  0.0034 3.0396 0.4776   0.0394    0.0470   8.9111
+LLM-FE, gpt-oss-120b, search b                      801.8943  3.2394  250.4698 538.4820    0.1640  0.1511 0.0041 0.1292 0.9662    0.0192   0.0055  0.0043 2.8610 0.4962   0.0399    0.0491   8.4889
+LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a  803.9229  3.2728  251.5347 540.9302    0.1691  0.1520 0.0050 0.1418 0.9674    0.0213   0.0027  0.0060 2.7183 0.5173   0.0409    0.0473   7.9111
+LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b  806.7773  3.3120  251.0175 544.9174    0.1666  0.1512 0.0046 0.1284 0.9634    0.0197   0.0047  0.0045 3.0523 0.4609   0.0399    0.0492   8.4000

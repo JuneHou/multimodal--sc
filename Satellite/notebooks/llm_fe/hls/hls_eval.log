@@ -1,6 +1,11 @@
 E2 ok: her SCM table holds exactly the months of her grid at all 15 targets
 E3: largest |observed - comparison target| over July 2024 to September 2025: her SCM table 1.1e-16, her SHC table 1.1e-16, her monthly panel 1.1e-16
+E4 ok: her call on her own window gives her weights (largest difference 1.6e-15) and her counterfactuals at every month of her grid (largest difference 1.7e-15)
 E1 ok: hls_a_gpt-oss-120b samples [12, 15, 13] reproduce their search scores [-0.313308, -0.316396, -0.326335]
 E1 ok: hls_b_gpt-oss-120b samples [11, 12, 19] reproduce their search scores [-0.581048, -0.590251, -0.592389]
 E1 ok: hls_a_DeepSeek-V4.1-Flash-thinking-low samples [12, 15, 8] reproduce their search scores [-0.318125, -0.322994, -0.340171]
 E1 ok: hls_b_DeepSeek-V4.1-Flash-thinking-low samples [21, 8, 12] reproduce their search scores [-0.589684, -0.594419, -0.597752]
+E1 ok: hls_pool_a_gpt-oss-120b samples [18, 6, 11] reproduce their search scores [-0.182556, -0.185126, -0.18707]
+E1 ok: hls_pool_b_gpt-oss-120b samples [13, 15, 14] reproduce their search scores [-0.419834, -0.425632, -0.425992]
+E1 ok: hls_pool_a_DeepSeek-V4.1-Flash-thinking-low samples [17, 19, 6] reproduce their search scores [-0.156098, -0.160499, -0.163081]
+E1 ok: hls_pool_b_DeepSeek-V4.1-Flash-thinking-low samples [14, 4, 15] reproduce their search scores [-0.411202, -0.42004, -0.421249]

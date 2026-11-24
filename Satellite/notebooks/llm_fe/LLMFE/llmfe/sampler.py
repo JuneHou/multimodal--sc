@@ -15,6 +15,8 @@ import http.client
 import os
 from llm_engine import arc_call   # ARC in place of api.openai.com (plan 2026-11-17, departures 1, 2 and 4)
 
+RETRY_PAUSE = 60       # seconds after a failed API call before the same sample is asked again (Jun "a", 2026-11-23)
+
 
 
 class LLM(ABC):
@@ -223,6 +225,9 @@ class LocalLLM(LLM):
 
                 except Exception as e:
                     self._record({"model": config.api_model, "prompt": prompt, "error": repr(e)})
+                    # one minute before asking again, so a call refused at once cannot fill calls.jsonl
+                    # (Jun "a", 2026-11-23, to "Pause one minute after a failed call")
+                    time.sleep(RETRY_PAUSE)
                     continue
 
         return all_samples

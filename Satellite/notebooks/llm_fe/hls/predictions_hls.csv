@@ -139,6 +139,51 @@ after,her SCM,T0080,2025-06,0.8551167858516671
 after,her SCM,T0080,2025-07,0.8564195895937241
 after,her SCM,T0080,2025-08,0.8360635262672743
 after,her SCM,T0080,2025-09,0.772443839558129
+before,her SCM,T0001,2024-07,0.844823356856699
+before,her SCM,T0001,2024-08,0.8311403784032162
+before,her SCM,T0001,2024-09,0.8238703378197622
+before,her SCM,T0029,2024-07,0.8299757292570045
+before,her SCM,T0029,2024-08,0.8356121171030328
+before,her SCM,T0029,2024-09,0.8058687593350748
+before,her SCM,T0035,2024-07,0.8325695946053494
+before,her SCM,T0035,2024-08,0.8187364618849793
+before,her SCM,T0035,2024-09,0.7876746945635612
+before,her SCM,T0044,2024-07,0.8414816254620824
+before,her SCM,T0044,2024-08,0.8120270444315584
+before,her SCM,T0044,2024-09,0.7975814083194869
+before,her SCM,T0047,2024-07,0.8685857714437281
+before,her SCM,T0047,2024-08,0.8655131361852649
+before,her SCM,T0047,2024-09,0.8409630792984479
+before,her SCM,T0048,2024-07,0.8336202467026217
+before,her SCM,T0048,2024-08,0.8158969461492864
+before,her SCM,T0048,2024-09,0.7089066146337369
+before,her SCM,T0053,2024-07,0.8757353966065644
+before,her SCM,T0053,2024-08,0.8644772091094224
+before,her SCM,T0053,2024-09,0.8540111029267401
+before,her SCM,T0056,2024-07,0.8117484326656703
+before,her SCM,T0056,2024-08,0.8335876472068867
+before,her SCM,T0056,2024-09,0.7950120423846957
+before,her SCM,T0057,2024-07,0.86740259292974
+before,her SCM,T0057,2024-08,0.8605256378282093
+before,her SCM,T0057,2024-09,0.8225490300143741
+before,her SCM,T0058,2024-07,0.8758970621380333
+before,her SCM,T0058,2024-08,0.8652020177820356
+before,her SCM,T0058,2024-09,0.8533522007729215
+before,her SCM,T0061,2024-07,0.8738164156352138
+before,her SCM,T0061,2024-08,0.8677401847410934
+before,her SCM,T0061,2024-09,0.8619636831788775
+before,her SCM,T0072,2024-07,0.7952068213420644
+before,her SCM,T0072,2024-08,0.7899012637730304
+before,her SCM,T0072,2024-09,0.7942920768424723
+before,her SCM,T0074,2024-07,0.7795284832431262
+before,her SCM,T0074,2024-08,0.7600081235529768
+before,her SCM,T0074,2024-09,0.735974334730337
+before,her SCM,T0075,2024-07,0.7778071651478128
+before,her SCM,T0075,2024-08,0.7206385546800642
+before,her SCM,T0075,2024-09,0.7379035726348944
+before,her SCM,T0080,2024-07,0.8538033456065537
+before,her SCM,T0080,2024-08,0.8398907050294364
+before,her SCM,T0080,2024-09,0.7887946714502653
 after,her SHC,T0001,2024-10,0.8004236327437275
 after,her SHC,T0001,2024-11,0.6679804133034597
 after,her SHC,T0001,2024-12,0.6513412663595184
@@ -184,6 +229,51 @@ after,her SHC,T0075,2024-12,0.557090959403145
 after,her SHC,T0080,2024-10,0.781299710740505
 after,her SHC,T0080,2024-11,0.5320239049113754
 after,her SHC,T0080,2024-12,0.4851244768336362
+held_out,"her SCM, fitted before July 2024",T0001,2024-07,0.8448233610737721
+held_out,"her SCM, fitted before July 2024",T0001,2024-08,0.8311403825129788
+held_out,"her SCM, fitted before July 2024",T0001,2024-09,0.8238703416665673
+held_out,"her SCM, fitted before July 2024",T0029,2024-07,0.8283139038081315
+held_out,"her SCM, fitted before July 2024",T0029,2024-08,0.8331524354160522
+held_out,"her SCM, fitted before July 2024",T0029,2024-09,0.8027895323737455
+held_out,"her SCM, fitted before July 2024",T0035,2024-07,0.8221997682223402
+held_out,"her SCM, fitted before July 2024",T0035,2024-08,0.8052228308627578
+held_out,"her SCM, fitted before July 2024",T0035,2024-09,0.7794738101702139
+held_out,"her SCM, fitted before July 2024",T0044,2024-07,0.8462848930915743
+held_out,"her SCM, fitted before July 2024",T0044,2024-08,0.8180682359129119
+held_out,"her SCM, fitted before July 2024",T0044,2024-09,0.8020529880895959
+held_out,"her SCM, fitted before July 2024",T0047,2024-07,0.8497731307453444
+held_out,"her SCM, fitted before July 2024",T0047,2024-08,0.8471624739702579
+held_out,"her SCM, fitted before July 2024",T0047,2024-09,0.8247890828857971
+held_out,"her SCM, fitted before July 2024",T0048,2024-07,0.8278559162550267
+held_out,"her SCM, fitted before July 2024",T0048,2024-08,0.8178232723437797
+held_out,"her SCM, fitted before July 2024",T0048,2024-09,0.6859786275541394
+held_out,"her SCM, fitted before July 2024",T0053,2024-07,0.8636990613403268
+held_out,"her SCM, fitted before July 2024",T0053,2024-08,0.8515046594747643
+held_out,"her SCM, fitted before July 2024",T0053,2024-09,0.8422129674325738
+held_out,"her SCM, fitted before July 2024",T0056,2024-07,0.7560430475516025
+held_out,"her SCM, fitted before July 2024",T0056,2024-08,0.7708546323655542
+held_out,"her SCM, fitted before July 2024",T0056,2024-09,0.727677793839954
+held_out,"her SCM, fitted before July 2024",T0057,2024-07,0.8647409822427944
+held_out,"her SCM, fitted before July 2024",T0057,2024-08,0.8663690947044397
+held_out,"her SCM, fitted before July 2024",T0057,2024-09,0.7984350432697322
+held_out,"her SCM, fitted before July 2024",T0058,2024-07,0.8712559291602233
+held_out,"her SCM, fitted before July 2024",T0058,2024-08,0.8594960672087424
+held_out,"her SCM, fitted before July 2024",T0058,2024-09,0.8448062299673066
+held_out,"her SCM, fitted before July 2024",T0061,2024-07,0.8689629563993407
+held_out,"her SCM, fitted before July 2024",T0061,2024-08,0.8627782943574014
+held_out,"her SCM, fitted before July 2024",T0061,2024-09,0.8558681955503694
+held_out,"her SCM, fitted before July 2024",T0072,2024-07,0.7895307884324378
+held_out,"her SCM, fitted before July 2024",T0072,2024-08,0.784096325877686
+held_out,"her SCM, fitted before July 2024",T0072,2024-09,0.790503692848167
+held_out,"her SCM, fitted before July 2024",T0074,2024-07,0.7619663841634259
+held_out,"her SCM, fitted before July 2024",T0074,2024-08,0.7333468220685391
+held_out,"her SCM, fitted before July 2024",T0074,2024-09,0.7073514915290695
+held_out,"her SCM, fitted before July 2024",T0075,2024-07,0.7832616110568962
+held_out,"her SCM, fitted before July 2024",T0075,2024-08,0.7129338136482287
+held_out,"her SCM, fitted before July 2024",T0075,2024-09,0.7268006946476546
+held_out,"her SCM, fitted before July 2024",T0080,2024-07,0.8495861241965442
+held_out,"her SCM, fitted before July 2024",T0080,2024-08,0.8365684539568826
+held_out,"her SCM, fitted before July 2024",T0080,2024-09,0.7654515066331935
 held_out,"prompt, target alone, gpt-oss-120b",T0001,2024-07,0.88
 held_out,"prompt, target alone, gpt-oss-120b",T0001,2024-08,0.85
 held_out,"prompt, target alone, gpt-oss-120b",T0001,2024-09,0.8
@@ -1503,6 +1593,51 @@ after,"LLM-FE, gpt-oss-120b, search a",T0080,2025-06,0.855730458920085
 after,"LLM-FE, gpt-oss-120b, search a",T0080,2025-07,0.8590902450537973
 after,"LLM-FE, gpt-oss-120b, search a",T0080,2025-08,0.8428205013476852
 after,"LLM-FE, gpt-oss-120b, search a",T0080,2025-09,0.7845286327385236
+before,"LLM-FE, gpt-oss-120b, search a",T0001,2024-07,0.8448233385528061
+before,"LLM-FE, gpt-oss-120b, search a",T0001,2024-08,0.8311403602969815
+before,"LLM-FE, gpt-oss-120b, search a",T0001,2024-09,0.8238703213223877
+before,"LLM-FE, gpt-oss-120b, search a",T0029,2024-07,0.8345346454928042
+before,"LLM-FE, gpt-oss-120b, search a",T0029,2024-08,0.8423598082845242
+before,"LLM-FE, gpt-oss-120b, search a",T0029,2024-09,0.8143160725159188
+before,"LLM-FE, gpt-oss-120b, search a",T0035,2024-07,0.8363989319468188
+before,"LLM-FE, gpt-oss-120b, search a",T0035,2024-08,0.8230914669490926
+before,"LLM-FE, gpt-oss-120b, search a",T0035,2024-09,0.7896312931516594
+before,"LLM-FE, gpt-oss-120b, search a",T0044,2024-07,0.8456841870342803
+before,"LLM-FE, gpt-oss-120b, search a",T0044,2024-08,0.8168519811432762
+before,"LLM-FE, gpt-oss-120b, search a",T0044,2024-09,0.8024934850096471
+before,"LLM-FE, gpt-oss-120b, search a",T0047,2024-07,0.8777539905602904
+before,"LLM-FE, gpt-oss-120b, search a",T0047,2024-08,0.8744562129322424
+before,"LLM-FE, gpt-oss-120b, search a",T0047,2024-09,0.848845371266516
+before,"LLM-FE, gpt-oss-120b, search a",T0048,2024-07,0.8355737112798268
+before,"LLM-FE, gpt-oss-120b, search a",T0048,2024-08,0.8152441523569381
+before,"LLM-FE, gpt-oss-120b, search a",T0048,2024-09,0.7166766059262635
+before,"LLM-FE, gpt-oss-120b, search a",T0053,2024-07,0.8756562650677705
+before,"LLM-FE, gpt-oss-120b, search a",T0053,2024-08,0.8645029223436795
+before,"LLM-FE, gpt-oss-120b, search a",T0053,2024-09,0.8538663154291122
+before,"LLM-FE, gpt-oss-120b, search a",T0056,2024-07,0.8153246669750401
+before,"LLM-FE, gpt-oss-120b, search a",T0056,2024-08,0.8404877406306074
+before,"LLM-FE, gpt-oss-120b, search a",T0056,2024-09,0.801353032314394
+before,"LLM-FE, gpt-oss-120b, search a",T0057,2024-07,0.862713256988446
+before,"LLM-FE, gpt-oss-120b, search a",T0057,2024-08,0.8518063251631539
+before,"LLM-FE, gpt-oss-120b, search a",T0057,2024-09,0.8209363980631373
+before,"LLM-FE, gpt-oss-120b, search a",T0058,2024-07,0.882981268078367
+before,"LLM-FE, gpt-oss-120b, search a",T0058,2024-08,0.8726554444400999
+before,"LLM-FE, gpt-oss-120b, search a",T0058,2024-09,0.8653902747712712
+before,"LLM-FE, gpt-oss-120b, search a",T0061,2024-07,0.8763851294363686
+before,"LLM-FE, gpt-oss-120b, search a",T0061,2024-08,0.8691994095031572
+before,"LLM-FE, gpt-oss-120b, search a",T0061,2024-09,0.8647790356977261
+before,"LLM-FE, gpt-oss-120b, search a",T0072,2024-07,0.7995056433091711
+before,"LLM-FE, gpt-oss-120b, search a",T0072,2024-08,0.7951841223286832
+before,"LLM-FE, gpt-oss-120b, search a",T0072,2024-09,0.7970746157008324
+before,"LLM-FE, gpt-oss-120b, search a",T0074,2024-07,0.7992909245956333
+before,"LLM-FE, gpt-oss-120b, search a",T0074,2024-08,0.7900861439268675
+before,"LLM-FE, gpt-oss-120b, search a",T0074,2024-09,0.7677621608267327
+before,"LLM-FE, gpt-oss-120b, search a",T0075,2024-07,0.7863320154862575
+before,"LLM-FE, gpt-oss-120b, search a",T0075,2024-08,0.7208463475770855
+before,"LLM-FE, gpt-oss-120b, search a",T0075,2024-09,0.7391723447126114
+before,"LLM-FE, gpt-oss-120b, search a",T0080,2024-07,0.8547921390342123
+before,"LLM-FE, gpt-oss-120b, search a",T0080,2024-08,0.8407536326098818
+before,"LLM-FE, gpt-oss-120b, search a",T0080,2024-09,0.7971793588057764
 held_out,"LLM-FE, gpt-oss-120b, search b",T0001,2024-07,0.8448233296158016
 held_out,"LLM-FE, gpt-oss-120b, search b",T0001,2024-08,0.8311403513358924
 held_out,"LLM-FE, gpt-oss-120b, search b",T0001,2024-09,0.8238703131482413
@@ -1688,6 +1823,51 @@ after,"LLM-FE, gpt-oss-120b, search b",T0080,2025-06,0.8576185222840301
 after,"LLM-FE, gpt-oss-120b, search b",T0080,2025-07,0.8643029363976447
 after,"LLM-FE, gpt-oss-120b, search b",T0080,2025-08,0.8546749802540098
 after,"LLM-FE, gpt-oss-120b, search b",T0080,2025-09,0.8057498741229256
+before,"LLM-FE, gpt-oss-120b, search b",T0001,2024-07,0.8448233376089873
+before,"LLM-FE, gpt-oss-120b, search b",T0001,2024-08,0.8311403593542935
+before,"LLM-FE, gpt-oss-120b, search b",T0001,2024-09,0.8238703204682692
+before,"LLM-FE, gpt-oss-120b, search b",T0029,2024-07,0.8346231407639603
+before,"LLM-FE, gpt-oss-120b, search b",T0029,2024-08,0.8424907888773455
+before,"LLM-FE, gpt-oss-120b, search b",T0029,2024-09,0.8144800457378819
+before,"LLM-FE, gpt-oss-120b, search b",T0035,2024-07,0.8322729129556832
+before,"LLM-FE, gpt-oss-120b, search b",T0035,2024-08,0.8176948040866066
+before,"LLM-FE, gpt-oss-120b, search b",T0035,2024-09,0.7863349235124665
+before,"LLM-FE, gpt-oss-120b, search b",T0044,2024-07,0.8425213464957167
+before,"LLM-FE, gpt-oss-120b, search b",T0044,2024-08,0.813333275959765
+before,"LLM-FE, gpt-oss-120b, search b",T0044,2024-09,0.7985524845889448
+before,"LLM-FE, gpt-oss-120b, search b",T0047,2024-07,0.8757834989765363
+before,"LLM-FE, gpt-oss-120b, search b",T0047,2024-08,0.8725341104997356
+before,"LLM-FE, gpt-oss-120b, search b",T0047,2024-09,0.8471512598489191
+before,"LLM-FE, gpt-oss-120b, search b",T0048,2024-07,0.8336772534451174
+before,"LLM-FE, gpt-oss-120b, search b",T0048,2024-08,0.8158778759535151
+before,"LLM-FE, gpt-oss-120b, search b",T0048,2024-09,0.7091334087543989
+before,"LLM-FE, gpt-oss-120b, search b",T0053,2024-07,0.875199462019936
+before,"LLM-FE, gpt-oss-120b, search b",T0053,2024-08,0.8638608480431779
+before,"LLM-FE, gpt-oss-120b, search b",T0053,2024-09,0.8535092363989597
+before,"LLM-FE, gpt-oss-120b, search b",T0056,2024-07,0.8169212097822847
+before,"LLM-FE, gpt-oss-120b, search b",T0056,2024-08,0.8441439002418926
+before,"LLM-FE, gpt-oss-120b, search b",T0056,2024-09,0.8045751457587729
+before,"LLM-FE, gpt-oss-120b, search b",T0057,2024-07,0.8640870169372731
+before,"LLM-FE, gpt-oss-120b, search b",T0057,2024-08,0.856565213001188
+before,"LLM-FE, gpt-oss-120b, search b",T0057,2024-09,0.8166673387367922
+before,"LLM-FE, gpt-oss-120b, search b",T0058,2024-07,0.8822442531222667
+before,"LLM-FE, gpt-oss-120b, search b",T0058,2024-08,0.8710159248743393
+before,"LLM-FE, gpt-oss-120b, search b",T0058,2024-09,0.8634455323437379
+before,"LLM-FE, gpt-oss-120b, search b",T0061,2024-07,0.8744432842247994
+before,"LLM-FE, gpt-oss-120b, search b",T0061,2024-08,0.8680962938763116
+before,"LLM-FE, gpt-oss-120b, search b",T0061,2024-09,0.8626507413647303
+before,"LLM-FE, gpt-oss-120b, search b",T0072,2024-07,0.801669953829447
+before,"LLM-FE, gpt-oss-120b, search b",T0072,2024-08,0.7965111765866922
+before,"LLM-FE, gpt-oss-120b, search b",T0072,2024-09,0.7986057893262299
+before,"LLM-FE, gpt-oss-120b, search b",T0074,2024-07,0.7931544891801942
+before,"LLM-FE, gpt-oss-120b, search b",T0074,2024-08,0.7802919227478257
+before,"LLM-FE, gpt-oss-120b, search b",T0074,2024-09,0.7604005956061471
+before,"LLM-FE, gpt-oss-120b, search b",T0075,2024-07,0.786521797581574
+before,"LLM-FE, gpt-oss-120b, search b",T0075,2024-08,0.7208509782968126
+before,"LLM-FE, gpt-oss-120b, search b",T0075,2024-09,0.7392005948668307
+before,"LLM-FE, gpt-oss-120b, search b",T0080,2024-07,0.8568255105734622
+before,"LLM-FE, gpt-oss-120b, search b",T0080,2024-08,0.842377101383916
+before,"LLM-FE, gpt-oss-120b, search b",T0080,2024-09,0.811168850981587
 held_out,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-07,0.8448233428987839
 held_out,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-08,0.8311403644575049
 held_out,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-09,0.8238703251101048
@@ -1873,6 +2053,51 @@ after,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-06,0.85660
 after,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-07,0.8607554959055955
 after,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-08,0.8450329487242163
 after,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-09,0.7879327930160732
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-07,0.8448233445498995
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-08,0.8311403661711267
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-09,0.8238703266370259
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-07,0.8325851727367276
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-08,0.8394743755251911
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-09,0.8107038523945325
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-07,0.8360082982214214
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-08,0.8214081304808434
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-09,0.7873411764915715
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-07,0.8364894330011415
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-08,0.8101299776410132
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-09,0.7834259690935563
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-07,0.868589333058902
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-08,0.8659309628744896
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-09,0.8411466362728911
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-07,0.8325984483380592
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-08,0.8162384412211945
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-09,0.7048422768055905
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-07,0.8714981539522785
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-08,0.8601167087409815
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-09,0.8497327648928247
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-07,0.8107617708282272
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-08,0.83469872065006
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-09,0.7953115702212733
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-07,0.8554073106791701
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-08,0.8432609480804438
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-09,0.8076220810887872
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-07,0.8753394026332316
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-08,0.8639835975689331
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-09,0.8518984321385683
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-07,0.8711975443497565
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-08,0.8646566737599551
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-09,0.8585316744260183
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-07,0.7940997460169871
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-08,0.7892260047674987
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-09,0.7935085064125701
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-07,0.7923525850154091
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-08,0.7795017954080153
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-09,0.7567361754604797
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-07,0.7737403848441473
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-08,0.7205394218909578
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-09,0.7372982996537906
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-07,0.8557320824451734
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-08,0.8415817585118773
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-09,0.7987294889280023
 held_out,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-07,0.8448233280126239
 held_out,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-08,0.8311403497357238
 held_out,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-09,0.8238703118398036
@@ -2058,3 +2283,1198 @@ after,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-06,0.85844
 after,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-07,0.8649628819904175
 after,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-08,0.8552264608230783
 after,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-09,0.8068533660973869
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-07,0.8448233324672295
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-08,0.8311403541662763
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-09,0.8238703157079431
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-07,0.8347433501413334
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-08,0.8426687105456431
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-09,0.8147027831283427
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-07,0.8358829983971633
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-08,0.8222724788878343
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-09,0.7889758630561298
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-07,0.8217081410651619
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-08,0.7912812751717944
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-09,0.7744844755660626
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-07,0.8768137238610327
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-08,0.8735390363301813
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-09,0.8480369864531169
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-07,0.8310858312885167
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-08,0.8167439014188744
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-09,0.6988258102241467
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-07,0.8755572203155162
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-08,0.8642408797091307
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-09,0.8538632770951203
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-07,0.81642781079715
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-08,0.8433420753006976
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-09,0.8038023544437621
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-07,0.8638830120543423
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-08,0.8584585999455331
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-09,0.8117116997819815
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-07,0.8792932724472408
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-08,0.8659492967980826
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-09,0.8568590628189088
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-07,0.8766245999709144
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-08,0.8693354507700207
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-09,0.8650414985605278
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-07,0.802793708380315
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-08,0.7986526466882672
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-09,0.7992588419737453
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-07,0.804578599306134
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-08,0.7976097550442094
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-09,0.7791592580267271
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-07,0.7865759501115862
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-08,0.7208522989494482
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-09,0.7392086545611752
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-07,0.8571274108113341
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-08,0.8424733800753027
+before,"LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-09,0.8112689363499569
+held_out,donors chosen by NDVI,T0001,2024-07,0.8745163792526428
+held_out,donors chosen by NDVI,T0001,2024-08,0.8574737564706658
+held_out,donors chosen by NDVI,T0001,2024-09,0.8415360737255076
+held_out,donors chosen by NDVI,T0029,2024-07,0.871809295796951
+held_out,donors chosen by NDVI,T0029,2024-08,0.8449814906000213
+held_out,donors chosen by NDVI,T0029,2024-09,0.833224244804503
+held_out,donors chosen by NDVI,T0035,2024-07,0.8482156910971486
+held_out,donors chosen by NDVI,T0035,2024-08,0.8432832887750011
+held_out,donors chosen by NDVI,T0035,2024-09,0.828580062216539
+held_out,donors chosen by NDVI,T0044,2024-07,0.8475926451764713
+held_out,donors chosen by NDVI,T0044,2024-08,0.8252323293511293
+held_out,donors chosen by NDVI,T0044,2024-09,0.8037546082943858
+held_out,donors chosen by NDVI,T0047,2024-07,0.8705569570843034
+held_out,donors chosen by NDVI,T0047,2024-08,0.8545475007020118
+held_out,donors chosen by NDVI,T0047,2024-09,0.8366751664431443
+held_out,donors chosen by NDVI,T0048,2024-07,0.7022287514694084
+held_out,donors chosen by NDVI,T0048,2024-08,0.7253133860548211
+held_out,donors chosen by NDVI,T0048,2024-09,0.6894213475555615
+held_out,donors chosen by NDVI,T0053,2024-07,0.8556409701090666
+held_out,donors chosen by NDVI,T0053,2024-08,0.8446208694487336
+held_out,donors chosen by NDVI,T0053,2024-09,0.8306673658363026
+held_out,donors chosen by NDVI,T0056,2024-07,0.7674857044370527
+held_out,donors chosen by NDVI,T0056,2024-08,0.8038385027088397
+held_out,donors chosen by NDVI,T0056,2024-09,0.7715228199672451
+held_out,donors chosen by NDVI,T0057,2024-07,0.841451233146298
+held_out,donors chosen by NDVI,T0057,2024-08,0.8307994944426998
+held_out,donors chosen by NDVI,T0057,2024-09,0.7769844469219738
+held_out,donors chosen by NDVI,T0058,2024-07,0.8534377155032442
+held_out,donors chosen by NDVI,T0058,2024-08,0.8579321941557561
+held_out,donors chosen by NDVI,T0058,2024-09,0.8265729703664741
+held_out,donors chosen by NDVI,T0061,2024-07,0.8634840649051632
+held_out,donors chosen by NDVI,T0061,2024-08,0.864714457915941
+held_out,donors chosen by NDVI,T0061,2024-09,0.8404627953771163
+held_out,donors chosen by NDVI,T0072,2024-07,0.758938089458952
+held_out,donors chosen by NDVI,T0072,2024-08,0.8083453428835832
+held_out,donors chosen by NDVI,T0072,2024-09,0.7916642710745252
+held_out,donors chosen by NDVI,T0074,2024-07,0.864378102118064
+held_out,donors chosen by NDVI,T0074,2024-08,0.864696521378573
+held_out,donors chosen by NDVI,T0074,2024-09,0.8400414444481854
+held_out,donors chosen by NDVI,T0075,2024-07,0.8084211866557213
+held_out,donors chosen by NDVI,T0075,2024-08,0.8277266299194126
+held_out,donors chosen by NDVI,T0075,2024-09,0.8166452818974308
+held_out,donors chosen by NDVI,T0080,2024-07,0.8579590081159869
+held_out,donors chosen by NDVI,T0080,2024-08,0.8410898337779424
+held_out,donors chosen by NDVI,T0080,2024-09,0.7758297882867757
+before,donors chosen by NDVI,T0001,2024-07,0.8772785401163646
+before,donors chosen by NDVI,T0001,2024-08,0.87120869299249
+before,donors chosen by NDVI,T0001,2024-09,0.8588994084537789
+before,donors chosen by NDVI,T0029,2024-07,0.8799218259371059
+before,donors chosen by NDVI,T0029,2024-08,0.8766879905202241
+before,donors chosen by NDVI,T0029,2024-09,0.8698469293912545
+before,donors chosen by NDVI,T0035,2024-07,0.8494006275510718
+before,donors chosen by NDVI,T0035,2024-08,0.8450639727925956
+before,donors chosen by NDVI,T0035,2024-09,0.834898830457388
+before,donors chosen by NDVI,T0044,2024-07,0.8449805847682834
+before,donors chosen by NDVI,T0044,2024-08,0.8212840484496536
+before,donors chosen by NDVI,T0044,2024-09,0.7987241568581606
+before,donors chosen by NDVI,T0047,2024-07,0.8910249040539613
+before,donors chosen by NDVI,T0047,2024-08,0.8809175693562739
+before,donors chosen by NDVI,T0047,2024-09,0.8628543808596623
+before,donors chosen by NDVI,T0048,2024-07,0.7727722882689313
+before,donors chosen by NDVI,T0048,2024-08,0.8207364954621374
+before,donors chosen by NDVI,T0048,2024-09,0.8024662196097948
+before,donors chosen by NDVI,T0053,2024-07,0.8652166330017949
+before,donors chosen by NDVI,T0053,2024-08,0.8653774493536105
+before,donors chosen by NDVI,T0053,2024-09,0.8571523499293833
+before,donors chosen by NDVI,T0056,2024-07,0.835404129559951
+before,donors chosen by NDVI,T0056,2024-08,0.844535402856237
+before,donors chosen by NDVI,T0056,2024-09,0.8143549987040966
+before,donors chosen by NDVI,T0057,2024-07,0.8463028850062413
+before,donors chosen by NDVI,T0057,2024-08,0.84597618341293
+before,donors chosen by NDVI,T0057,2024-09,0.8315858302745898
+before,donors chosen by NDVI,T0058,2024-07,0.8666110590429897
+before,donors chosen by NDVI,T0058,2024-08,0.8698389516456002
+before,donors chosen by NDVI,T0058,2024-09,0.8496489843184626
+before,donors chosen by NDVI,T0061,2024-07,0.8836344650075411
+before,donors chosen by NDVI,T0061,2024-08,0.8738554526284642
+before,donors chosen by NDVI,T0061,2024-09,0.8620865992584804
+before,donors chosen by NDVI,T0072,2024-07,0.8328159043316143
+before,donors chosen by NDVI,T0072,2024-08,0.8305858385372009
+before,donors chosen by NDVI,T0072,2024-09,0.7901731323703536
+before,donors chosen by NDVI,T0074,2024-07,0.8724998381824866
+before,donors chosen by NDVI,T0074,2024-08,0.869644902671486
+before,donors chosen by NDVI,T0074,2024-09,0.8502976731300624
+before,donors chosen by NDVI,T0075,2024-07,0.8155283395069832
+before,donors chosen by NDVI,T0075,2024-08,0.8196069526510376
+before,donors chosen by NDVI,T0075,2024-09,0.7712141810386686
+before,donors chosen by NDVI,T0080,2024-07,0.8600929229015821
+before,donors chosen by NDVI,T0080,2024-08,0.8579503183990896
+before,donors chosen by NDVI,T0080,2024-09,0.8336018868650996
+after,donors chosen by NDVI,T0001,2024-10,0.7870835251601442
+after,donors chosen by NDVI,T0001,2024-11,0.6083731894654695
+after,donors chosen by NDVI,T0001,2024-12,0.570802932042409
+after,donors chosen by NDVI,T0001,2025-02,0.5133506928578052
+after,donors chosen by NDVI,T0001,2025-03,0.4934925798993489
+after,donors chosen by NDVI,T0001,2025-04,0.5991354104346117
+after,donors chosen by NDVI,T0001,2025-05,0.878339266580852
+after,donors chosen by NDVI,T0001,2025-06,0.8781605018004524
+after,donors chosen by NDVI,T0001,2025-07,0.8823085154287936
+after,donors chosen by NDVI,T0001,2025-08,0.8761520369883484
+after,donors chosen by NDVI,T0001,2025-09,0.8569250260907371
+after,donors chosen by NDVI,T0029,2024-10,0.7559366176731197
+after,donors chosen by NDVI,T0029,2024-11,0.6429522304875628
+after,donors chosen by NDVI,T0029,2024-12,0.6929006602136406
+after,donors chosen by NDVI,T0029,2025-03,0.5509277931471643
+after,donors chosen by NDVI,T0029,2025-04,0.594539540380585
+after,donors chosen by NDVI,T0029,2025-05,0.8221860524972338
+after,donors chosen by NDVI,T0029,2025-06,0.8723509731916859
+after,donors chosen by NDVI,T0029,2025-07,0.8803749539612532
+after,donors chosen by NDVI,T0029,2025-08,0.877433825686581
+after,donors chosen by NDVI,T0029,2025-09,0.8603974884200711
+after,donors chosen by NDVI,T0035,2024-10,0.7669511087452414
+after,donors chosen by NDVI,T0035,2024-11,0.6527472184769427
+after,donors chosen by NDVI,T0035,2025-01,0.5262880170142239
+after,donors chosen by NDVI,T0035,2025-03,0.4979642885807501
+after,donors chosen by NDVI,T0035,2025-04,0.6849231310373589
+after,donors chosen by NDVI,T0035,2025-05,0.8462075048528314
+after,donors chosen by NDVI,T0035,2025-06,0.8605746982502545
+after,donors chosen by NDVI,T0035,2025-07,0.8623388426640837
+after,donors chosen by NDVI,T0035,2025-08,0.8436332629491354
+after,donors chosen by NDVI,T0035,2025-09,0.8148450883514251
+after,donors chosen by NDVI,T0044,2024-10,0.7786868798050776
+after,donors chosen by NDVI,T0044,2024-11,0.686140096120827
+after,donors chosen by NDVI,T0044,2024-12,0.6124327414796915
+after,donors chosen by NDVI,T0044,2025-03,0.5513445466592317
+after,donors chosen by NDVI,T0044,2025-04,0.7136507227716936
+after,donors chosen by NDVI,T0044,2025-05,0.8435495140224973
+after,donors chosen by NDVI,T0044,2025-06,0.8570526083095703
+after,donors chosen by NDVI,T0044,2025-07,0.8514275292586105
+after,donors chosen by NDVI,T0044,2025-08,0.836404128531726
+after,donors chosen by NDVI,T0044,2025-09,0.8036588871763263
+after,donors chosen by NDVI,T0047,2024-10,0.7686439178956228
+after,donors chosen by NDVI,T0047,2024-11,0.5248980893781582
+after,donors chosen by NDVI,T0047,2025-03,0.41805000738081366
+after,donors chosen by NDVI,T0047,2025-04,0.5417961055968281
+after,donors chosen by NDVI,T0047,2025-05,0.8735445532484188
+after,donors chosen by NDVI,T0047,2025-06,0.8916640605485313
+after,donors chosen by NDVI,T0047,2025-07,0.8955071388940387
+after,donors chosen by NDVI,T0047,2025-08,0.884889008878831
+after,donors chosen by NDVI,T0047,2025-09,0.8560120131289346
+after,donors chosen by NDVI,T0048,2024-10,0.6902165226416561
+after,donors chosen by NDVI,T0048,2024-11,0.6000247124299977
+after,donors chosen by NDVI,T0048,2025-03,0.4850250216854458
+after,donors chosen by NDVI,T0048,2025-04,0.6443028801994827
+after,donors chosen by NDVI,T0048,2025-06,0.7742490017349956
+after,donors chosen by NDVI,T0048,2025-07,0.8098493089186186
+after,donors chosen by NDVI,T0048,2025-08,0.8131827186368357
+after,donors chosen by NDVI,T0048,2025-09,0.7550830242851723
+after,donors chosen by NDVI,T0053,2024-10,0.7680131505868576
+after,donors chosen by NDVI,T0053,2024-11,0.6593358032520519
+after,donors chosen by NDVI,T0053,2025-03,0.5280271837783486
+after,donors chosen by NDVI,T0053,2025-04,0.6554893128846231
+after,donors chosen by NDVI,T0053,2025-05,0.826305801512686
+after,donors chosen by NDVI,T0053,2025-06,0.8634226994807638
+after,donors chosen by NDVI,T0053,2025-07,0.8705480730921757
+after,donors chosen by NDVI,T0053,2025-08,0.8622937456670599
+after,donors chosen by NDVI,T0053,2025-09,0.8395313750065299
+after,donors chosen by NDVI,T0056,2024-10,0.7669161840066037
+after,donors chosen by NDVI,T0056,2024-11,0.6593209055944016
+after,donors chosen by NDVI,T0056,2024-12,0.5654697396992667
+after,donors chosen by NDVI,T0056,2025-02,0.4854928298221931
+after,donors chosen by NDVI,T0056,2025-03,0.4903427649886285
+after,donors chosen by NDVI,T0056,2025-04,0.6875024843936005
+after,donors chosen by NDVI,T0056,2025-05,0.8516655936296383
+after,donors chosen by NDVI,T0056,2025-06,0.843777970375388
+after,donors chosen by NDVI,T0056,2025-07,0.8612499384450295
+after,donors chosen by NDVI,T0056,2025-08,0.8556185399116594
+after,donors chosen by NDVI,T0056,2025-09,0.812043947033078
+after,donors chosen by NDVI,T0057,2024-10,0.7884538165702201
+after,donors chosen by NDVI,T0057,2024-11,0.6788824914498247
+after,donors chosen by NDVI,T0057,2024-12,0.5720497529976911
+after,donors chosen by NDVI,T0057,2025-03,0.49633104215465423
+after,donors chosen by NDVI,T0057,2025-04,0.6975773807237607
+after,donors chosen by NDVI,T0057,2025-05,0.8435221658132429
+after,donors chosen by NDVI,T0057,2025-06,0.8518016615017772
+after,donors chosen by NDVI,T0057,2025-07,0.862164660576061
+after,donors chosen by NDVI,T0057,2025-08,0.8508532769479231
+after,donors chosen by NDVI,T0057,2025-09,0.8215998101918274
+after,donors chosen by NDVI,T0058,2024-10,0.751430523406482
+after,donors chosen by NDVI,T0058,2025-03,0.5480469842418986
+after,donors chosen by NDVI,T0058,2025-05,0.8068414537397605
+after,donors chosen by NDVI,T0058,2025-06,0.8758748289075982
+after,donors chosen by NDVI,T0058,2025-07,0.8819912916526838
+after,donors chosen by NDVI,T0058,2025-08,0.8743417253377185
+after,donors chosen by NDVI,T0058,2025-09,0.8499413319387539
+after,donors chosen by NDVI,T0061,2024-10,0.7169549565689101
+after,donors chosen by NDVI,T0061,2024-11,0.5673294828095362
+after,donors chosen by NDVI,T0061,2025-01,0.5452017234987061
+after,donors chosen by NDVI,T0061,2025-03,0.5125963311301076
+after,donors chosen by NDVI,T0061,2025-04,0.5117551934977925
+after,donors chosen by NDVI,T0061,2025-05,0.8141487701013568
+after,donors chosen by NDVI,T0061,2025-06,0.8803895908742795
+after,donors chosen by NDVI,T0061,2025-07,0.8849170182613649
+after,donors chosen by NDVI,T0061,2025-08,0.8765176091987281
+after,donors chosen by NDVI,T0061,2025-09,0.8489497079743523
+after,donors chosen by NDVI,T0072,2024-10,0.7396095380547685
+after,donors chosen by NDVI,T0072,2024-11,0.6734219051811237
+after,donors chosen by NDVI,T0072,2025-02,0.35955335845433734
+after,donors chosen by NDVI,T0072,2025-03,0.48623173307845247
+after,donors chosen by NDVI,T0072,2025-04,0.6887871720467853
+after,donors chosen by NDVI,T0072,2025-05,0.8483999486889673
+after,donors chosen by NDVI,T0072,2025-06,0.8450857901780879
+after,donors chosen by NDVI,T0072,2025-07,0.8430915898180547
+after,donors chosen by NDVI,T0072,2025-08,0.802819401948594
+after,donors chosen by NDVI,T0072,2025-09,0.7674404239112074
+after,donors chosen by NDVI,T0074,2024-10,0.768425258968958
+after,donors chosen by NDVI,T0074,2024-11,0.6124607447814833
+after,donors chosen by NDVI,T0074,2025-01,0.47725641901620225
+after,donors chosen by NDVI,T0074,2025-02,0.48859697172298944
+after,donors chosen by NDVI,T0074,2025-03,0.4734964156458923
+after,donors chosen by NDVI,T0074,2025-04,0.6677416728247547
+after,donors chosen by NDVI,T0074,2025-05,0.8594513015152759
+after,donors chosen by NDVI,T0074,2025-06,0.8773024207535491
+after,donors chosen by NDVI,T0074,2025-07,0.8779412065316384
+after,donors chosen by NDVI,T0074,2025-08,0.8706554964572263
+after,donors chosen by NDVI,T0074,2025-09,0.8444652872942537
+after,donors chosen by NDVI,T0075,2024-10,0.7370374581762907
+after,donors chosen by NDVI,T0075,2025-04,0.7071512729856942
+after,donors chosen by NDVI,T0075,2025-05,0.8347983363108281
+after,donors chosen by NDVI,T0075,2025-06,0.8360209436937917
+after,donors chosen by NDVI,T0075,2025-07,0.8344562138220654
+after,donors chosen by NDVI,T0075,2025-08,0.7815891236543829
+after,donors chosen by NDVI,T0075,2025-09,0.717444152315387
+after,donors chosen by NDVI,T0080,2024-10,0.7634983350934955
+after,donors chosen by NDVI,T0080,2024-11,0.5775887883573453
+after,donors chosen by NDVI,T0080,2025-05,0.8347650075182631
+after,donors chosen by NDVI,T0080,2025-06,0.8589240499519443
+after,donors chosen by NDVI,T0080,2025-07,0.8678740406586871
+after,donors chosen by NDVI,T0080,2025-08,0.8615588637705132
+after,donors chosen by NDVI,T0080,2025-09,0.7990272981750229
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-07,0.8749630120382689
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-08,0.873293318024943
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-09,0.8635679276504565
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-07,0.8757213201511371
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-08,0.858490417413272
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-09,0.8468478771610938
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2024-07,0.8504582709337899
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2024-08,0.8453983313600674
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2024-09,0.8283627845795195
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-07,0.8512453106160146
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-08,0.8278413402475141
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-09,0.8106138090926764
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2024-07,0.8775252614566629
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2024-08,0.8627430360066713
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2024-09,0.8525743155166987
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2024-07,0.7101410650663039
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2024-08,0.7643981753339809
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2024-09,0.6991132813716563
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2024-07,0.8554713522007894
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2024-08,0.8388384712592312
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2024-09,0.8235598800670578
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-07,0.7705038684557968
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-08,0.7897896185518268
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-09,0.7484267032804611
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-07,0.8412311255104314
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-08,0.8313166048437169
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-09,0.7778807003811723
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2024-07,0.8694950462941707
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2024-08,0.8618786066025811
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2024-09,0.8411128677365732
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2024-07,0.8787195600716989
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2024-08,0.8707688288800887
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2024-09,0.8589717218013685
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2024-07,0.7551309865428748
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2024-08,0.8044530813806762
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2024-09,0.78351614548001
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2024-07,0.8685165232818526
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2024-08,0.8657354927588754
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2024-09,0.8457535317752285
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2024-07,0.8406443181904875
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2024-08,0.8320786188792608
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2024-09,0.7921675068072785
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2024-07,0.8611185354555434
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2024-08,0.8468351823320205
+held_out,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2024-09,0.7811830636627114
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-10,0.7976827066356947
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-11,0.6316218416171494
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-12,0.6012815334527497
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2025-02,0.5409562206406008
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2025-03,0.5173357548858616
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2025-04,0.6243805524610986
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2025-05,0.8760906480827133
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2025-06,0.8737304456966603
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2025-07,0.881791755820187
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2025-08,0.8775633280959484
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2025-09,0.8636208417210063
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-10,0.7592780914329641
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-11,0.6561213668929256
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-12,0.7382376187446534
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2025-03,0.5663116743970286
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2025-04,0.607231142222106
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2025-05,0.8261549802154153
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2025-06,0.8773489571599026
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2025-07,0.8838076369866993
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2025-08,0.8821658304583605
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2025-09,0.8675762693946286
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2024-10,0.7777451817340056
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2024-11,0.6513931420999813
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2025-01,0.516588348823121
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2025-03,0.49404603849298073
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2025-04,0.6818598693620016
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2025-05,0.8517375111854771
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2025-06,0.8625108367978581
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2025-07,0.8673421826999613
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2025-08,0.8526790479936958
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2025-09,0.8246714160974014
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-10,0.7819958841382758
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-11,0.6927620676219909
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-12,0.6189733726353215
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2025-03,0.5545501844661259
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2025-04,0.7166953294690438
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2025-05,0.8423114746202741
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2025-06,0.8569614329275087
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2025-07,0.8520272542918926
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2025-08,0.8396036893618933
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2025-09,0.8080273695762455
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2024-10,0.7605213087886643
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2024-11,0.5182460972991868
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2025-03,0.4232850323149015
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2025-04,0.5330385149594687
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2025-05,0.8812998300129721
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2025-06,0.895527676239146
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2025-07,0.8981085377558568
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2025-08,0.8874178444256646
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2025-09,0.8644004004624155
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2024-10,0.6841453827689867
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2024-11,0.5945071031264668
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2025-03,0.4938482755215949
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2025-04,0.6382988668860597
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2025-06,0.7733856964363349
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2025-07,0.8084973257065262
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2025-08,0.8079981296074644
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2025-09,0.7478034709635796
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2024-10,0.7677067193331659
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2024-11,0.6463979104054629
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2025-03,0.5280149411465096
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2025-04,0.6403253489218604
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2025-05,0.8360075548500668
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2025-06,0.867195606878763
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2025-07,0.8743900268349138
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2025-08,0.8675740012165601
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2025-09,0.8491830418200053
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-10,0.7592667896863935
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-11,0.6496328687755322
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-12,0.5592113937419133
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2025-02,0.478477685448684
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2025-03,0.4867337944328862
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2025-04,0.6754330497887832
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2025-05,0.8450951355987385
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2025-06,0.8405370884810645
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2025-07,0.859161711485748
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2025-08,0.8438871766547912
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2025-09,0.7931901670065026
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-10,0.790939812084216
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-11,0.6553620207314609
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-12,0.5560642860992085
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2025-03,0.4660643166368792
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2025-04,0.6816173597004901
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2025-05,0.8186994198239678
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2025-06,0.8501175207035794
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2025-07,0.8645253174267058
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2025-08,0.8534860459464154
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2025-09,0.799431592470885
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2024-10,0.75781842002371
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2025-03,0.566058323592893
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2025-05,0.7956640770227376
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2025-06,0.883671639058079
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2025-07,0.8880067079884526
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2025-08,0.8801055608943867
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2025-09,0.856969911502663
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2024-10,0.7056952085563689
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2024-11,0.5769788760369075
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2025-01,0.6007188040456044
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2025-03,0.5133798054667232
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2025-04,0.5262366974032258
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2025-05,0.8027358128368206
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2025-06,0.8744208309389442
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2025-07,0.8812463045645589
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2025-08,0.8750964014918606
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2025-09,0.8537795434228914
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2024-10,0.7242201526258064
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2024-11,0.6436951370964309
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2025-02,0.3708293483655733
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2025-03,0.4734995011417246
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2025-04,0.6782279932910636
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2025-05,0.8369490581539892
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2025-06,0.8305921398890902
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2025-07,0.8327424514229556
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2025-08,0.7729041592681584
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2025-09,0.7204493649280721
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2024-10,0.7408748926552192
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2024-11,0.6003876131619813
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-01,0.5276776087627387
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-02,0.517328580153034
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-03,0.4797137133369538
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-04,0.6109788853120292
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-05,0.875687882638221
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-06,0.8747936416710366
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-07,0.8774891796728417
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-08,0.8686682111201653
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2025-09,0.8531799471478662
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2024-10,0.747536111991645
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2025-04,0.7147431083877128
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2025-05,0.8347691354982367
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2025-06,0.8366818590274935
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2025-07,0.8365235091633676
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2025-08,0.7957866695390615
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2025-09,0.7286958875087586
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2024-10,0.7662925822662613
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2024-11,0.581939926449116
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2025-05,0.8358087299973338
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2025-06,0.8603625166562135
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2025-07,0.8691302243472473
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2025-08,0.8630741594433172
+after,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2025-09,0.8041591728634372
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-07,0.8750883822483
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-08,0.873844636691878
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0001,2024-09,0.8642289245658151
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-07,0.8837291897502483
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-08,0.8798969114005065
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0029,2024-09,0.8715440231773893
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2024-07,0.8531962194222814
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2024-08,0.8515217522948954
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0035,2024-09,0.8360279560237739
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-07,0.8473054473701122
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-08,0.822739948269415
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0044,2024-09,0.8026086975240881
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2024-07,0.8945018120669331
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2024-08,0.8838483975715391
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0047,2024-09,0.8722075839270733
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2024-07,0.7677501317491453
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2024-08,0.8160387710600379
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0048,2024-09,0.7953978524010896
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2024-07,0.870300466846318
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2024-08,0.8682406230116989
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0053,2024-09,0.8600564096578699
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-07,0.8353912947057008
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-08,0.8435579800665721
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0056,2024-09,0.8073399996190661
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-07,0.8547498035967367
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-08,0.8534931795591799
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0057,2024-09,0.8336004199598813
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2024-07,0.8850920790181996
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2024-08,0.8782025847077227
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0058,2024-09,0.8689659184378126
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2024-07,0.8846629508397766
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2024-08,0.8743262803847265
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0061,2024-09,0.8678956461727406
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2024-07,0.8274708165174868
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2024-08,0.818048957396282
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0072,2024-09,0.7673797145421898
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2024-07,0.8764291653652361
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2024-08,0.8694828517223935
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0074,2024-09,0.8549286576071456
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2024-07,0.8092143237121258
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2024-08,0.8186679277793406
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0075,2024-09,0.7787140203917299
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2024-07,0.8617301016302545
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2024-08,0.8594223612608717
+before,"LLM-FE donor choice, gpt-oss-120b, search a",T0080,2024-09,0.8354380823830928
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-07,0.8733532139371999
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-08,0.87104320073915
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-09,0.8593288899570405
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-07,0.8773400937094266
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-08,0.8654670850696365
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-09,0.8542836779388994
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2024-07,0.8488720014452045
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2024-08,0.8440623488784668
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2024-09,0.8273682948891529
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-07,0.8530513312557387
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-08,0.8266874780271299
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-09,0.810806485893021
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2024-07,0.8764685473890558
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2024-08,0.8619452232634971
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2024-09,0.8503262805476354
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2024-07,0.7091857014920192
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2024-08,0.7734981970651322
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2024-09,0.758145681725552
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2024-07,0.8551057878643004
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2024-08,0.8383934958433316
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2024-09,0.8231215839696565
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-07,0.7685805102826864
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-08,0.7760452240624147
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-09,0.7273993158697061
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-07,0.8424108900655817
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-08,0.8303908879175431
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-09,0.7756789604515485
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2024-07,0.8767530401908762
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2024-08,0.8665354981998702
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2024-09,0.8522664943377155
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2024-07,0.876577113149922
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2024-08,0.8672839133735484
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2024-09,0.860668431123579
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2024-07,0.7558881140740666
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2024-08,0.8043118681481177
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2024-09,0.7821686277962936
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2024-07,0.8689053694992593
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2024-08,0.8653848842090489
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2024-09,0.8437578414980659
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2024-07,0.8187872094311776
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2024-08,0.8227385620434315
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2024-09,0.7847608051821493
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2024-07,0.8609443408047109
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2024-08,0.845846409425791
+held_out,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2024-09,0.7862473571907316
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-10,0.796559798813365
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-11,0.6271759415920616
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-12,0.5953444008564458
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2025-02,0.5346190284315403
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2025-03,0.5125905573833279
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2025-04,0.6202743319649641
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2025-05,0.877354763680459
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2025-06,0.8746259968896024
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2025-07,0.8822235527406237
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2025-08,0.8777053295835175
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2025-09,0.8627733668507753
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-10,0.7603750056075432
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-11,0.6513952463326766
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-12,0.7397041820223959
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2025-03,0.5626314926608041
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2025-04,0.5950767587488301
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2025-05,0.8259838357806949
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2025-06,0.8773832546677153
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2025-07,0.8844996538018218
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2025-08,0.8834364155612814
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2025-09,0.8681806495829698
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2024-10,0.7652433695188691
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2024-11,0.6457424773091994
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2025-01,0.5224563235168443
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2025-03,0.49550701407946557
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2025-04,0.6795868723542435
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2025-05,0.847331634284599
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2025-06,0.8626378386036588
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2025-07,0.8638762626580045
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2025-08,0.844536676846657
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2025-09,0.8172870306705592
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-10,0.7826228428068225
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-11,0.6932134685807778
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-12,0.6188947012241464
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2025-03,0.5531294057138357
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2025-04,0.7156510390521928
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2025-05,0.842844269185588
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2025-06,0.8572829577594573
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2025-07,0.8522338054547922
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2025-08,0.8398704406834631
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2025-09,0.8083087484030917
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2024-10,0.7621802300704066
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2024-11,0.518993404677336
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2025-03,0.42197318609954765
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2025-04,0.5391726071786397
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2025-05,0.8793482652477196
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2025-06,0.8957412023571396
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2025-07,0.8977355578928911
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2025-08,0.88723345535973
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2025-09,0.8635946203876269
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2024-10,0.6845334754530965
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2024-11,0.5924235734585769
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2025-03,0.4791663381887017
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2025-04,0.6509816265467983
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2025-06,0.776379425172116
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2025-07,0.803971545853884
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2025-08,0.8057532972250406
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2025-09,0.7496661545720498
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2024-10,0.7688659994151914
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2024-11,0.6433048509766423
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2025-03,0.5259198544208985
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2025-04,0.6339434011797856
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2025-05,0.8369201009916695
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2025-06,0.8672459576339228
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2025-07,0.8748860003251832
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2025-08,0.86835239459681
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2025-09,0.849717839699485
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-10,0.7512510667505334
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-11,0.6288173799991296
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-12,0.552644590624981
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2025-02,0.47797130096092194
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2025-03,0.4865217710798147
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2025-04,0.6476141109969662
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2025-05,0.841114598790576
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2025-06,0.8385486866794808
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2025-07,0.8508006371083345
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2025-08,0.8209458854141287
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2025-09,0.7603991324822125
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-10,0.7842462854980542
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-11,0.6574393995519087
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-12,0.5570926920252689
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2025-03,0.4743131685140301
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2025-04,0.678536179902546
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2025-05,0.8290098494785685
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2025-06,0.849867621511249
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2025-07,0.8630098277184876
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2025-08,0.8507217336829432
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2025-09,0.8005051072593039
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2024-10,0.7591975938666554
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2025-03,0.5588744640475
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2025-05,0.8074124272625419
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2025-06,0.8839742036863049
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2025-07,0.8891695051621773
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2025-08,0.8823590572212591
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2025-09,0.8607748714281649
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2024-10,0.7012884893916845
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2024-11,0.5805143898331194
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2025-01,0.6257916560781887
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2025-03,0.5074834626379663
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2025-04,0.5294615663554088
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2025-05,0.7897389133421043
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2025-06,0.8732338737490385
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2025-07,0.880232733281832
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2025-08,0.8753629906436053
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2025-09,0.8531488850305005
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2024-10,0.7531864727833583
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2024-11,0.6517893775500242
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2025-02,0.44809085645129954
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2025-03,0.47151015140699776
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2025-04,0.6901489278827319
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2025-05,0.8334030168915091
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2025-06,0.8205262759263453
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2025-07,0.8281136979607715
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2025-08,0.797979704014042
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2025-09,0.7405687966540384
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2024-10,0.7381396131750334
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2024-11,0.5985542110477554
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-01,0.5274550846443005
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-02,0.5171412985631411
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-03,0.4799626620972379
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-04,0.6125285738619285
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-05,0.8768609070355847
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-06,0.8745575325221403
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-07,0.8769444860003576
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-08,0.8678398687975847
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2025-09,0.8533614248582767
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2024-10,0.7250859895692496
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2025-04,0.6962729537549922
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2025-05,0.842764355010783
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2025-06,0.831979080813782
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2025-07,0.8276214491380797
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2025-08,0.7852926271978311
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2025-09,0.7369075621860688
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2024-10,0.7330975169864026
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2024-11,0.5475844262983397
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2025-05,0.856945027172133
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2025-06,0.8680542781007142
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2025-07,0.873868704647993
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2025-08,0.8609737855620226
+after,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2025-09,0.8131115717852947
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-07,0.8755336607861789
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-08,0.8739933828034937
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0001,2024-09,0.863946927463382
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-07,0.8846537709831982
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-08,0.8809826516407674
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0029,2024-09,0.8735390853342823
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2024-07,0.8515551965212097
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2024-08,0.8457078816191643
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0035,2024-09,0.8355137547696914
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-07,0.846972557755063
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-08,0.8234090466710167
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0044,2024-09,0.8033400985080692
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2024-07,0.8941111186349878
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2024-08,0.8832805978416195
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0047,2024-09,0.8705380962641609
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2024-07,0.7701260722979736
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2024-08,0.8141516590505461
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0048,2024-09,0.7970592271207687
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2024-07,0.8707409738745434
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2024-08,0.8689459036091259
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0053,2024-09,0.8610917606427534
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-07,0.8320147104808259
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-08,0.8409628777497925
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0056,2024-09,0.7812693134575501
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-07,0.8527661016199733
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-08,0.8492925937212955
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0057,2024-09,0.831870738022659
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2024-07,0.8817980303708449
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2024-08,0.8777572915255115
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0058,2024-09,0.8643449692139464
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2024-07,0.8858081799623436
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2024-08,0.8738588531363126
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0061,2024-09,0.8701868760105432
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2024-07,0.7888739824657104
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2024-08,0.8163547686812597
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0072,2024-09,0.7902752654486193
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2024-07,0.876220962944957
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2024-08,0.8687320407044075
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0074,2024-09,0.8537786355648165
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2024-07,0.7889399853318259
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2024-08,0.8144740953953281
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0075,2024-09,0.780370468593432
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2024-07,0.8599882974175427
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2024-08,0.8580021816276738
+before,"LLM-FE donor choice, gpt-oss-120b, search b",T0080,2024-09,0.8295967623270638
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-07,0.875088381852304
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-08,0.8738446363016236
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-09,0.864228924177591
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-07,0.8845650189983458
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-08,0.881309477763866
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-09,0.8742904634062422
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-07,0.8544010136788728
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-08,0.8508794136359108
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-09,0.8312830679836112
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-07,0.8444712732332024
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-08,0.8332485912570261
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-09,0.8147051866642232
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-07,0.8685169537870934
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-08,0.8487447003287641
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-09,0.8388622884759376
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-07,0.7153220693936929
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-08,0.7926615274687445
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-09,0.7767383874837036
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-07,0.8545430565301975
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-08,0.8397334882303461
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-09,0.821941035173872
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-07,0.7613991202428965
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-08,0.7844558879774769
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-09,0.7478110266009556
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-07,0.8417537292790741
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-08,0.8355310361075649
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-09,0.7920023171484951
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-07,0.8817395884630118
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-08,0.8757899135021426
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-09,0.8638480482497832
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-07,0.8862706005477254
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-08,0.8754870478925509
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-09,0.871687144383149
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-07,0.7489860781038967
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-08,0.8041749530624842
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-09,0.7876224402304933
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-07,0.8749432459474571
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-08,0.8671236466312072
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-09,0.8486842984831816
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-07,0.8043480968552744
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-08,0.8200529032470856
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-09,0.7932461793935239
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-07,0.8589259962992252
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-08,0.846214344765006
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-09,0.804191522278976
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-10,0.7753516317423607
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-11,0.6143436166402638
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-12,0.5860919545362113
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2025-02,0.5390846626769398
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2025-03,0.503580663378241
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2025-04,0.60362367723886
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2025-05,0.8781976979887792
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2025-06,0.8754383147571794
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2025-07,0.882208677339705
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2025-08,0.8779653374430305
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2025-09,0.8636511576778728
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-10,0.7509358942888141
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-11,0.6514075762016426
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-12,0.7789161643448006
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2025-03,0.5721083998901985
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2025-04,0.5719067548577713
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2025-05,0.8111944676774967
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2025-06,0.8782465219353273
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2025-07,0.8859606785638396
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2025-08,0.886392457192272
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2025-09,0.8698864746547126
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-10,0.7944015822959706
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-11,0.6518511022021821
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2025-01,0.5170479677829669
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2025-03,0.49873916285157965
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2025-04,0.6808975416001418
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2025-05,0.8582336914430488
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2025-06,0.8669319743306936
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2025-07,0.8751082804647785
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2025-08,0.8649432599162125
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2025-09,0.8466943084413051
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-10,0.7767651855840424
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-11,0.6852378322971516
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-12,0.6115359902459265
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2025-03,0.5523216480850516
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2025-04,0.7155393463539353
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2025-05,0.8427992120374891
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2025-06,0.8564755641723721
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2025-07,0.850575193625328
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2025-08,0.8350750529002454
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2025-09,0.8011994315372859
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-10,0.7571872246804555
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-11,0.5217782609905433
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2025-03,0.41815055327801404
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2025-04,0.5431635301198984
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2025-05,0.87124511370973
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2025-06,0.8948040406818336
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2025-07,0.8953275800838661
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2025-08,0.8856460730460748
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2025-09,0.8597364531639681
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-10,0.6495977069448355
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-11,0.5488485001267392
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2025-03,0.42256755022448855
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2025-04,0.6087164235068613
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2025-06,0.7607806150287009
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2025-07,0.7926773063903204
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2025-08,0.8070394498076944
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2025-09,0.7579214441826169
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-10,0.7691735261779816
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-11,0.6382804705533628
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2025-03,0.526769758316502
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2025-04,0.6246227030440671
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2025-05,0.8410506606406369
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2025-06,0.8676456996479072
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2025-07,0.8756748849248016
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2025-08,0.8697435964107577
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2025-09,0.8520748656857223
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-10,0.770776188642983
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-11,0.6726655303330787
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-12,0.5725059630678077
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2025-02,0.48248171379363103
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2025-03,0.49841381781370525
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2025-04,0.6824467946025375
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2025-05,0.8290270565179134
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2025-06,0.8330211169705689
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2025-07,0.8551969850588556
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2025-08,0.829793022411065
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2025-09,0.7801200456371399
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-10,0.7719074927691679
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-11,0.6465094425013637
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-12,0.5460457144641163
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2025-03,0.4775303803312432
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2025-04,0.6754724998482917
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2025-05,0.8418719039156
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2025-06,0.8587105065324933
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2025-07,0.8644444954611039
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2025-08,0.8439888991706876
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2025-09,0.804981092970198
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-10,0.7470025848957621
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2025-03,0.5684761022273784
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2025-05,0.7874706695797835
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2025-06,0.8856506895304057
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2025-07,0.8904659081149829
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2025-08,0.8834647133148295
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2025-09,0.8622778594140484
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-10,0.7126820271806572
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-11,0.5343605958975175
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2025-01,0.5021722325839069
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2025-03,0.4531020571216959
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2025-04,0.4926871768112644
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2025-05,0.8452317713733534
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2025-06,0.8850114298342017
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2025-07,0.8907182197792279
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2025-08,0.8829043795772465
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2025-09,0.8625012810493278
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-10,0.7521157049331865
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-11,0.6601240939076519
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2025-02,0.4653551159920082
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2025-03,0.48020594874168426
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2025-04,0.7015882043384689
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2025-05,0.8289807624313833
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2025-06,0.8279579238592722
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2025-07,0.8359516307532925
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2025-08,0.7881239407126972
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2025-09,0.7225252553496263
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-10,0.752417162639916
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-11,0.604899239662901
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-01,0.5391932054298718
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-02,0.5251415433289649
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-03,0.48873722186046886
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-04,0.6094661523377384
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-05,0.8759807013923738
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-06,0.8746491884425028
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-07,0.8787274134577786
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-08,0.8714297844672304
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2025-09,0.8568829961018566
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-10,0.7231209512608067
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2025-04,0.692077526744808
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2025-05,0.8427772728033127
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2025-06,0.8353632356771064
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2025-07,0.8317996929457373
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2025-08,0.7833168254029802
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2025-09,0.7301131244458348
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-10,0.7540847795825245
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-11,0.5605230914879915
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-05,0.831293265958441
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-06,0.8590310882054539
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-07,0.8683281432820328
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-08,0.8601856586432083
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2025-09,0.7974832412037554
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-07,0.8776400323772388
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-08,0.8752646312262699
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0001,2024-09,0.8646144605944084
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-07,0.8882241768612169
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-08,0.8841918329145811
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0029,2024-09,0.8781754659690167
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-07,0.8591810058212417
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-08,0.8601457033787439
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0035,2024-09,0.8401185375004427
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-07,0.8439051595064487
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-08,0.8193517914392255
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0044,2024-09,0.796136640908856
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-07,0.8925873154571841
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-08,0.8808582748540182
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0047,2024-09,0.8652848260689939
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-07,0.7656556902738428
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-08,0.8107172538305137
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0048,2024-09,0.7994182358770141
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-07,0.8705684601096878
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-08,0.8695328543305489
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0053,2024-09,0.860373271297807
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-07,0.8360407449970605
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-08,0.8451301100977257
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0056,2024-09,0.8084947231892151
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-07,0.8560031636861075
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-08,0.8432281405858871
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0057,2024-09,0.8308006874190926
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-07,0.8914330034766085
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-08,0.8812357997192
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0058,2024-09,0.8748033324864607
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-07,0.8924528596829356
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-08,0.8800604294396019
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0061,2024-09,0.8710174447407293
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-07,0.8220458927425582
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-08,0.8215421803285935
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0072,2024-09,0.7797508631152175
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-07,0.8766207999832699
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-08,0.8709675992571319
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0074,2024-09,0.8576937201216136
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-07,0.8025904968286515
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-08,0.8157057564366529
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0075,2024-09,0.772320182153046
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-07,0.8597224194115572
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-08,0.857430302619644
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",T0080,2024-09,0.8323513130890307
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-07,0.8718091325602223
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-08,0.8679936648593513
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-09,0.8549910259721577
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-07,0.8809255301007842
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-08,0.8782800778901126
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-09,0.8708194115962572
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-07,0.8493066683792089
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-08,0.8463366797776536
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-09,0.8317627718954501
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-07,0.850096326884255
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-08,0.8257154706130421
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-09,0.8068915604007879
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-07,0.8764256477404707
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-08,0.8614276815874122
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-09,0.8466708375621295
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-07,0.7157853060133942
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-08,0.7682822435446205
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-09,0.7414726515800644
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-07,0.8550851162782465
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-08,0.8402765645928459
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-09,0.825934304127489
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-07,0.7613266486206638
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-08,0.7842696800704342
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-09,0.7502569076612834
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-07,0.8436148718092921
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-08,0.833342100216929
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-09,0.7844468120457613
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-07,0.8711984614060913
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-08,0.8654751530002338
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-09,0.8471543061018795
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-07,0.8751949236901583
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-08,0.8675876027283479
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-09,0.8613180109326534
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-07,0.7582483949235419
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-08,0.807054215537048
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-09,0.7880956987480939
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-07,0.8597839862891267
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-08,0.8596499187580672
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-09,0.8432746044979683
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-07,0.8134732358070402
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-08,0.8255291983626626
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-09,0.8011371183724414
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-07,0.8608776573926012
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-08,0.8451514551831402
+held_out,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-09,0.7842035192998443
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-10,0.8001294777356902
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-11,0.6363722439500045
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-12,0.5826275361578199
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2025-02,0.5231724195897963
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2025-03,0.5041219828418418
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2025-04,0.6376647741733465
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2025-05,0.8786245103781715
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2025-06,0.8770513347973372
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2025-07,0.8836138992331163
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2025-08,0.8791583059323357
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2025-09,0.8616605090671277
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-10,0.7604678066560494
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-11,0.6461468779297923
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-12,0.7373362766288359
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2025-03,0.5593667120597674
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2025-04,0.5830717013808808
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2025-05,0.8250590283161215
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2025-06,0.8770587703898164
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2025-07,0.8848915342185739
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2025-08,0.8842175551084601
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2025-09,0.8683068252333096
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-10,0.7912940595620578
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-11,0.671439806637674
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2025-01,0.5219089008185278
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2025-03,0.4990953168908579
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2025-04,0.7095050269751616
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2025-05,0.8430186100911418
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2025-06,0.8634135529505563
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2025-07,0.8682022996351647
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2025-08,0.8519698611031412
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2025-09,0.827808225291443
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-10,0.7764623499155553
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-11,0.6871306987228651
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-12,0.6130871891734607
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2025-03,0.5527684488794857
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2025-04,0.7166662975435529
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2025-05,0.842471873437533
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2025-06,0.8563477526015014
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2025-07,0.8500321263581849
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2025-08,0.8351693433280188
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2025-09,0.8005842756988386
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-10,0.7640942898740658
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-11,0.518687681092975
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2025-03,0.41969581961574254
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2025-04,0.5465782871905617
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2025-05,0.8731225582746225
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2025-06,0.89542066521135
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2025-07,0.8971883220971969
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2025-08,0.8865789560000604
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2025-09,0.8603052236917228
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-10,0.6682685026944313
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-11,0.577893847125517
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2025-03,0.4750015610306593
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2025-04,0.6265667075909828
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2025-06,0.7661195257659862
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2025-07,0.8082248682255053
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2025-08,0.8118802297951665
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2025-09,0.7510369809819912
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-10,0.7654979693342309
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-11,0.6455744791989867
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2025-03,0.5277928027917287
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2025-04,0.6368467247383474
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2025-05,0.8222604822330825
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2025-06,0.8680871408747332
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2025-07,0.8753649022008648
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2025-08,0.8674064982717441
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2025-09,0.8471372713330615
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-10,0.7545164312155684
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-11,0.6426338451425231
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-12,0.5591905166471666
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2025-02,0.4806101630527477
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2025-03,0.48733032514399977
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2025-04,0.6793055533891307
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2025-05,0.8478253123811049
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2025-06,0.8404035940477033
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2025-07,0.8600866963577065
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2025-08,0.8431245393517882
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2025-09,0.7996318023257006
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-10,0.7972580869103965
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-11,0.6626681082017997
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-12,0.5589401984635708
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2025-03,0.471231280230352
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2025-04,0.6892076402836537
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2025-05,0.8197770517350077
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2025-06,0.8515594498425636
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2025-07,0.8654118298089749
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2025-08,0.8528586622925042
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2025-09,0.8035330219966642
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-10,0.7591495757343933
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2025-03,0.5542843601934667
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2025-05,0.8037998548168085
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2025-06,0.8786825295595538
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2025-07,0.88385640077151
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2025-08,0.8760866145769132
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2025-09,0.85294138173036
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-10,0.6990044480816504
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-11,0.5662977199443241
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2025-01,0.5600388526913846
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2025-03,0.4792864655097963
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2025-04,0.5110295789248652
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2025-05,0.8099285136821487
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2025-06,0.8749590882414271
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2025-07,0.8817395216383437
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2025-08,0.878144673880969
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2025-09,0.859053495109121
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-10,0.7495666155069628
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-11,0.6513322648155118
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2025-02,0.4670296766240682
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2025-03,0.48302370893346164
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2025-04,0.6997414265042741
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2025-05,0.8287048077532115
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2025-06,0.8269217462075115
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2025-07,0.8347654289128562
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2025-08,0.8077244626383123
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2025-09,0.747944774959576
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-10,0.7545584864061777
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-11,0.6086662058382303
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-01,0.5316554544263757
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-02,0.5148169424977648
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-03,0.48706547452464327
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-04,0.6193229163586792
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-05,0.8733384831312895
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-06,0.8733218625235007
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-07,0.8765012189555644
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-08,0.8668011394301379
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2025-09,0.8496843230086516
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-10,0.7202974988658241
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2025-04,0.6855714364087184
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2025-05,0.8447398376797368
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2025-06,0.8305690228268837
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2025-07,0.8278444055987508
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2025-08,0.7868028522305078
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2025-09,0.7370669166437162
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-10,0.7306124611467758
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-11,0.5299994283265028
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-05,0.8431293941307324
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-06,0.8640156863547356
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-07,0.8690981974602225
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-08,0.8605621028863695
+after,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2025-09,0.8047227285511748
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-07,0.8776821946897878
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-08,0.8734630715501224
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0001,2024-09,0.8635952932513739
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-07,0.8852549399561278
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-08,0.881736596963724
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0029,2024-09,0.8750140400393288
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-07,0.8562305589416291
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-08,0.8522085352579906
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0035,2024-09,0.8379086089528304
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-07,0.8430642813823099
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-08,0.8183326697055279
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0044,2024-09,0.7954086586239919
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-07,0.893152830976471
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-08,0.8821200965436192
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0047,2024-09,0.8674124051344752
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-07,0.7663072972640039
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-08,0.8184334774557676
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0048,2024-09,0.7965394265950879
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-07,0.8724843092522095
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-08,0.8682344757311403
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0053,2024-09,0.8609976523713433
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-07,0.8273623051287351
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-08,0.8442836504498845
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0056,2024-09,0.7986568030241813
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-07,0.8575033089611667
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-08,0.8537961686969789
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0057,2024-09,0.8359143092926434
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-07,0.8816080748926259
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-08,0.8761461265769411
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0058,2024-09,0.8674271534494634
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-07,0.888673036519969
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-08,0.8750362052395199
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0061,2024-09,0.8688797732592802
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-07,0.8005860006690201
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-08,0.8237587468440554
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0072,2024-09,0.7885987477027285
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-07,0.8724278296184135
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-08,0.8664499289842217
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0074,2024-09,0.8531489857132367
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-07,0.7837331651157607
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-08,0.8117762637854343
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0075,2024-09,0.7772526491086635
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-07,0.8600949853471594
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-08,0.8573553504104791
+before,"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",T0080,2024-09,0.8353883981555831

@@ -13,6 +13,8 @@ option "the mean over the 15 targets of her effect (observed minus counterfactua
 2026-11-19). Months she uses: her SCM, every month of her grid after September 2024 (her site_effects post rows); her
 SHC, October to December 2024 (her site_paths post rows). Gate C1: her rows equal the mean over the 15 targets of her own
 scm_att and of her own SHC mean_effect.
+Before Helene (Table 5, SCM): for each target the mean of observed minus counterfactual over July to September
+2024, inside the fit of Table 1 (months before October 2024); same formula as Tables 1 and 2.
 July to September 2024 held out (Tables 3 and 4): for each target the RMSE over the three months, sqrt(mean((observed -
 prediction)^2)), the formula of her 02_ascm_hls_2y.R (line 212), then the mean over the 15 targets as her describe()
 averages the per-site RMSE (line 361).
@@ -32,6 +34,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 SAT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
+import hls_eval as E  # noqa: E402
 import hls_lib as H  # noqa: E402
 
 HELD = ["2024-07", "2024-08", "2024-09"]
@@ -40,7 +43,12 @@ NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "
 LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
         "December"]
 HER = SAT / "HLS Test results"
-DATE = "2026-11-20"
+DATE = "2026-11-23"
+POOL_TEXT = ("Donors chosen by NDVI is her SCM call on NDVI alone, fitted on {months} with the ten controls closest to "
+             "the target in NDVI over those months. LLM-FE donor choice arms run each program on the target and every "
+             "control complete on its grid, take the ten controls closest to the target on the program's columns "
+             "over {months} as donors and fit her SCM call on them, {what} averaged over the three best programs of "
+             "the search. Search b with DeepSeek holds 15 programs besides the starting program, each other search 21.")
 
 
 def short(m):
@@ -63,7 +71,8 @@ def order(methods, shc):
     if shc:
         first = ["her SHC"] + sorted(m for m in methods if m.startswith("prompt, target alone"))
     else:
-        first = ["her SCM"] + sorted(m for m in methods if m.startswith("LLM-FE")) + \
+        first = ["her SCM", E.HER_HELD] + sorted(m for m in methods if m.startswith("LLM-FE, ")) + [E.NDVI_CHOSEN] + \
+                sorted(m for m in methods if m.startswith(E.POOL_ARM)) + \
                 sorted(m for m in methods if m.startswith("prompt, with donors"))
     return [m for m in first if m in methods]
 
@@ -79,13 +88,16 @@ def main():
     src_t, src_c = str(HERE / "target_hls.csv"), str(HERE / "comparison_hls.csv")
     reg, out, rows, log = [], [], [], []
     her_donors = [len(H.donors_of(t)) for t in targets]
+    pool = [len(H.pool_of(t)) for t in targets]
 
     def donors(method, run):
         if method.startswith("prompt"):
             model = method.split(", ")[-1]
             n = sc[(sc.run == run) & (sc.method == "with_donors") & (sc.model == model) & (sc.status == "answered")]
             return f"prompt's own, {int(n.n_donors.min())} to {int(n.n_donors.max())}"
-        return f"her assigned, {min(her_donors)} to {max(her_donors)}"
+        if method == E.NDVI_CHOSEN or method.startswith(E.POOL_ARM):
+            return f"ten chosen from {min(pool)} to {max(pool)} controls"
+        return f"her assigned, {min(her_donors)} to {max(her_donors)}"   # her SCM and her SCM fitted before July 2024
 
     tables = [
         # (number, table in predictions_hls.csv, prompt run, SHC?, sample, title, column)
@@ -97,13 +109,18 @@ def main():
          "SCM, July to September 2024 held out", "mean per-target RMSE"),
         (4, "held_out", "held_out", True, [(t, m) for t in targets for m in HELD],
          "SHC, July to September 2024 held out", "mean per-target RMSE"),
+        (5, "before", None, False, [(t, m) for t in targets for m in HELD],
+         "SCM, gap before Helene inside her fit window", "mean gap, observed minus counterfactual"),
+        (6, "held_out", "held_out", False, [(t, m) for t in targets for m in HELD],
+         "SCM, bias on July to September 2024 held out", "mean bias, observed minus prediction"),
     ]
     caption = {
         1: lambda n: (f"For each target the mean over the months of her SCM grid after September 2024 (Table A2 "
                       f"without an asterisk, {n} target months, seven to 11 per target) of observed minus "
                       "counterfactual, then the mean over the 15 targets. Her SCM from her provided monthly table. "
                       "LLM-FE arms are her SCM call fitted on her months through September 2024 with the columns of "
-                      "the three best programs of the search, counterfactuals averaged over the three. Prompt with "
+                      "the three best programs of the search, counterfactuals averaged over the three. " + POOL_TEXT.format(
+                          months="her months through September 2024", what="counterfactuals") + " Prompt with "
                       "donors from the disaster run, target NDVI through September 2024, donors' NDVI through "
                       "September 2025."),
         2: lambda n: (f"For each target the mean over October, November and December 2024 (Table A2, {n} target "
@@ -113,8 +130,20 @@ def main():
         3: lambda n: (f"For each target the RMSE over July, August and September 2024 (Table A1, {n} target months), "
                       "sqrt(mean((observed - prediction)^2)), then the mean over the 15 targets. LLM-FE arms are her "
                       "SCM call fitted on the months through June 2024 with the columns of the three best programs "
-                      "of the search, predictions averaged over the three. Prompt with donors from the held-out run, "
+                      "of the search, predictions averaged over the three. " + POOL_TEXT.format(
+                          months="the months through June 2024", what="predictions") + " Prompt with donors from the "
+                      "held-out run, "
                       "target NDVI through June 2024, donors' NDVI through September 2024."),
+        6: lambda n: (f"For each target the mean over July, August and September 2024 (Table A1, {n} target months) of "
+                      "observed minus prediction, then the mean over the 15 targets; the true effect in these months is "
+                      "zero, so the value is the bias. Every row is fitted on the months before July 2024. Her SCM "
+                      "fitted before July 2024 is her own call (hls_fit.R) on NDVI with her donors, which on her window "
+                      "gives her table exactly (gate E4 of hls_eval.py). Other rows as Table 3."),
+        5: lambda n: (f"For each target the mean over July, August and September 2024 (Table A1, {n} target months) of "
+                      "observed minus counterfactual, then the mean over the 15 targets. Every row is fitted on her "
+                      "months before October 2024, the fit of Table 1, so these three months lie inside every fit. Her "
+                      "SCM from her provided monthly table (scm_counterfactual of those months). Other rows: weights "
+                      "of the Table 1 fits times the donors' NDVI, averaged over the three best programs of a search."),
         4: lambda n: (f"For each target the RMSE over July, August and September 2024 (Table A1, {n} target months), "
                       "sqrt(mean((observed - prediction)^2)), then the mean over the 15 targets. Prompt with the "
                       "target alone from the held-out run, target NDVI through June 2024."),
@@ -128,7 +157,7 @@ def main():
 
     # Tables A1 and A2, the comparison target
     out.append("# LLM-FE in front of her HLS SCM, compared with her results and the prompt methods\n")
-    out.append("Table A1. The comparison target for Tables 3 and 4, the observed NDVI of each target in July, August "
+    out.append("Table A1. The comparison target for Tables 3, 4, 5 and 6, the observed NDVI of each target in July, August "
                "and September 2024 from the treatment file (HLS/treatment/monthly/treatment_site_month_2yr.csv).\n")
     out.append("| target | " + " | ".join(short(m) for m in HELD) + " |\n|---|" + "---|" * len(HELD))
     for t in targets:
@@ -144,6 +173,12 @@ def main():
             reg.append((f"hls_tg_{t}_{m}", f"{obs[(t, m)]:.4f}", f"observed NDVI of {t} in {long(m)}", src_t,
                         "treatment file ndvi, written by hls_eval.py"))
 
+    reg.append(("hls_controls", str(len(H.panel()["controls"])), "control sites of her design (candidate 0 in her monthly "
+                "panel)", str(H.PANELS / "conus_random10_monthly_ndvi.csv"), "count of distinct sites"))
+    for name, v, what in (("hls_pool_min", min(pool), "fewest"), ("hls_pool_max", max(pool), "most")):
+        reg.append((name, str(v), f"{what} candidates of a target, her controls complete on the target's grid",
+                    str(H.PANELS / "conus_random10_monthly_ndvi.csv"), "hls_lib.pool_of, over the 15 targets"))
+
     for num, table, run, shc, sample, title, col in tables:
         p = pr[pr.table == table]
         methods = order({m for m in p.method.unique() if is_shc(m) == shc}, shc)
@@ -158,7 +193,7 @@ def main():
             per = {}
             for t in targets:
                 ks = [k for k in sample if k[0] == t]
-                if table == "after":
+                if table in ("after", "before") or num == 6:
                     per[t] = float(np.mean([obs[k] - got[k] for k in ks]))
                 else:
                     per[t] = float(np.sqrt(np.mean([(obs[k] - got[k]) ** 2 for k in ks])))
@@ -166,7 +201,13 @@ def main():
             v = float(np.mean(list(per.values())))
             rows.append({"table": num, "method": method, "target": "mean", "value": v})
             kept.append((method, v))
-            if method == "her SCM":
+            if method == "her SCM" and num == 5:
+                se = pd.read_csv(HER / "ascm/monthly/tables/conus_random10_site_effects.csv", float_precision="round_trip")
+                ref = float(np.mean([se[(se.site == t) & se.date.str[:7].isin(HELD)].scm_effect.mean() for t in targets]))
+                assert abs(v - ref) < 1e-12, (v, ref)
+                log.append(f"C2 ok: Table {num} her SCM {v:.6f} equals the mean of her scm_effect over July to September "
+                           "2024 over the 15 targets")
+            elif method == "her SCM":
                 assert abs(v - her_scm) < 1e-12, (v, her_scm)
                 log.append(f"C1 ok: Table {num} her SCM {v:.6f} equals the mean of her scm_att over the 15 targets")
             if method == "her SHC":

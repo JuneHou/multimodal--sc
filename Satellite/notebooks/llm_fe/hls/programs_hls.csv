@@ -23,3 +23,27 @@ arm,sample,search_score,window,used
 "LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",8,-0.5944188765548456,effect,True
 "LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",12,-0.5977516792992255,final,True
 "LLM-FE, DeepSeek-V4.1-Flash-thinking-low, search b",12,-0.5977516792992255,effect,True
+"LLM-FE donor choice, gpt-oss-120b, search a",18,-0.18255583465994027,final,True
+"LLM-FE donor choice, gpt-oss-120b, search a",18,-0.18255583465994027,effect,True
+"LLM-FE donor choice, gpt-oss-120b, search a",6,-0.18512562442644756,final,True
+"LLM-FE donor choice, gpt-oss-120b, search a",6,-0.18512562442644756,effect,True
+"LLM-FE donor choice, gpt-oss-120b, search a",11,-0.1870700545268703,final,True
+"LLM-FE donor choice, gpt-oss-120b, search a",11,-0.1870700545268703,effect,True
+"LLM-FE donor choice, gpt-oss-120b, search b",13,-0.4198339328582262,final,True
+"LLM-FE donor choice, gpt-oss-120b, search b",13,-0.4198339328582262,effect,True
+"LLM-FE donor choice, gpt-oss-120b, search b",15,-0.42563185958979854,final,True
+"LLM-FE donor choice, gpt-oss-120b, search b",15,-0.42563185958979854,effect,True
+"LLM-FE donor choice, gpt-oss-120b, search b",14,-0.425991655403936,final,True
+"LLM-FE donor choice, gpt-oss-120b, search b",14,-0.425991655403936,effect,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",17,-0.15609785220873154,final,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",17,-0.15609785220873154,effect,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",19,-0.16049892909008218,final,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",19,-0.16049892909008218,effect,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",6,-0.16308070742590147,final,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search a",6,-0.16308070742590147,effect,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",14,-0.41120189736438306,final,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",14,-0.41120189736438306,effect,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",4,-0.4200395753206996,final,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",4,-0.4200395753206996,effect,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",15,-0.4212487453228413,final,True
+"LLM-FE donor choice, DeepSeek-V4.1-Flash-thinking-low, search b",15,-0.4212487453228413,effect,True

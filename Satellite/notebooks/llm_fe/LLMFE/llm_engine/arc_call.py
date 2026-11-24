@@ -3,8 +3,9 @@
 LLM-FE's own API call (llmfe/sampler.py, _draw_samples_api) posts one user message to api.openai.com with
 "max_tokens": 512 and no temperature, seed, reasoning effort or time limit. This sends the same one user
 message to ARC instead (Jun "2. c with gpt and deepseek", 2026-11-17), with no length field (Jun "1. a",
-2026-11-17) and, as the original, no temperature, no seed, no reasoning effort and no time limit. It streams,
-because ARC caps replies that are not streamed at 8,000 tokens. The key is read only from the environment
+2026-11-17) and, as the original, no temperature, no seed, no reasoning effort and no limit on total time. It
+streams, because ARC caps replies that are not streamed at 8,000 tokens. Since 2026-11-23 a wait of more than three
+minutes for the connection or for the next piece of the stream raises (READ_TIMEOUT). The key is read only from the environment
 variable ARC_LLM_API_KEY, which Jun exports in Jun's own terminal.
 
 assemble_sse is copied from notebooks/llm_band_sc/lb_lib.py (assemble_sse), unchanged.
@@ -16,6 +17,10 @@ import time
 import requests
 
 ARC_URL = "https://llm-api.arc.vt.edu/api/v1/chat/completions"
+# Seconds allowed for the connection and for each wait between two pieces of the streamed reply; not a limit on the
+# reply's length or total time. A wait longer than this raises, LLM-FE records the error and asks again
+# (Jun "2. a three minutes", 2026-11-23).
+READ_TIMEOUT = 180
 
 
 def assemble_sse(lines):
@@ -59,7 +64,8 @@ def chat(model, prompt):
     body = {"model": model, "messages": [{"role": "user", "content": prompt}],
             "stream": True, "stream_options": {"include_usage": True}}
     t0 = time.time()
-    r = requests.post(ARC_URL, json=body, stream=True,
+    # READ_TIMEOUT: Jun "2. a three minutes" (2026-11-23), after a dead connection held a search for eight hours
+    r = requests.post(ARC_URL, json=body, stream=True, timeout=READ_TIMEOUT,
                       headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
     r.raise_for_status()
     msg, finish, usage, served, keys, n = assemble_sse(r.iter_lines())
