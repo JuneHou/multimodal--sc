@@ -1,0 +1,13 @@
+arm,sample,search_score,used,n_predictors
+"LLM-FE fit-years score, gpt-oss-120b, search a",22,-0.20345368010174453,True,72.0
+"LLM-FE fit-years score, gpt-oss-120b, search a",0,-0.3343862420025469,True,6.0
+"LLM-FE fit-years score, gpt-oss-120b, search a",17,-0.3836055919884074,True,54.0
+"LLM-FE fit-years score, gpt-oss-120b, search b",17,-0.10077243071521853,False,
+"LLM-FE fit-years score, gpt-oss-120b, search b",11,-0.11346785706244426,True,60.0
+"LLM-FE fit-years score, gpt-oss-120b, search b",14,-0.11346785706244426,True,78.0
+"LLM-FE fit-years score, DeepSeek-V4.1-Flash-thinking-low, search a",21,-0.18790195414100888,True,141.0
+"LLM-FE fit-years score, DeepSeek-V4.1-Flash-thinking-low, search a",6,-0.21105142936991939,True,76.0
+"LLM-FE fit-years score, DeepSeek-V4.1-Flash-thinking-low, search a",17,-0.22074087997953698,True,187.0
+"LLM-FE fit-years score, DeepSeek-V4.1-Flash-thinking-low, search b",15,-0.14019032496931727,True,94.0
+"LLM-FE fit-years score, DeepSeek-V4.1-Flash-thinking-low, search b",19,-0.20676102664520846,False,
+"LLM-FE fit-years score, DeepSeek-V4.1-Flash-thinking-low, search b",2,-0.26466309425118106,True,120.0

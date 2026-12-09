@@ -1,0 +1,11 @@
+E1 ok: smoking_insample_a_gpt-oss-120b (22 samples) best three [22, 0, 17] reproduce their search scores [-0.203454, -0.334386, -0.383606]
+smoking_insample_b_gpt-oss-120b sample 17 raised in the final window: smoking_fit.R failed: Error in svd(c) : infinite or missing values in 'x'
+Calls: <Anonymous> -> withVisible
+Execution halted
+E1 ok: smoking_insample_b_gpt-oss-120b (22 samples) best three [17, 11, 14] reproduce their search scores [-0.100772, -0.113468, -0.113468]
+E1 ok: smoking_insample_a_DeepSeek-V4.1-Flash-thinking-low (22 samples) best three [21, 6, 17] reproduce their search scores [-0.187902, -0.211051, -0.220741]
+smoking_insample_b_DeepSeek-V4.1-Flash-thinking-low sample 19 raised in the final window: smoking_fit.R failed: Error in svd(c) : infinite or missing values in 'x'
+Calls: <Anonymous> -> withVisible
+Execution halted
+E1 ok: smoking_insample_b_DeepSeek-V4.1-Flash-thinking-low (22 samples) best three [15, 19, 2] reproduce their search scores [-0.14019, -0.206761, -0.264663]
+arm covariates skipped: not all four search folders hold samples

@@ -1,0 +1,7 @@
+{
+ "case_id": "the target unit of the case; every row of a case belongs to that target or to one of its donor units",
+ "unit_id": "U.S. state",
+ "role": "target for the target unit of the case, donor for one of its donor units",
+ "year": "calendar year",
+ "cigsale": "cigarette sales per capita of the state in that year, in packs"
+}

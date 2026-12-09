@@ -1,0 +1,24 @@
+G1 ok: unchanged input, 3 predictors, all 38 donors, fit 1970 to 1988: weights equal the direct dataprep and synth call, largest difference 0.00e+00; largest weights Utah 0.4146, Idaho 0.2730, New Hampshire 0.1156, North Carolina 0.0612, New Mexico 0.0129, Colorado 0.0080
+G2 ok: window a program input holds 1970 to 1987, 39 states, 702 rows; predictors at [1975, 1980, 1987]; Synth's Z over 1970 to 1987
+G2 ok: window b program input holds 1970 to 1984, 39 states, 585 rows; predictors at [1975, 1980, 1984]; Synth's Z over 1970 to 1984
+G2 ok: window final program input holds 1970 to 1988, 39 states, 741 rows; predictors at [1975, 1980, 1988]; Synth's Z over 1970 to 1988
+G2 ok: search b predictors use years up to 1984 only (['cigsale@1975', 'cigsale@1980', 'cigsale@1984'])
+G4 ok: search a, starting program, one evaluation 2.89 s, search score -0.334386 over 18 fit years
+G4 ok: search b, starting program, one evaluation 5.24 s, search score -0.280542 over 15 fit years
+G5 ok: window a, starting program plus three columns with no variation across the donors (15 predictors before Synth's test, 6 without the three columns): weights equal, largest difference 0.0
+G5 ok: window b, starting program plus three columns with no variation across the donors (15 predictors before Synth's test, 6 without the three columns): weights equal, largest difference 0.0
+G5 ok: window final, starting program plus three columns with no variation across the donors (15 predictors before Synth's test, 6 without the three columns): weights equal, largest difference 0.0
+G6 ok: window a, unchanged input, in-sample score 0.405257 over 18 fit years; direct dataprep and synth loss.v 16.783114, root over the variance 0.405257, difference 7.22e-16
+G6 ok: window b, unchanged input, in-sample score 0.356260 over 15 fit years; direct dataprep and synth loss.v 12.970139, root over the variance 0.356260, difference 3.55e-15
+G7 ok (insample): search a starting program score -0.334386 through LLM-FE's sandbox, direct -0.334386
+G7 ok (insample): search b starting program score -0.280542 through LLM-FE's sandbox, direct -0.280542
+G7 ok (insample): search a: a planted program sees one case of 39 states, years up to 1987, all before 1988, columns ['cigsale'] (1 calls)
+G7 ok (insample): search b: a planted program sees one case of 39 states, years up to 1984, all before 1985, columns ['cigsale'] (1 calls)
+G9 ok: window final, unchanged covariate input, 7 predictors ['cigsale@1975', 'cigsale@1980', 'cigsale@1988', 'lnincome@mean1980-1988', 'beer@mean1984-1988', 'age15to24@mean1980-1988', 'retprice@mean1980-1988']: equal to dataprep's, largest difference 0.00e+00; weights equal the direct synth call, largest difference 0.00e+00; largest weights Utah 0.3432, Nevada 0.2358, Montana 0.1820, Colorado 0.1747, Connecticut 0.0624, Idaho 0.0005
+G9 ok: window a, unchanged covariate input, 7 predictors ['cigsale@1975', 'cigsale@1980', 'cigsale@1987', 'lnincome@mean1980-1987', 'beer@mean1984-1987', 'age15to24@mean1980-1987', 'retprice@mean1980-1987']: equal to dataprep's, largest difference 0.00e+00; weights equal the direct synth call, largest difference 0.00e+00; in-sample score 0.245648, root of loss.v over the variance 0.245648
+G9 ok: window b, unchanged covariate input, 7 predictors ['cigsale@1975', 'cigsale@1980', 'cigsale@1984', 'lnincome@mean1980-1984', 'beer@mean1984-1984', 'age15to24@mean1980-1984', 'retprice@mean1980-1984']: equal to dataprep's, largest difference 0.00e+00; weights equal the direct synth call, largest difference 0.00e+00; in-sample score 0.095770, root of loss.v over the variance 0.095770
+G10 ok (covariates): search a starting program score -0.186684 through LLM-FE's sandbox, direct -0.186684
+G10 ok (covariates): search b starting program score -0.142964 through LLM-FE's sandbox, direct -0.142964
+G10 ok (covariates): search a: a planted program sees one case of 39 states, years up to 1987, all before 1988, columns ['cigsale', 'lnincome', 'beer', 'age15to24', 'retprice'] (1 calls)
+G10 ok (covariates): search b: a planted program sees one case of 39 states, years up to 1984, all before 1985, columns ['cigsale', 'lnincome', 'beer', 'age15to24', 'retprice'] (1 calls)
+G11 ok: 72 scored programs of the fit-years arm through the covariate arm's evaluate, 72 score, 0 fail (named above)

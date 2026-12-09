@@ -215,6 +215,13 @@ class LocalLLM(LLM):
                 try:
                     # ARC, no max_tokens, streamed (departures 1 and 2); the same one user message
                     response, record = arc_call.chat(config.api_model, prompt)
+                    if not record["content"].strip():
+                        # a reply that ends with no answer text is a failed call, kept as evidence and asked again
+                        # (Jun "they should be rerun instead of count wrong", 2026-12-07)
+                        record["error"] = "reply ended with no answer text"
+                        self._record(record)
+                        time.sleep(RETRY_PAUSE)
+                        continue
                     self._record(record)
 
                     if self._trim:

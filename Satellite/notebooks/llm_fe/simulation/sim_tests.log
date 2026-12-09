@@ -1,0 +1,28 @@
+G1 ok: dgp1 unchanged input, 42 predictors, all 29 donors: att_error 0.144384 (hers 0.144384), counterfactual_rmse 1.094787 (hers 1.094787), donors above 0.001 8 (hers 8)
+G1 ok: dgp2 unchanged input, 42 predictors, all 29 donors: att_error -0.534323 (hers -0.534323), counterfactual_rmse 0.890833 (hers 0.890833), donors above 0.001 10 (hers 10)
+G2 ok: dgp1 window a program input holds periods 1 to 39, 30 units, 1170 rows
+G2 ok: dgp1 window b program input holds periods 1 to 36, 30 units, 1080 rows
+G2 ok: dgp1 window final program input holds periods 1 to 40, 30 units, 1200 rows
+G2 ok: dgp2 window a program input holds periods 1 to 39, 30 units, 1170 rows
+G2 ok: dgp2 window b program input holds periods 1 to 36, 30 units, 1080 rows
+G2 ok: dgp2 window final program input holds periods 1 to 40, 30 units, 1200 rows
+G2 ok: search b predictors use periods 1 to 36 only (38 predictors, Z1 and Z2 at period 36)
+G2 ok: no code a program or its search score runs names ground_truth.csv or Y0_true (sim_lib.py outside its docstring, sim_fit.R, specification_sim.txt, sim_main.py)
+G3 ok: dgp1 search a starting program score -0.330261 through LLM-FE's sandbox, direct -0.330261
+G3 ok: dgp1 search b starting program score -0.517947 through LLM-FE's sandbox, direct -0.517947
+G3 ok: dgp2 search a starting program score -0.358465 through LLM-FE's sandbox, direct -0.358465
+G3 ok: dgp2 search b starting program score -0.414428 through LLM-FE's sandbox, direct -0.414428
+G2 ok: dgp1 search a: a planted program sees one case of 30 units, periods up to 39, all before 40 (1 calls)
+G2 ok: dgp1 search b: a planted program sees one case of 30 units, periods up to 36, all before 37 (1 calls)
+G2 ok: dgp2 search a: a planted program sees one case of 30 units, periods up to 39, all before 40 (1 calls)
+G2 ok: dgp2 search b: a planted program sees one case of 30 units, periods up to 36, all before 37 (1 calls)
+G4 ok: dgp1 search a, starting program, one evaluation 0.95 s, search score -0.330261 over 1 held-out period(s)
+G4 ok: dgp1 search b, starting program, one evaluation 1.06 s, search score -0.517947 over 4 held-out period(s)
+G4 ok: dgp2 search a, starting program, one evaluation 0.98 s, search score -0.358465 over 1 held-out period(s)
+G4 ok: dgp2 search b, starting program, one evaluation 0.95 s, search score -0.414428 over 4 held-out period(s)
+G5 ok: dgp1 window a, starting program plus three columns with no variation across the donors (197 predictors before Synth's test, 80 without the three columns): weights equal, largest difference 0.0
+G5 ok: dgp1 window b, starting program plus three columns with no variation across the donors (182 predictors before Synth's test, 74 without the three columns): weights equal, largest difference 0.0
+G5 ok: dgp1 window final, starting program plus three columns with no variation across the donors (202 predictors before Synth's test, 82 without the three columns): weights equal, largest difference 0.0
+G5 ok: dgp2 window a, starting program plus three columns with no variation across the donors (197 predictors before Synth's test, 80 without the three columns): weights equal, largest difference 0.0
+G5 ok: dgp2 window b, starting program plus three columns with no variation across the donors (182 predictors before Synth's test, 74 without the three columns): weights equal, largest difference 0.0
+G5 ok: dgp2 window final, starting program plus three columns with no variation across the donors (202 predictors before Synth's test, 82 without the three columns): weights equal, largest difference 0.0

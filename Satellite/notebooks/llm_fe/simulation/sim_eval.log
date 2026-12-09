@@ -1,0 +1,8 @@
+E1 ok: sim_dgp1_a_gpt-oss-120b (22 samples) best three [11, 16, 7] reproduce their search scores [-0.021901, -0.024371, -0.051418]
+E1 ok: sim_dgp1_b_gpt-oss-120b (22 samples) best three [20, 11, 22] reproduce their search scores [-0.359419, -0.400689, -0.404747]
+E1 ok: sim_dgp1_a_DeepSeek-V4.1-Flash-thinking-low (22 samples) best three [18, 7, 19] reproduce their search scores [-0.010203, -0.037001, -0.104847]
+E1 ok: sim_dgp1_b_DeepSeek-V4.1-Flash-thinking-low (22 samples) best three [22, 12, 6] reproduce their search scores [-0.346075, -0.351288, -0.365471]
+E1 ok: sim_dgp2_a_gpt-oss-120b (22 samples) best three [0, 5, 20] reproduce their search scores [-0.358465, -0.358806, -0.358806]
+E1 ok: sim_dgp2_b_gpt-oss-120b (22 samples) best three [6, 21, 5] reproduce their search scores [-0.33963, -0.400099, -0.411209]
+E1 ok: sim_dgp2_a_DeepSeek-V4.1-Flash-thinking-low (22 samples) best three [9, 4, 10] reproduce their search scores [-0.237668, -0.295636, -0.346992]
+E1 ok: sim_dgp2_b_DeepSeek-V4.1-Flash-thinking-low (22 samples) best three [3, 9, 8] reproduce their search scores [-0.305282, -0.359325, -0.381869]

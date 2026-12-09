@@ -1,0 +1,11 @@
+{
+ "case_id": "the target unit of the case; every row of a case belongs to that target or to one of its donor units",
+ "unit_id": "U.S. state",
+ "role": "target for the target unit of the case, donor for one of its donor units",
+ "year": "calendar year",
+ "cigsale": "cigarette sales per capita of the state in that year, in packs",
+ "lnincome": "per capita personal income of the state in that year, natural logarithm",
+ "beer": "beer consumption per capita of the state in that year, in gallons",
+ "age15to24": "share of the state's population aged 15 to 24 in that year, as a fraction",
+ "retprice": "average retail price of cigarettes in the state in that year, in cents"
+}
